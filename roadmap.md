@@ -10,5 +10,5 @@ Delivery: clickable preview in Lovable + Kadence install package (WordPress/Pant
 ## Revision v2
 - [x] Import the 57 source items and correct shared navigation/search/archive destinations.
 - [x] Complete all calculator, guide and information-page previews without calculation logic.
-- [ ] Validate navigation, filtering, fixed examples and six responsive widths.
-- [ ] Deliver CSS v2, install guide v2 and audit v2 in the v2 ZIP.
+- [x] Validate navigation, filtering, fixed examples and six responsive widths.
+- [x] Deliver CSS v2, install guide v2 and audit v2 in the v2 ZIP.
