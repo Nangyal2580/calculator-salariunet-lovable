@@ -1,0 +1,897 @@
+{
+  "id": 128,
+  "kind": "guide",
+  "status": "publish",
+  "slug": "codul-fiscal",
+  "path": "/codul-fiscal",
+  "title": "Codul fiscal 2026: salarii și TVA — articolele care contează",
+  "h1": "Codul fiscal 2026: salarii și TVA — articolele care contează",
+  "seoTitle": "Codul fiscal 2026: salarii și TVA | Articolele esențiale",
+  "seoDescription": "Codul fiscal 2026: articolele esențiale despre salarii și TVA — CAS, CASS, impozit, deducere personală, cote TVA și plafon — cu trimiteri la lege.",
+  "categories": [
+    "Salariu",
+    "TVA"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Codul fiscal adună regulile despre impozite și contribuții, de la salarii până la TVA. Articolele despre salarii stabilesc cotele CAS, CASS și impozit, iar cele despre TVA stabilesc cotele și plafonul. Pagina arată articolele care contează pentru salarii și TVA.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Codul fiscal adună regulile despre impozite și contribuții, de la salarii până la TVA. Articolele despre salarii stabilesc cotele CAS, CASS și impozit, iar cele despre TVA stabilesc cotele și plafonul. Pagina arată articolele care contează pentru salarii și TVA."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Atenție la un sens dublu al termenilor. Când o firmă îți cere codul de identificare fiscală, ea cere CUI-ul firmei. Când un contabil vorbește despre lege, el vorbește despre Legea nr. 227/2015. Cele două sensuri nu au legătură între ele. În engleză, codul de identificare fiscală se numește VAT code."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este Codul fiscal?",
+      "id": "ce-este-codul-fiscal-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Legea nr. 227/2015 este legea-cadru a impozitelor din România. Ea acoperă impozitul pe venit, impozitul pe profit, impozitul microîntreprinderilor, contribuțiile sociale și TVA. Anul fiscal este anul calendaristic: începe la 1 ianuarie și se termină la 31 decembrie. Legea nr. 207/2015 privind Codul de procedură fiscală este legea care reglementează procedurile ANAF, în forma actualizată, separată de Codul fiscal. Fiecare capitol al legii are articolele lui, iar normele de aplicare detaliază regulile din articole."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Legea se schimbă des, prin ordonanțe și legi de modificare. Textul în vigoare este forma consolidată, cu toate modificările la zi. Verifică data formei pe care o citești înainte să aplici un articol."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pentru salarii, articolele care contează sunt cele despre impozitul pe venit și contribuții. Pentru firme, articolele despre TVA și plafon sunt cele pe care le verifici prima dată."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Domeniu din Codul fiscal"
+                }
+              ],
+              [
+                {
+                  "text": "Articol din lege"
+                }
+              ],
+              [
+                {
+                  "text": "Ce stabilește"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Salarii"
+                }
+              ],
+              [
+                {
+                  "text": "Art. 64, 76-78"
+                }
+              ],
+              [
+                {
+                  "text": "Impozit pe venit 10%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Salarii"
+                }
+              ],
+              [
+                {
+                  "text": "Art. 138, 146, 156, 168"
+                }
+              ],
+              [
+                {
+                  "text": "CAS 25% și CASS 10%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Salarii"
+                }
+              ],
+              [
+                {
+                  "text": "Art. 220^3"
+                }
+              ],
+              [
+                {
+                  "text": "CAM 2,25% plătită de angajator"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Salarii"
+                }
+              ],
+              [
+                {
+                  "text": "Art. 77"
+                }
+              ],
+              [
+                {
+                  "text": "Deducerea personală"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "TVA"
+                }
+              ],
+              [
+                {
+                  "text": "Art. 291"
+                }
+              ],
+              [
+                {
+                  "text": "Cotele de TVA 21% și 11%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "TVA"
+                }
+              ],
+              [
+                {
+                  "text": "Art. 292, 294, 331"
+                }
+              ],
+              [
+                {
+                  "text": "Scutiri și taxare inversă"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "TVA"
+                }
+              ],
+              [
+                {
+                  "text": "Art. 310, 316"
+                }
+              ],
+              [
+                {
+                  "text": "Plafonul și înregistrarea"
+                }
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Codul fiscal și salariile",
+      "id": "codul-fiscal-si-salariile-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Salariile se impozitează după trei reguli mari: impozitul pe venit, contribuțiile sociale și contribuția angajatorului. Impozitul și contribuțiile se rețin din brutul tău, iar CAM o plătește angajatorul, peste brut."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Impozitul pe venit: art. 64, 76-78"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Un exemplu arată cum se calculează impozitul. Articolul 64 stabilește cota de impozit pe venit de 10%. Articolele 76-78 stabilesc ce venituri din salarii se impozitează și cum se calculează baza impozabilă. Baza este brutul minus CAS, minus CASS, minus deducerea personală. La un brut de 5.000 de lei, baza impozabilă este 2.688 de lei, iar impozitul este 269 de lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Veniturile salariale includ salariul de bază, sporurile și indemnizațiile. Tichetele de masă se impozitează cu CASS 10% și impozit 10%, fără CAS și fără CAM."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Contribuțiile sociale: art. 138, 146, 156, 168"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Articolul 138 stabilește CAS de 25% pentru pensie. Articolul 156 stabilește CASS de 10% pentru sănătate. Articolele 146 și 168 țin de baza de calcul și de cazurile speciale ale contribuțiilor. Baza de calcul este salariul brut, iar la salariul minim baza este 4.125 de lei, după felia neimpozabilă de 200 de lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Articolul 146 reglementează și regula de la part-time. Baza de referință la part-time este 4.125 de lei, iar CAS minim este 1.031 de lei și CASS minim este 413 lei. Diferența dintre contribuțiile la venitul real și cele minime o plătește angajatorul. Felia de 200 de lei nu se aplică la part-time."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "CAM: art. 220^3"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Articolul 220^3 stabilește contribuția asiguratorie pentru muncă, CAM, de 2,25%. CAM o plătește angajatorul, peste salariul brut. La un brut de 5.000 de lei, CAM este 113 lei, iar costul total al angajatorului este 5.113 lei. La salariul minim de 4.325 de lei, CAM este 93 de lei, calculată la baza de 4.125 de lei, iar costul total este 4.418 lei."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Deducerea personală: art. 77"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Articolul 77 stabilește deducerea personală. Ea este între 20% și 45% din minimul brut și scade cu 0,5 puncte procentuale la fiecare 50 de lei peste minim. Plafonul brut este 6.325 de lei, adică minimul plus 2.000 de lei. Peste 6.325 de lei, deducerea este zero."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Legea adaugă două deduceri suplimentare. Salariații sub 26 de ani primesc 15% din minim ca deducere suplimentară. Fiecare copil în întreținere aduce 100 de lei, fără plafon de venit. Deducerea se acordă numai la funcția de bază. Pentru grila completă, vezi deducerea personală pe tranșe de brut."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Reguli pentru PFA Regulile pentru PFA sunt tot în Legea nr. 227/2015. Pentru o persoană fizică autorizată, legea stabilește impozitul pe venit de 10% și contribuțiile CAS și CASS, după venitul net anual. Sumele exacte se calculează în declarația unică, pe tranșele din lege. Codul fiscal și TVA",
+      "id": "reguli-pentru-pfa-regulile-pentru-pfa-sunt-tot-in-legea-nr-227-20-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Partea de TVA din lege stabilește cine plătește TVA, ce cote se aplică și când o firmă devine plătitoare de TVA. Plătitorii de TVA colectează taxa, scad TVA deductibilă și virează diferența la stat."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Codul fiscal: cotele de TVA, art. 291"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Articolul 291 stabilește cotele de TVA. Cota standard este 21%, iar cota redusă este 11%, ambele de la 1 august 2025, prin Legea 141/2025. Cota redusă se aplică la alimente, medicamente, cărți, cazare și alte bunuri și servicii trecute în lege. Cota de 9% pentru locuințe, adică pentru un imobil de locuit, s-a încheiat la 30 septembrie 2026."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Scutiri și taxare inversă: art. 292, 294, 331"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Articolul 292 listează operațiunile scutite de TVA fără drept de deducere. Articolul 294 listează operațiunile scutite cu drept de deducere, cum sunt exporturile și livrările intracomunitare. Articolul 331 reglementează taxarea inversă, adică situațiile în care cumpărătorul, nu vânzătorul, datorează TVA la stat."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Taxarea inversă se aplică la bunuri și servicii anume, trecute în lege, și la achizițiile intracomunitare. La taxarea inversă, factura se emite fără TVA, iar cumpărătorul înregistrează TVA colectată și TVA deductibilă în același timp, cu efect net zero când are drept integral de deducere."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Plafonul și înregistrarea: art. 310, 316"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Articolul 310 stabilește plafonul de înregistrare în scopuri de TVA: 395.000 de lei cifră de afaceri, de la 1 septembrie 2025, prin OG 22/2025. Cine depășește plafonul solicită înregistrarea în 10 zile de la depășire. Articolul 316 reglementează înregistrarea în scopuri de TVA și efectele ei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Înregistrarea se face prin formularul 700, depus prin SPV. Înregistrarea voluntară este permisă înainte să atingă plafonul, când firma are nevoie de drept de deducere. Pentru pași și termene, vezi plafonul TVA de 395.000 de lei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Modificările Codului fiscal în 2025-2026",
+      "id": "modificarile-codului-fiscal-in-2025-2026-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Anii 2025 și 2026 au adus cele mai mari schimbări ale legii din ultimii ani. Tabelul adună modificările care contează pentru salarii și TVA, cu data de la care se aplică fiecare."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Modificare"
+                }
+              ],
+              [
+                {
+                  "text": "De la"
+                }
+              ],
+              [
+                {
+                  "text": "Detaliu"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Cote TVA 21% și 11%"
+                }
+              ],
+              [
+                {
+                  "text": "1 august 2025"
+                }
+              ],
+              [
+                {
+                  "text": "Legea 141/2025"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Plafon TVA 395.000 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1 septembrie 2025"
+                }
+              ],
+              [
+                {
+                  "text": "OG 22/2025"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Impozit pe dividende 16%"
+                }
+              ],
+              [
+                {
+                  "text": "1 ianuarie 2026"
+                }
+              ],
+              [
+                {
+                  "text": "Legea 141/2025"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Plafon TVA la încasare 5.000.000 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1 martie 2026"
+                }
+              ],
+              [
+                {
+                  "text": "OUG 8/2026"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Salariu minim 4.325 lei brut"
+                }
+              ],
+              [
+                {
+                  "text": "1 iulie 2026"
+                }
+              ],
+              [
+                {
+                  "text": "HG 146/2026"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Cota de 9% la locuințe încheiată"
+                }
+              ],
+              [
+                {
+                  "text": "30 septembrie 2026"
+                }
+              ],
+              [
+                {
+                  "text": "Cota de 9% la locuințe s-a încheiat"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Plafonul TVA la încasare crește la 5.500.000 de lei de la 1 ianuarie 2027, tot prin OUG 8/2026. Salariul minim pentru 2027 nu este stabilit încă, iar felia neimpozabilă de 200 de lei expiră la 31 decembrie 2026."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Calendar fiscal 2026-2027",
+      "id": "calendar-fiscal-2026-2027-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Datele de mai jos sunt cele din tabelul cu modificări de pe această pagină. Calendarul fiscal al ANAF (fiscal year) se repetă în fiecare an și acoperă toate lunile: ianuarie, februarie, martie, aprilie, mai, iunie, iulie, august, septembrie, octombrie, noiembrie și decembrie."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Data"
+                }
+              ],
+              [
+                {
+                  "text": "Ce se schimbă"
+                }
+              ],
+              [
+                {
+                  "text": "Temei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "1 august 2025"
+                }
+              ],
+              [
+                {
+                  "text": "Cotele TVA 21% și 11%"
+                }
+              ],
+              [
+                {
+                  "text": "Legea 141/2025"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "1 septembrie 2025"
+                }
+              ],
+              [
+                {
+                  "text": "Plafon TVA 395.000 lei"
+                }
+              ],
+              [
+                {
+                  "text": "OG 22/2025"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "1 ianuarie 2026"
+                }
+              ],
+              [
+                {
+                  "text": "Impozit pe dividende 16%"
+                }
+              ],
+              [
+                {
+                  "text": "Legea 141/2025"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "1 martie 2026"
+                }
+              ],
+              [
+                {
+                  "text": "Plafon TVA la încasare 5.000.000 lei"
+                }
+              ],
+              [
+                {
+                  "text": "OUG 8/2026"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "1 iulie 2026"
+                }
+              ],
+              [
+                {
+                  "text": "Salariu minim 4.325 lei brut"
+                }
+              ],
+              [
+                {
+                  "text": "HG 146/2026"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "30 septembrie 2026"
+                }
+              ],
+              [
+                {
+                  "text": "Cota de 9% la locuințe încheiată"
+                }
+              ],
+              [
+                {
+                  "text": "Legea 141/2025"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "31 decembrie 2026"
+                }
+              ],
+              [
+                {
+                  "text": "Felia neimpozabilă de 200 de lei expiră"
+                }
+              ],
+              [
+                {
+                  "text": "OUG 89/2025"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "1 ianuarie 2027"
+                }
+              ],
+              [
+                {
+                  "text": "Plafon TVA la încasare 5.500.000 lei"
+                }
+              ],
+              [
+                {
+                  "text": "OUG 8/2026"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Salariul minim pentru 2027 nu este stabilit încă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Unde citești textul consolidat al Codului fiscal",
+      "id": "unde-citesti-textul-consolidat-al-codului-fiscal-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Textul consolidat se citește pe Portalul Legislativ, în forma la zi, cu toate modificările. Site-ul ANAF publică normele de aplicare, formularele și ghidurile publicate."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Când cauți un articol, notează numărul legii și data formei citite. Pentru verificarea unei firme după CUI, folosește "
+            },
+            {
+              "text": "verificarea TVA după CUI",
+              "href": "/verificare-tva/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-7",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce este Codul fiscal?",
+          "parts": [
+            [
+              {
+                "text": "Este Legea nr. 227/2015. Ea stabilește impozitele și contribuțiile în România: impozitul pe venit, contribuțiile sociale, CAM și TVA."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce spune legea despre salarii?",
+          "parts": [
+            [
+              {
+                "text": "Legea stabilește impozitul pe venit de 10%, CAS 25%, CASS 10% și CAM 2,25%. Tot ea stabilește deducerea personală și regulile de impozitare a veniturilor salariale."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce spune legea despre TVA?",
+          "parts": [
+            [
+              {
+                "text": "Cotele de TVA sunt 21% și 11%, iar plafonul de înregistrare este 395.000 de lei. Legea reglementează și deducerea, scutirile și taxarea inversă."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Unde găsești deducerea personală în Codul fiscal?",
+          "parts": [
+            [
+              {
+                "text": "Deducerea personală este în articolul 77 din lege. Acolo sunt grila pe tranșe, plafonul de 6.325 de lei și condițiile de acordare."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce modificări a avut Codul fiscal în 2025 și 2026?",
+          "parts": [
+            [
+              {
+                "text": "În 2025 și 2026 s-au schimbat cotele de TVA, plafonul de înregistrare și plafonul TVA la încasare. Cotele de TVA sunt 21% și 11% de la 1 august 2025, iar plafonul TVA este 395.000 de lei de la 1 septembrie 2025."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Unde citești textul consolidat al Codului fiscal?",
+          "parts": [
+            [
+              {
+                "text": "Textul consolidat se citește pe Portalul Legislativ, în forma la zi, cu toate modificările. Site-ul ANAF publică normele de aplicare și formularele."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-8",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026: brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator TVA 2026: adaugă sau scoate TVA 21% și 11%",
+                "href": "/calculator-tva/"
+              }
+            ],
+            [
+              {
+                "text": "Salariu minim pe economie 2026: 4.325 lei brut, 2.699 net",
+                "href": "/salariu-minim-pe-economie/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-9",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015"
+              }
+            ],
+            [
+              {
+                "text": "Legea nr. 141/2025"
+              }
+            ],
+            [
+              {
+                "text": "OG nr. 22/2025"
+              }
+            ],
+            [
+              {
+                "text": "OUG nr. 8/2026"
+              }
+            ],
+            [
+              {
+                "text": "HG nr. 146/2026"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, anaf.ro"
+              }
+            ],
+            [
+              {
+                "text": "Portalul Legislativ, legislatie.just.ro"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

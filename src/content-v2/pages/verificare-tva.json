@@ -1,0 +1,577 @@
+{
+  "id": 103,
+  "kind": "calculator",
+  "status": "publish",
+  "slug": "verificare-tva",
+  "path": "/verificare-tva",
+  "title": "Verificare TVA 2026: verifică 20 de CUI-uri, gratis",
+  "h1": "Verificare TVA online: verifică o firmă după CUI",
+  "seoTitle": "Verificare TVA 2026: verifică 20 de CUI-uri, gratis",
+  "seoDescription": "Verificare TVA după CUI: afli dacă o firmă este plătitoare de TVA, dacă aplică TVA la încasare, dacă e inactivă la ANAF și dacă e în RO e-Factura.",
+  "categories": [],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Gratuit și nelimitat. Introdu un cod fiscal românesc (CUI), iar instrumentul întreabă direct registrul oficial ANAF, fără cont, fără limită zilnică. Primești statutul de plătitor de TVA, TVA la încasare, statutul de inactiv, plata defalcată a TVA și înregistrarea în RO e-Factura, plus o verificare dintr-un clic în sistemul european VIES.",
+  "fields": [
+    {
+      "label": "Cod fiscal (CUI) — cu sau fără prefixul RO",
+      "hint": "",
+      "value": "",
+      "type": "text",
+      "options": []
+    },
+    {
+      "label": "Data verificării (registrul depinde de dată)",
+      "hint": "",
+      "value": "",
+      "type": "date",
+      "options": []
+    },
+    {
+      "label": "Lipește până la 20 de CUI-uri, câte unul pe rând (prefixul RO este opțional)",
+      "hint": "",
+      "value": "",
+      "type": "textarea",
+      "options": []
+    }
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Gratuit și nelimitat. Introdu un cod fiscal românesc (CUI), iar instrumentul întreabă direct registrul oficial ANAF, fără cont, fără limită zilnică. Primești statutul de plătitor de TVA, TVA la încasare, statutul de inactiv, plata defalcată a TVA și înregistrarea în RO e-Factura, plus o verificare dintr-un clic în sistemul european VIES."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Verifică un CUI acum",
+      "id": "verifica-un-cui-acum-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Gratuit pentru totdeauna — verificări nelimitate, fără înregistrare, fără limită orară, zilnică, săptămânală, lunară sau anuală."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Verificate în această sesiune"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Păstrate doar cât pagina este deschisă — nimic nu se stochează și nu se trimite în altă parte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cheia culorilor: ce înseamnă fiecare culoare de pe pagină",
+      "id": "cheia-culorilor-ce-inseamna-fiecare-culoare-de-pe-pagina-2",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Culoare"
+                }
+              ],
+              [
+                {
+                  "text": "Semnificație"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Verde"
+                }
+              ],
+              [
+                {
+                  "text": "Bun / activ: firma ESTE plătitoare de TVA, este activă sau o verificare a reușit."
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Roșu"
+                }
+              ],
+              [
+                {
+                  "text": "Problemă: firma NU este plătitoare de TVA, este declarată inactivă, formatul CUI este invalid sau verificarea a eșuat."
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Chihlimbar"
+                }
+              ],
+              [
+                {
+                  "text": "Atenție: se aplică un regim special (TVA la încasare, plată defalcată) sau registrul oficial nu a răspuns."
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Albastru"
+                }
+              ],
+              [
+                {
+                  "text": "Informație: explicațiile butoanelor, afișate înainte de apăsare, și îndrumări neutre."
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Gri"
+                }
+              ],
+              [
+                {
+                  "text": "Neutru: un statut care nu este nici bun, nici rău în sine, de exemplu o firmă neînregistrată în RO e-Factura."
+                }
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Verificare TVA: cum folosești instrumentul, ghid complet pas cu pas",
+      "id": "verificare-tva-cum-folosesti-instrumentul-ghid-complet-pas-cu-pas-3",
+      "blocks": [
+        {
+          "type": "ol",
+          "parts": [
+            [
+              {
+                "text": "Găsește CUI-ul."
+              },
+              {
+                "text": "Este tipărit pe fiecare factură emisă de firmă, în partea de sus, sub forma „RO” urmat de cifre (de exemplu RO 14399840). Persoanele fizice autorizate (PFA) folosesc codul numeric personal drept cod fiscal."
+              }
+            ],
+            [
+              {
+                "text": "Introdu-l în câmpul CUI."
+              },
+              {
+                "text": "Îl poți scrie cu sau fără prefixul „RO” și cu sau fără spații. Instrumentul îl curăță. Un CUI românesc are între 2 și 10 cifre."
+              }
+            ],
+            [
+              {
+                "text": "Lasă data de azi sau alege altă dată."
+              },
+              {
+                "text": "Registrul oficial răspunde pentru o anumită dată: o firmă poate fi plătitoare de TVA azi, dar nu era anul trecut. Pentru o factură veche, setează data facturii."
+              }
+            ],
+            [
+              {
+                "text": "Apasă „Verifică în registrul ANAF”."
+              },
+              {
+                "text": "Înainte de orice trimitere, instrumentul verifică cifra de control a CUI-ului pe dispozitivul tău. Dacă cifra nu corespunde, primești instant un mesaj roșu și nu se trimite nimic. Un CUI greșit nu poate returna datele altei firme. Dacă formatul este valid, instrumentul întreabă serviciul web public oficial ANAF și afișează o confirmare sub butoane."
+              }
+            ],
+            [
+              {
+                "text": "Citește cardul de rezultat de sus în jos."
+              },
+              {
+                "text": "Primul rând este denumirea și adresa înregistrate ale firmei, exact cum apar în registru. Sub ele, fiecare statut este o etichetă colorată. Folosește cheia culorilor de mai sus. „Plătitor de TVA: DA” cu etichetă verde înseamnă că poți accepta facturile sale cu TVA și poți deduce acel TVA (cu respectarea regulilor obișnuite). Un „NU” roșu înseamnă că firma nu are dreptul să perceapă TVA. Dacă o face, nu îl poți deduce."
+              }
+            ],
+            [
+              {
+                "text": "Verifică regimurile speciale."
+              },
+              {
+                "text": "„TVA la încasare” (chihlimbar) înseamnă că TVA-ul firmei devine exigibil la încasare, nu la facturare. Afectează momentul deducerii tale. „Inactiv” (roșu) este grav: facturile de la o firmă declarată inactivă de autoritatea fiscală nu îți dau drept de deducere. „Plata defalcată a TVA” și „RO e-Factura” îți spun cum trebuie să plătești și cum trebuie emisă factura."
+              }
+            ],
+            [
+              {
+                "text": "Pentru comerț în UE, apasă și „Verifică în VIES”."
+              },
+              {
+                "text": "Butonul de pe cardul de rezultat deschide validatorul oficial VIES al Comisiei Europene, cu codul pregătit de verificare. Înregistrarea ANAF și validitatea VIES sunt două registre diferite: un cod poate fi valid într-unul și încă neafișat în celălalt. Pentru livrări intracomunitare la cotă zero ai nevoie de verificarea VIES."
+              }
+            ],
+            [
+              {
+                "text": "Copiază rezumatul pentru evidențele tale."
+              },
+              {
+                "text": "„Copiază rezumatul” pune pe clipboard un rezumat text, gata de lipit într-un e-mail sau în notele contabile. Rezumatul cuprinde CUI-ul, denumirea, fiecare statut, data și ora verificării. Rândul de sub butoane confirmă copierea."
+              }
+            ],
+            [
+              {
+                "text": "Verifici mulți furnizori? Folosește modul Lot."
+              },
+              {
+                "text": "Comută cu butonul „În lot, până la 20 de CUI-uri”, lipește câte un CUI pe rând și apasă „Verifică toate”. Fiecare cod este verificat ca format mai întâi. Rândurile invalide sunt raportate după număr și sărite, iar fiecare cod valid primește propriul card de rezultat, în aceeași ordine ca lista ta."
+              }
+            ],
+            [
+              {
+                "text": "Repetă o verificare anterioară."
+              },
+              {
+                "text": "Fiecare cod verificat apare la „Verificate în această sesiune”. Apasă „Verifică din nou” lângă oricare dintre ele pentru a întreba registrul din nou. Util pentru că registrul se actualizează zilnic. Lista există doar cât pagina este deschisă. „Șterge istoricul sesiunii” o golește."
+              }
+            ],
+            [
+              {
+                "text": "Dacă registrul nu răspunde."
+              },
+              {
+                "text": "Vei vedea un avertisment chihlimbar, niciodată un rezultat inventat. Așteaptă un minut și apasă din nou Verifică sau folosește legăturile oficiale din secțiunea Surse de mai jos. O verificare eșuată nu este o dovadă despre firmă. Înseamnă doar că registrul nu a putut fi accesat în acel moment."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "De ce să verifici partenerii înainte de facturare?",
+      "id": "de-ce-sa-verifici-partenerii-inainte-de-facturare-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verifici partenerul înainte de facturare ca să știi dacă poți deduce TVA din factura lui. Dacă factura furnizorului arată TVA, dar verificarea spune că firma nu este plătitor de TVA, nu deduci TVA din acea factură. Verificarea arată statutul de plătitor de TVA, TVA la încasare, statutul de inactiv și înregistrarea în RO e-Factura."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce înseamnă fiecare rezultat, în cuvinte simple",
+      "id": "ce-inseamna-fiecare-rezultat-in-cuvinte-simple-5",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Verificare TVA: câmp"
+                }
+              ],
+              [
+                {
+                  "text": "Ce îți spune"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Plătitor de TVA"
+                }
+              ],
+              [
+                {
+                  "text": "Dacă firma este înregistrată în scopuri de TVA în România la data verificată, și datele de început/sfârșit ale înregistrării, când registrul le furnizează."
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "TVA la încasare"
+                }
+              ],
+              [
+                {
+                  "text": "Firma aplică sistemul TVA la încasare: TVA-ul său este exigibil la plată, nu la facturare."
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Inactiv"
+                }
+              ],
+              [
+                {
+                  "text": "Firma a fost declarată inactivă de autoritatea fiscală. Cheltuielile și TVA-ul de pe facturile sale nu sunt deductibile cât este inactivă."
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Plata defalcată a TVA (Split TVA)"
+                }
+              ],
+              [
+                {
+                  "text": "Dacă firma este în sistemul de plată defalcată, în care partea de TVA a unei plăți merge într-un cont dedicat de TVA."
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "RO e-Factura"
+                }
+              ],
+              [
+                {
+                  "text": "Dacă firma este înregistrată în sistemul național RO e-Factura pentru facturare electronică."
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Nr. Registrul Comerțului"
+                }
+              ],
+              [
+                {
+                  "text": "Numărul de înregistrare al firmei la Registrul Comerțului, când registrul îl returnează. Folosește-l ca să confirmi că privești entitatea juridică corectă."
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Verificare TVA: ANAF nu este VIES, uneori ai nevoie de ambele"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Registrul ANAF este registrul național al României: el decide dacă o firmă românească poate percepe TVA românesc. VIES este sistemul Comisiei Europene: confirmă că un număr de TVA este valid pentru comerțul transfrontalier în UE. Înaintea unei livrări la cotă zero către altă țară UE, verifică numărul cumpărătorului în VIES și păstrează o copie a confirmării. Înainte de a deduce TVA românesc, verifică furnizorul în ANAF. Acest instrument ți le oferă pe ambele, alăturat. O verificare TVA începe întotdeauna cu CUI-ul firmei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Rambursarea TVA: noile reguli ANAF",
+      "id": "rambursarea-tva-noile-reguli-anaf-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă ai TVA de recuperat, ANAF îți rambursează suma numai după o analiză de risc. Din septembrie 2026, ANAF aplică o listă nouă de risc cu 14 situații, stabilită prin OPANAF 1123/2026 și înlocuită după 18 zile prin OPANAF 1425/2026, care este lista în vigoare. Dacă decontul tău intră într-una dintre situații, de exemplu lipsa declarației 394 sau a declarației 390, ANAF face mai întâi o inspecție anticipată și îți plătește suma în 90 de zile. Dacă decontul nu intră în nicio situație de risc, primești banii în 45 de zile. Prima etapă de analiză durează acum 15 zile lucrătoare, față de 5 zile înainte. Un sold negativ de cel mult 5.000 de lei nu se rambursează, ci se reportează în decontul următor. Depune decontul la timp, pentru că un decont depus cu întârziere nu primește rambursare pentru perioada respectivă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente despre verificarea TVA",
+      "id": "intrebari-frecvente-despre-verificarea-tva-7",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Verificarea este gratuită și nelimitată?",
+          "parts": [
+            [
+              {
+                "text": "Da. Instrumentul întreabă serviciul web public oficial ANAF, pe care autoritatea fiscală îl oferă gratuit și fără cheie de acces. Nu există cont și nici limită zilnică pe această pagină."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "De ce verifică instrumentul CUI-ul înainte de trimitere?",
+          "parts": [
+            [
+              {
+                "text": "Fiecare CUI românesc se termină cu o cifră de control calculată din celelalte cifre. Verificarea ei pe dispozitivul tău prinde instant greșelile de tastare și previne o interogare inutilă, și te ferește să acționezi din greșeală pe datele altei firme."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Factura furnizorului arată TVA, dar verificarea spune „nu este plătitor de TVA”. Ce fac?",
+          "parts": [
+            [
+              {
+                "text": "Nu deduce acel TVA. O firmă neînregistrată în scopuri de TVA nu are dreptul să îl perceapă. Cere furnizorului o factură corectată fără TVA și verifică statutul din nou la data facturii, nu la data de azi."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cât de proaspete sunt datele?",
+          "parts": [
+            [
+              {
+                "text": "Răspunsul vine din registrul oficial în momentul în care apeși Verifică, pentru data selectată. Registrul însuși este întreținut de autoritatea fiscală și actualizat pe măsură ce înregistrările se schimbă. Cardul de rezultat arată data și ora exactă a verificării tale."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Pot verifica aici numărul de TVA al unei firme străine?",
+          "parts": [
+            [
+              {
+                "text": "Acest instrument verifică codurile românești în registrul național. Pentru orice număr de TVA din UE, inclusiv unul românesc folosit în comerț transfrontalier, folosește butonul „Verifică în VIES” de pe cardul de rezultat, care te duce la validatorul oficial al Comisiei Europene."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum verifici dacă o firmă aplică TVA la încasare?",
+          "parts": [
+            [
+              {
+                "text": "Verifici firma după CUI în registrul TVA la încasare. Plafonul sistemului este 5.000.000 de lei pentru perioada 1 martie până la 31 decembrie 2026 și 5.500.000 de lei de la 1 ianuarie 2027 (OUG 8/2026)."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce înseamnă că o firmă este inactivă la ANAF?",
+          "parts": [
+            [
+              {
+                "text": "Firma inactivă este firma declarată inactivă fiscal și înscrisă în registrul firmelor inactive. Ea nu poate emite facturi cu TVA, iar partenerii nu pot deduce TVA din facturile ei."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce este Split TVA?",
+          "parts": [
+            [
+              {
+                "text": "Split TVA înseamnă plata TVA într-un cont dedicat, separat de contul curent al firmei. El se aplică firmelor în situațiile din lege, pentru a proteja încasarea TVA de către stat. Ce este VAT number? VAT number înseamnă numărul de TVA al unei firme. În România, VAT number este CUI-ul cu prefixul RO în față. O persoană fizică fără firmă nu are VAT number."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "TVA number (VAT number): ce este?",
+          "parts": [
+            [
+              {
+                "text": "VAT number este denumirea în engleză a numărului de TVA. În România, numărul de TVA este codul cu prefixul RO, iar aici îl verifici după CUI."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-8",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Datele de înregistrare: serviciul web public oficial ANAF pentru plătitorii de TVA (Agenția Națională de Administrare Fiscală, anaf.ro) — interogat live când apeși Verifică."
+              }
+            ],
+            [
+              {
+                "text": "Validitatea UE: validarea oficială a numerelor de TVA VIES a Comisiei Europene — "
+              },
+              {
+                "text": "ec.europa.eu/taxation_customs/vies",
+                "href": "https://ec.europa.eu/taxation_customs/vies/"
+              }
+            ],
+            [
+              {
+                "text": "Regulile de înregistrare în scopuri de TVA se află în Codul fiscal românesc (Legea 227/2015), în special dispozițiile privind înregistrarea și anularea înregistrării, publicate pe portalul oficial de legislație, legislatie.just.ro."
+              }
+            ],
+            [
+              {
+                "text": "Rambursarea TVA: OPANAF 1425/2026, lista situațiilor de risc, și Codul de procedură fiscală, Legea nr. 207/2015, art. 169."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verificare TVA, un instrument gratuit pe calculator-salariunet.ro. Instrumente înrudite: Calculator Salariu Net · Calculator TVA · Salariu Minim · Codul Fiscal · Blog. O verificare în registru este o dovadă a statutului la data verificată, nu consultanță fiscală — pentru o decizie obligatorie, confirmă cu contabilul tău."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Instrumente conexe",
+      "id": "instrumente-conexe-9",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026 — brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator TVA 2026 — adaugă sau scoate TVA 21% și 11%",
+                "href": "/calculator-tva/"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

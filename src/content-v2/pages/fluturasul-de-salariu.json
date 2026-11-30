@@ -1,0 +1,591 @@
+{
+  "id": 123,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "fluturasul-de-salariu",
+  "path": "/fluturasul-de-salariu",
+  "title": "Fluturaș de salariu: cum se citește și cum verifici calculul",
+  "h1": "Fluturaș de salariu: cum se citește și cum verifici calculul",
+  "seoTitle": "Fluturaș de salariu: cum se citește, rând cu rând | 2026",
+  "seoDescription": "Fluturaș de salariu: ce înseamnă fiecare rând — brut, CAS, CASS, deducere, impozit, net și rest de plată — și cum verifici dacă e corect.",
+  "categories": [
+    "Salariu"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Fluturașul de salariu arată, rând cu rând, cum se ajunge de la brut la net și ce rămâne de plată. Fiecare rând are un sens precis, iar erorile se văd în cifre. Pagina arată cum se citește fluturașul și cum verifici dacă este corect. Un fluturaș de salariu se citește de sus în jos, de la brut la net.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Fluturașul de salariu arată, rând cu rând, cum se ajunge de la brut la net și ce rămâne de plată. Fiecare rând are un sens precis, iar erorile se văd în cifre. Pagina arată cum se citește fluturașul și cum verifici dacă este corect. Un fluturaș de salariu se citește de sus în jos, de la brut la net."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Primești fluturașul în fiecare lună, odată cu plata salariului. Păstrezi fluturașul împreună cu contractul de muncă. Cele două documente arată ce ai lucrat, ce ți s-a reținut și ce ai primit în cont."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este fluturașul de salariu?",
+      "id": "ce-este-fluturasul-de-salariu-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Fluturașul de salariu este documentul cu detaliile plății lunare. El arată brutul, sporurile, orele lucrate, reținerile, netul și restul de plată. Fluturașul de salariu vine din statul de plată: statul arată salariile tuturor angajaților, iar fluturașul arată salariul tău. El este dovada felului în care s-a calculat salariul din luna respectivă."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Fluturașul are două părți. Prima parte arată veniturile: salariul de bază, sporurile, orele suplimentare, primele și indemnizațiile din lună. A doua parte arată reținerile: CAS, CASS, impozitul și reținerile din net."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Fluturașul nu este contractul de muncă. Contractul arată salariul de bază convenit. Fluturașul arată ce s-a plătit într-o lună, cu toate elementele lunii respective."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum se citește fluturașul de salariu, rând cu rând",
+      "id": "cum-se-citeste-fluturasul-de-salariu-rand-cu-rand-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Citești fluturașul de sus în jos, în ordinea calculului. Primul rând este salariul brut. El cuprinde salariul de bază plus sporurile și orele suplimentare din lună. Brut 8.000 de lei înseamnă 8.000 de lei venit brut în luna respectivă."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Fluturaș de salariu: CAS, CASS și deducerea"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Urmează CAS 25% și CASS 10%. La 8.000 de lei brut, CAS este 2.000 de lei, iar CASS 800 de lei. Cele două contribuții se scad din brut. Ele nu sunt costul angajatorului. Angajatorul le virează la stat din brutul tău."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Urmează deducerea personală. La 8.000 de lei brut, deducerea este zero, pentru că brutul trece de plafonul de 6.325 de lei. Baza impozabilă este 8.000 minus 2.000 minus 800 minus 0, adică 5.200 de lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Urmează impozitul pe venit de 10%. La o bază de 5.200 de lei, impozitul este 520 de lei. Netul este 8.000 minus 2.000 minus 800 minus 520, adică 4.680 de lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Ultimul rând din calculul angajatorului este CAM, contribuția asiguratorie pentru muncă, de 2,25%. La 8.000 de lei brut, CAM este 180 de lei. Ea se plătește de angajator și nu se scade din netul tău. Costul total al angajatorului este 8.180 de lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": " wp:table "
+            },
+            {
+              "text": "Rând (fluturaș de salariu)"
+            },
+            {
+              "text": "Sumă"
+            },
+            {
+              "text": "Salariu brut"
+            },
+            {
+              "text": "8.000 lei"
+            },
+            {
+              "text": "CAS 25%"
+            },
+            {
+              "text": "2.000 lei"
+            },
+            {
+              "text": "CASS 10%"
+            },
+            {
+              "text": "800 lei"
+            },
+            {
+              "text": "Deducere personală"
+            },
+            {
+              "text": "0 lei"
+            },
+            {
+              "text": "Bază impozabilă"
+            },
+            {
+              "text": "5.200 lei"
+            },
+            {
+              "text": "Impozit pe venit 10%"
+            },
+            {
+              "text": "520 lei"
+            },
+            {
+              "text": "Salariu net"
+            },
+            {
+              "text": "4.680 lei"
+            },
+            {
+              "text": "CAM 2,25% (angajator)"
+            },
+            {
+              "text": "180 lei"
+            },
+            {
+              "text": "Cost total angajator"
+            },
+            {
+              "text": "8.180 lei"
+            },
+            {
+              "text": " /wp:table "
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Rând (fluturaș de salariu)"
+                }
+              ],
+              [
+                {
+                  "text": "Sumă"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Salariu brut"
+                }
+              ],
+              [
+                {
+                  "text": "8.000 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "CAS 25%"
+                }
+              ],
+              [
+                {
+                  "text": "2.000 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "CASS 10%"
+                }
+              ],
+              [
+                {
+                  "text": "800 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Deducere personală"
+                }
+              ],
+              [
+                {
+                  "text": "0 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Bază impozabilă"
+                }
+              ],
+              [
+                {
+                  "text": "5.200 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Impozit pe venit 10%"
+                }
+              ],
+              [
+                {
+                  "text": "520 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Salariu net"
+                }
+              ],
+              [
+                {
+                  "text": "4.680 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "CAM 2,25% (angajator)"
+                }
+              ],
+              [
+                {
+                  "text": "180 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Cost total angajator"
+                }
+              ],
+              [
+                {
+                  "text": "8.180 lei"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Formula pe scurt este: net egal brut minus CAS minus CASS minus impozit. Deducerea personală nu se scade din net. Ea se scade din baza impozabilă, înainte de calculul impozitului. La salariul minim, CAM se calculează pe baza de 4.125 de lei, după suma neimpozabilă de 200 de lei, și este 93 de lei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Fluturaș de salariu: restul de plată și ce se mai scade din net",
+      "id": "fluturas-de-salariu-restul-de-plata-si-ce-se-mai-scade-din-net-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Netul nu este mereu suma care ajunge în cont. Din net se scad reținerile finale, iar ce rămâne este restul de plată. Restul de plată este suma virată în contul tău."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Reținerile din net sunt avansul luat în cursul lunii, ratele la bancă reținute prin angajator, popririle și alte rețineri stabilite prin lege sau prin acord. Un avans de 1.000 de lei scade restul de plată cu 1.000 de lei, dar nu schimbă netul."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplu: net 4.680 de lei, avans 1.000 de lei, rată 500 de lei. Restul de plată este 4.680 minus 1.000 minus 500, adică 3.180 de lei. Fluturașul arată fiecare reținere pe un rând separat, cu suma ei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verifici restul de plată cu extrasul de cont. Suma din fluturaș trebuie să se potrivească cu suma virată. O diferență arată o reținere neînțeleasă sau o eroare de virament."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum verifici corectitudinea fluturașului",
+      "id": "cum-verifici-corectitudinea-fluturasului-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verificarea are cinci pași. Pasul 1: compari brutul din fluturaș cu salariul din contract, plus sporurile și orele din lună. Pasul 2: refaci CAS 25% și CASS 10% din brut. Pasul 3: verifici deducerea personală după grila pe brut și persoane în întreținere."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pasul 4: refaci baza impozabilă, brut minus CAS minus CASS minus deducere, și impozitul de 10% din ea. Pasul 5: scazi CAS, CASS și impozitul din brut și compari rezultatul cu netul din fluturaș."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă un rând nu se potrivește, notezi rândul și suma corectă. Discuți cu departamentul de salarizare și ceri explicația în scris. Păstrezi fluturașul și contractul, pentru că ele sunt dovada plății."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verifici calculul cu "
+            },
+            {
+              "text": "calculatorul de salariu net",
+              "href": "/calculator-salariu-net/"
+            },
+            {
+              "text": ", care arată CAS, CASS, deducerea și impozitul pentru brutul tău. Calculatorul folosește brutul de bază. Fluturașul include și elementele lunii, sporuri și ore suplimentare, așa că cele două pot diferi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "De ce diferă netul de pe fluturaș de cel din calculator?",
+      "id": "de-ce-difera-netul-de-pe-fluturas-de-cel-din-calculator-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Fluturașul include sporuri, ore suplimentare, concedii și rețineri din luna respectivă. Calculatorul folosește numai brutul de bază, fără aceste elemente din lună. Un spor de noapte sau câteva ore suplimentare cresc brutul lunii și schimbă netul."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Concediul de odihnă schimbă și el luna. Indemnizația de concediu se calculează pe media ultimelor 3 luni, nu pe brutul lunii curente. Netul din luna de concediu diferă de netul dintr-o lună lucrată complet."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tichetele de masă nu apar în brutul de bază. Ele se impozitează separat, cu CASS 10% și impozit 10%, fără CAS și fără CAM. Valoarea lor nominală nu intră în brutul din fluturaș."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "O lună incompletă, cu zile nelucrate sau cu concediu medical, scade brutul lunii. Calculatorul nu știe câte zile ai lucrat. El calculează o lună întreagă, la brutul de bază. Fluturașul arată luna reală, cu zilele lucrate în luna respectivă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-6",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce este fluturașul de salariu?",
+          "parts": [
+            [
+              {
+                "text": "Fluturașul de salariu este documentul cu detaliile plății lunare. El arată brutul, reținerile, netul și restul de plată, plus sporurile și orele lucrate."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se citește fluturașul, rând cu rând?",
+          "parts": [
+            [
+              {
+                "text": "Citești mai întâi brutul, apoi CAS 25% și CASS 10%, apoi deducerea personală și impozitul de 10%. Netul este brutul minus aceste rețineri, iar restul de plată scade din net reținerile finale."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce este restul de plată?",
+          "parts": [
+            [
+              {
+                "text": "Restul de plată este suma care ajunge în cont, după ce din net se scad reținerile precum ratele, popririle sau avansul luat. Netul și restul de plată nu sunt același lucru."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum verifici corectitudinea fluturașului?",
+          "parts": [
+            [
+              {
+                "text": "Refaci calculul cu brutul din contract și cu cotele în vigoare: CAS 25%, CASS 10%, impozit 10% și CAM 2,25% pentru angajator. Dacă un rând nu se potrivește, ceri lămuriri la departamentul de salarizare."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "De ce diferă netul de pe fluturaș de cel din calculator?",
+          "parts": [
+            [
+              {
+                "text": "Fluturașul include sporuri, ore suplimentare, concedii și rețineri din luna respectivă. Calculatorul folosește brutul de bază, fără aceste elemente din lună."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce faci dacă găsești o eroare pe fluturaș?",
+          "parts": [
+            [
+              {
+                "text": "Notezi rândul greșit și suma corectă, apoi discuți cu departamentul de salarizare. Păstrezi fluturașul și contractul, pentru că ele sunt dovada plății."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-7",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026: brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Sporuri salariale 2026: tipuri, procente și impozitare",
+                "href": "/sporuri-si-ore-suplimentare/"
+              }
+            ],
+            [
+              {
+                "text": "Zile lucrătoare 2026: calendar și zile libere legale",
+                "href": "/zile-lucratoare/"
+              }
+            ],
+            [
+              {
+                "text": "Deducere personală 2026: calcul și cine o primește",
+                "href": "/deducerea-personala/"
+              }
+            ],
+            [
+              {
+                "text": "Poprire salariu 2026: cât se poate reține",
+                "href": "/poprire-salariu/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-8",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015"
+              }
+            ],
+            [
+              {
+                "text": "Codul muncii, Legea nr. 53/2003"
+              }
+            ],
+            [
+              {
+                "text": "Hotărârea Guvernului nr. 146/2026"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

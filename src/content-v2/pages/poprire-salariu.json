@@ -1,0 +1,434 @@
+{
+  "id": 149,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "poprire-salariu",
+  "path": "/poprire-salariu",
+  "title": "Poprire salariu 2026: cât se poate reține",
+  "h1": "Poprire salariu 2026: cât se poate reține",
+  "seoTitle": "Poprire salariu 2026: cât se poate reține",
+  "seoDescription": "Poprire salariu 2026: afli cât se poate reține din salariu, ce obligații are angajatorul și ce drepturi ai ca salariat.",
+  "categories": [
+    "Salariu"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-25",
+  "author": "bilal",
+  "excerpt": "Poprirea salariului reține o parte din salariu pentru plata unei datorii, după regulile din lege. Angajatorul aplică reținerea din salariul net, iar salariatul păstrează mereu o parte din salariu pentru trai. Pagina arată limitele de reținere, obligațiile angajatorului și drepturile salariatului.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Poprirea salariului reține o parte din salariu pentru plata unei datorii, după regulile din lege. Angajatorul aplică reținerea din salariul net, iar salariatul păstrează mereu o parte din salariu pentru trai. Pagina arată limitele de reținere, obligațiile angajatorului și drepturile salariatului."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Poprirea nu o decide angajatorul și nu o decide creditorul direct. Ea se dispune de executorul judecătoresc, pe baza unui titlu executoriu, cum ar fi o hotărâre judecătorească sau un contract cu clauză executorie. Angajatorul primește adresa de poprire și aplică reținerea din salariu, ca terț poprit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este poprirea salariului",
+      "id": "ce-este-poprirea-salariului-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Poprirea salariului este măsura prin care o parte din salariul net se reține lunar și se plătește creditorului, până la stingerea datoriei. Ea se aplică la salariu și la alte venituri periodice ale salariatului, cum ar fi indemnizațiile lunare. Poprirea se face din venitul net, după reținerea CAS, CASS și a impozitului pe venit."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Procedura începe la executorul judecătoresc. Creditorul cere executorului înființarea popririi, pe baza titlului executoriu. Executorul trimite adresa de poprire către angajator. Angajatorul reține suma din salariu și o virează către executor sau direct către creditor, după cum arată adresa de poprire. Salariatul primește înștiințare despre poprire și despre sumele reținute."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Poprirea salariului este diferită de reținerea ratelor la bancă prin acord cu salariatul. La poprire, reținerea se face pe baza titlului executoriu, fără acordul salariatului. Salariatul nu oprește poprirea prin simpla lui cerere către angajator. Oprirea ei cere plata datoriei, o hotărâre judecătorească sau un act de încetare de la executor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Poprire salariu: cât se reține din salariu",
+      "id": "poprire-salariu-cat-se-retine-din-salariu-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Limitele pentru poprire salariu stau în articolul 729 din Codul de procedură civilă. Pentru datorii obișnuite, cum ar fi un credit bancar sau o datorie către o persoană, reținerea este de cel mult o treime din venitul net lunar. Pentru pensia de întreținere, cum ar fi pensia alimentară pentru copil, reținerea este de cel mult jumătate din venitul net lunar."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Poprire salariu: exemplu de calcul"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Poprire salariu: tip de datorie"
+                }
+              ],
+              [
+                {
+                  "text": "Cota maximă din net"
+                }
+              ],
+              [
+                {
+                  "text": "Exemplu la net 5.000 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Datorii obișnuite, credit sau împrumut"
+                }
+              ],
+              [
+                {
+                  "text": "1 din 3 din venitul net"
+                }
+              ],
+              [
+                {
+                  "text": "1.666,67 lei reținuți"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Pensie de întreținere, pensie alimentară"
+                }
+              ],
+              [
+                {
+                  "text": "1 din 2 din venitul net"
+                }
+              ],
+              [
+                {
+                  "text": "2.500 lei reținuți"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Mai multe popriri în același timp"
+                }
+              ],
+              [
+                {
+                  "text": "1 din 2 din venitul net, cumulat"
+                }
+              ],
+              [
+                {
+                  "text": "2.500 lei reținuți în total"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La un salariu net de 5.000 de lei, poprirea pentru o datorie obișnuită reține cel mult 1.666,67 lei pe lună, adică o treime din net. Salariatul primește 3.333,33 lei în mână. Pentru pensia de întreținere, reținerea ajunge la 2.500 de lei pe lună, adică jumătate din net, iar salariatul primește 2.500 de lei în mână."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Legea lasă salariatului un minim protejat, egal cu jumătate din salariul minim net. Salariul minim net este 2.699 de lei în iulie-decembrie 2026, deci minimul protejat este 1.349,50 lei. La un salariu net de 2.699 de lei, poprirea pentru o datorie obișnuită reține 899,67 lei, iar salariatul primește 1.799,33 lei. Pentru pensia de întreținere, reținerea este 1.349,50 lei, iar salariatul primește exact minimul protejat de 1.349,50 lei. Verifică netul cu calculatorul de salariu net înainte de a socoti reținerea."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Obligațiile angajatorului",
+      "id": "obligatiile-angajatorului-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Angajatorul, ca terț poprit, are obligații clare. El primește adresa de poprire, verifică datele salariatului și aplică reținerea din primul salariu după primirea adresei. El calculează reținerea din venitul net, cu respectarea limitei de o treime sau de jumătate, și virează suma reținută către executor sau către creditor, în termenul din adresa de poprire."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Angajatorul arată salariatului adresa de poprire și calculul reținerilor, pe fluturașul de salariu și la cerere. El ține evidența sumelor reținute și a soldului datoriei, după datele primite de la executor. Angajatorul care nu aplică poprirea răspunde pentru sumele nereținute, în condițiile legii."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Angajatorul nu reține peste limita legală, deși adresa de poprire cere o sumă mai mare. Limita din articolul 729 din Codul de procedură civilă se aplică întotdeauna. Dacă două adrese de poprire ajung la același angajator, el aplică ambele rețineri în limita cumulată de jumătate din venitul net și anunță executorii despre situație."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Drepturile salariatului",
+      "id": "drepturile-salariatului-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Salariatul păstrează mereu minimul protejat de 1.349,50 lei din salariul net, egal cu jumătate din salariul minim net. Nicio poprire nu scade venitul în mână sub acest minim, cu excepția pensiei de întreținere, unde reținerea ajunge până la minimul protejat, nu sub el. Salariatul are dreptul să vadă adresa de poprire și calculul reținerilor, la cerere, de la angajator."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Anumite venituri nu se popresc. Alocația de stat pentru copii, ajutorul de maternitate și diurna nu intră sub poprire. Salariatul ale cărui venituri exceptate au fost reținute greșit cere angajatorului corectarea reținerii și, la nevoie, se adresează executorului judecătoresc."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Salariatul contestă poprirea în instanță când reținerea depășește limita legală, când titlul executoriu nu este valabil sau când datoria a fost deja plătită. Contestația se depune la instanța de executare, în termenul din lege. Păstrează fluturașii de salariu ca dovadă a sumelor reținute, pentru că ei arată luna, netul și reținerea aplicată."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Mai multe popriri",
+      "id": "mai-multe-popriri-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Un salariat cu mai multe datorii primește mai multe adrese de poprire, de la executori diferiți. Reținerile se cumulează, dar totalul lor nu trece de jumătate din venitul net lunar. La un net de 5.000 de lei, două popriri pentru datorii obișnuite rețin împreună cel mult 2.500 de lei, nu câte o treime fiecare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pensia de întreținere se plătește cu prioritate față de datoriile obișnuite. Angajatorul reține mai întâi pensia de întreținere, până la jumătate din net, iar datoria obișnuită primește numai suma care rămâne până la limita cumulată de jumătate. Când limita cumulată este atinsă, executorii așteaptă stingerea primei datorii înainte de a primi sume din salariu."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Poprirea pe salariu se aplică și la poprirea ANAF, pentru datorii fiscale. ANAF trimite adresa de poprire către angajator, iar regulile de reținere sunt aceleași. Salariatul cu poprire ANAF verifică datoria fiscală la ANAF și cere lămuriri despre suma urmărită înainte de a contesta reținerea."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Când încetează poprirea",
+      "id": "cand-inceteaza-poprirea-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Poprirea încetează când datoria este plătită integral. Executorul trimite actul de încetare către angajator, iar angajatorul oprește reținerile din salariul următor. Salariatul care plătește datoria cere executorului actul de încetare și verifică pe fluturașul următor că reținerea a dispărut."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Poprirea încetează și prin hotărâre judecătorească de suspendare sau de anulare a executării, ori prin stingerea titlului executoriu. La încetarea contractului de muncă, poprirea pe salariu încetează, pentru că nu mai există salariu de reținut. Creditorul urmărește atunci alte venituri sau bunuri ale fostului salariat, prin executor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-7",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Cine dispune poprirea salariului?",
+          "parts": [
+            [
+              {
+                "text": "Poprirea se dispune de executorul judecătoresc, pe baza unui titlu executoriu. Angajatorul primește adresa de poprire și aplică reținerea din salariu, ca terț poprit."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Din ce venituri se face poprire?",
+          "parts": [
+            [
+              {
+                "text": "Poprirea se face din salariu și din alte venituri periodice ale salariatului. Veniturile exceptate de lege, cum ar fi alocația pentru copii, ajutorul de maternitate și diurna, nu se popresc."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Poprire salariu: cât se reține din net?",
+          "parts": [
+            [
+              {
+                "text": "Pentru datorii obișnuite se reține cel mult o treime din venitul net. Pentru pensia de întreținere se reține cel mult jumătate din venitul net. Salariatul păstrează mereu minimul protejat de 1.349,50 lei."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Salariatul este anunțat despre poprire?",
+          "parts": [
+            [
+              {
+                "text": "Da, salariatul este anunțat despre poprire și despre sumele reținute. Angajatorul îi arată adresa de poprire și calculul reținerilor, pe fluturașul de salariu și la cerere."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Poprirea încetează dacă plătești datoria?",
+          "parts": [
+            [
+              {
+                "text": "Da, poprirea încetează când datoria este plătită integral. Executorul trimite actul de încetare, iar angajatorul oprește reținerile din salariul următor."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce faci dacă reținerea depășește limita legală?",
+          "parts": [
+            [
+              {
+                "text": "Dacă reținerea depășește limita legală, contești poprirea în instanță, la instanța de executare. Păstrează fluturașii de salariu ca dovadă a sumelor reținute."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-8",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026, brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Salariu minim pe economie 2026, 4.325 lei brut și 2.699 lei net",
+                "href": "/salariu-minim-pe-economie/"
+              }
+            ],
+            [
+              {
+                "text": "Fluturaș de salariu, cum se citește și cum verifici calculul",
+                "href": "/fluturasul-de-salariu/"
+              }
+            ],
+            [
+              {
+                "text": "Cost total angajator 2026, cât costă un salariu",
+                "href": "/costul-total-pentru-angajator/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-9",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul de procedură civilă, Legea nr. 134/2010, articolul 729"
+              }
+            ],
+            [
+              {
+                "text": "Codul muncii, Legea nr. 53/2003"
+              }
+            ],
+            [
+              {
+                "text": "Hotărârea Guvernului nr. 146/2026 privind salariul minim brut"
+              }
+            ],
+            [
+              {
+                "text": "Legea nr. 188/2000 privind executorii judecătorești"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

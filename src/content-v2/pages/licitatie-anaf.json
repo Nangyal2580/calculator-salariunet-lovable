@@ -1,0 +1,765 @@
+{
+  "id": 562,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "licitatie-anaf",
+  "path": "/licitatie-anaf",
+  "title": "Licitație ANAF 2026: ghid de participare",
+  "h1": "Licitație ANAF 2026: ghid de participare",
+  "seoTitle": "Licitație ANAF 2026: cum participi și ce plătești",
+  "seoDescription": "Licitațiile ANAF se țin online, pe eLicitațiiANAF. Vezi unde găsești anunțurile, taxa de participare de 10%, pașii de licitare și ce plătești după ce câștigi.",
+  "categories": [
+    "Salariu"
+  ],
+  "date": "2026-11-26",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "O licitație ANAF este vânzarea online a unui bun sechestrat sau intrat în proprietatea privată a statului. ANAF vinde bunul ca să recupereze datoriile fiscale neplătite.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "O licitație ANAF este vânzarea online a unui bun sechestrat sau intrat în proprietatea privată a statului. ANAF vinde bunul ca să recupereze datoriile fiscale neplătite."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Din 30 martie 2026, licitațiile se țin pe platforma eLicitațiiANAF, la adresa elicitatii.anaf.ro. Anunțurile se văd fără cont. Ca să participi, îți faci cont în Spațiul Privat Virtual, SPV, și plătești taxa de participare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pe scurt",
+      "id": "pe-scurt-1",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Subiect"
+                }
+              ],
+              [
+                {
+                  "text": "Regula"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Licitație ANAF"
+                }
+              ],
+              [
+                {
+                  "text": "Online, pe eLicitațiiANAF"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Publicitate"
+                }
+              ],
+              [
+                {
+                  "text": "30 de zile"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Durată"
+                }
+              ],
+              [
+                {
+                  "text": "5, 7 sau 10 zile, după valoarea bunului"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Taxă de participare"
+                }
+              ],
+              [
+                {
+                  "text": "10% din prețul de pornire"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Pas de licitare"
+                }
+              ],
+              [
+                {
+                  "text": "15%, 10% sau 5%, după valoarea bunului"
+                }
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce se vinde la licitație",
+      "id": "ce-se-vinde-la-licitatie-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La licitație ajung bunuri imobile și bunuri mobile. Ajung și fructe neculese și recolte prinse de rădăcini, sau ansambluri de bunuri. Bunurile vin din două locuri: din executări silite pentru datorii fiscale neplătite și din măsuri dispuse în dosare penale, prin hotărâri judecătorești."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Bunurile sechestrate sunt bunurile unui datornic, luate de organul de executare silită ca să se stingă datoria. Bunurile intrate în proprietatea privată a statului sunt bunuri confiscate sau intrate în proprietatea statului pe alte căi legale. Pe ambele le găsești pe aceeași platformă. Pe platformă se vând și produse confiscate."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "ANAF nu răspunde pentru vicii ascunse ale bunurilor. Bunurile au fost folosite și le poți vedea înainte să licitezi, în perioada de publicitate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum funcționează o licitație ANAF",
+      "id": "cum-functioneaza-o-licitatie-anaf-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Vânzările la licitațiile ANAF se fac electronic, prin platformă."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Fiecare bun stă 30 de zile la publicitate, în secțiunea Publicitate bunuri. Aici vezi poze, descriere și prețul de pornire. Poți cere programarea unei vizionări, în zilele și la orele afișate pe platformă."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "După cele 30 de zile, bunul trece în secțiunea Licitație bunuri. Licitația durează 5 zile pentru bunuri evaluate sub 20.000 de lei, 7 zile pentru bunuri între 20.000 de lei și 50.000 de lei și 10 zile pentru bunuri de cel puțin 50.000 de lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă în ultimele 15 minute se depune o ofertă, licitația se prelungește cu 60 de minute. Regula se repetă cât timp vin oferte noi în ultimele 15 minute. Dacă platforma nu funcționează în ultimele 15 minute, licitația se prelungește cu 24 de ore."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Prețul de pornire pleacă de la prețul de evaluare. Dacă bunul nu se vinde, prețul de pornire scade la licitațiile următoare."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Licitația"
+                }
+              ],
+              [
+                {
+                  "text": "Bunuri sechestrate"
+                }
+              ],
+              [
+                {
+                  "text": "Bunuri ale statului"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Prima"
+                }
+              ],
+              [
+                {
+                  "text": "100% din prețul de evaluare"
+                }
+              ],
+              [
+                {
+                  "text": "100% din prețul de evaluare"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "A doua"
+                }
+              ],
+              [
+                {
+                  "text": "Prețul de evaluare minus 25%"
+                }
+              ],
+              [
+                {
+                  "text": "Prețul de evaluare minus cel mult 25%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "A treia"
+                }
+              ],
+              [
+                {
+                  "text": "Prețul de evaluare minus 50%"
+                }
+              ],
+              [
+                {
+                  "text": "Prețul de evaluare minus cel mult 50%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "A patra"
+                }
+              ],
+              [
+                {
+                  "text": "Prețul de evaluare minus 50%"
+                }
+              ],
+              [
+                {
+                  "text": "Prețul de evaluare minus cel mult 75%"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă bunul sechestrat nu se vinde nici la a patra licitație, licitațiile se reiau cel mult 12 luni de la data încărcării bunului pe platformă. Prețul de pornire nu poate fi mai mic de 50% din prețul de evaluare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Evaluarea se face înainte de valorificare, de organul de executare silită, prin experți evaluatori proprii sau independenți."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Unde găsești anunțurile",
+      "id": "unde-gasesti-anunturile-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Anunțurile de licitație stau pe elicitatii.anaf.ro, în cele două secțiuni: Publicitate bunuri și Licitație bunuri. Le vezi fără cont. Când un bun trece de la publicitate la licitație, îl găsești în secțiunea a doua."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Anunțurile arată bunuri scoase la licitație de ANAF, cu preț de pornire și descriere. Pe platformă se publică anunțuri ANAF de valorificare a bunurilor, cu 30 de zile înainte de licitație. Pentru fiecare termen de licitație se face o publicitate nouă. Debitorul, titularii drepturilor reale și alte persoane interesate primesc înștiințare cu data și ora licitației."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Bunurile intrate în proprietatea statului se pot vinde și direct, fără licitație. Anunțurile de vânzare directă le publică administrația județeană a finanțelor publice, pentru județul ei. Cererea de cumpărare se depune la sediul administrației."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cine poate participa",
+      "id": "cine-poate-participa-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Poate participa orice persoană fizică de peste 18 ani, cu domiciliu fiscal în România, înrolată în Spațiul Privat Virtual. Poate participa și o persoană juridică, prin reprezentantul ei legal. Persoanele fără domiciliu fiscal în România se înrolează printr-un formular web de pe portalul ANAF."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Te autentifici cu certificat digital sau cu utilizator, parolă și cod OTP. Contul de utilizator îl creezi pe portalul anaf.ro, prin formularul de înrolare în SPV."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă licitezi ca firmă, "
+            },
+            {
+              "text": "verifici firma după CUI",
+              "href": "/verificare-firma-anaf/"
+            },
+            {
+              "text": " înainte să te înscrii."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La semnarea actelor pentru un bun intrat în proprietatea statului, prezinți certificat de atestare fiscală. ANAF poate verifica electronic că nu ai obligații restante. Fără acest certificat sau fără verificarea electronică, nu semnezi actele."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cât costă să participi",
+      "id": "cat-costa-sa-participi-6",
+      "blocks": [
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Taxa de participare la o licitație ANAF"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Taxa de participare este 10% din prețul de pornire al licitației. O plătești cu cardul online, prin ordin de plată sau prin mandat poștal, în contul de la Trezorerie afișat pe platformă, la secțiunea Înscriere Licitație."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La plata prin ordin de plată sau prin mandat poștal, treci numărul licitației, ID licitație, în câmpul număr de evidență a plății. Fără el, plata nu se validează. Procesarea prin ordin sau mandat poate dura până la 3 zile lucrătoare. Plata cu cardul online se procesează rapid."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Înscrie-te și plătește taxa cel târziu cu 24 de ore înainte ca licitația să se încheie. Dacă plata prin ordin ajunge după încheiere, nu mai poți licita."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă nu câștigi, taxa ți se restituie în maximum 5 zile, în același cont din care ai plătit. Taxa nu se restituie dacă refuzi să semnezi procesul-verbal sau dacă nu achiți prețul în termen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum licitezi, pas cu pas",
+      "id": "cum-licitezi-pas-cu-pas-7",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Pasul 1: îți faci cont SPV pe anaf.ro și te autentifici pe platformă."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 2: alegi bunul din secțiunea Publicitate bunuri sau Licitație bunuri și îl vizionezi în perioada de publicitate."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 3: te înscrii la licitație și încarci documentele cerute."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 4: plătești taxa de participare, 10% din prețul de pornire."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 5: depui oferte până la închiderea licitației."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Fiecare ofertă nouă crește prețul cu pasul de licitare. Pasul este 15% pentru bunuri cu preț de pornire sub 20.000 de lei, 10% pentru bunuri între 20.000 de lei și 50.000 de lei și 5% pentru bunuri peste 50.000 de lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Câștigă ofertantul cu cel mai mare preț la închiderea licitației. Dacă ești singurul ofertant și oferi cel puțin prețul de pornire, câștigi tu. În anumite situații prevăzute de lege, bunul se poate adjudeca sub prețul de pornire, dar nu sub 25% din valoarea de evaluare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce se întâmplă după ce câștigi",
+      "id": "ce-se-intampla-dupa-ce-castigi-8",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La final primești procesul-verbal cu desfășurarea și rezultatul licitației, semnat electronic. Plătești prețul în maximum 5 zile de la comunicarea lui. Plătești integral sau, pentru bunurile sechestrate, un avans de minimum 50% din prețul de adjudecare și restul în rate."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Plata în rate are dobândă. Diferența de preț sub 5.000 de lei nu se poate plăti în rate. Diferența se plătește în cel mult 12 luni pentru bunuri mobile și în cel mult 24 de luni pentru bunuri imobile."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "După ce ANAF confirmă plata, te prezinți la organul de executare sau de valorificare. Acolo se întocmesc procesul-verbal de adjudecare, procesul-verbal de predare-primire a bunului și factura fiscală."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă ești plătitor de TVA, factura intră în "
+            },
+            {
+              "text": "decontul de TVA",
+              "href": "/decont-tva/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Dacă nu plătești prețul",
+      "id": "daca-nu-platesti-pretul-9",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă nu achiți prețul în termen, taxa de participare se reține și ajunge venit la bugetul de stat. Licitația se reia în 10 zile de la adjudecare, de la același preț de pornire."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Plătești cheltuielile noii licitații. Dacă bunul se vinde la noua licitație cu un preț mai mic decât cel oferit de tine, plătești și diferența de preț."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Verificarea dosarului de executare",
+      "id": "verificarea-dosarului-de-executare-10",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Un bun ajunge la licitație după executarea silită. ANAF îți trimite somația. Dacă în 15 zile de la comunicarea somației nu stingi datoria și nu ceri medierea, executarea continuă. Urmează sechestrul bunurilor. Dacă datoria nu se stinge în 15 zile de la procesul-verbal de sechestru, organul de executare trece la valorificarea bunurilor sechestrate."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Executarea silită se face în limita a 150% din valoarea creanțelor fiscale, cu cheltuielile de executare incluse."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Ca să vezi stadiul dosarului tău de executare, intri în contul SPV. ANAF îți comunică actele de executare prin SPV: somația, titlul executoriu, popririle. Dacă nu ai cont SPV, cauți dosarul la organul fiscal care a pornit executarea."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Executarea silită poate continua și cu poprirea. Vezi "
+            },
+            {
+              "text": "cum funcționează poprirea salariului",
+              "href": "/poprire-salariu/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă un act de executare încalcă legea, faci contestație la executare în 15 zile, la instanța judecătorească competentă. Contestația se judecă în procedură de urgență."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-11",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Unde găsesc licitațiile ANAF?",
+          "parts": [
+            [
+              {
+                "text": "Pe elicitatii.anaf.ro, în secțiunile Publicitate bunuri și Licitație bunuri. Anunțurile se văd fără cont. Platforma funcționează din 30 martie 2026."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cine poate participa la licitațiile ANAF?",
+          "parts": [
+            [
+              {
+                "text": "Orice persoană fizică de peste 18 ani, cu domiciliu fiscal în România și cont în Spațiul Privat Virtual. Persoanele juridice participă prin reprezentantul legal. Persoanele fără domiciliu fiscal în România se înrolează printr-un formular web de pe portalul ANAF."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cât este taxa de participare la licitațiile ANAF?",
+          "parts": [
+            [
+              {
+                "text": "10% din prețul de pornire al licitației. O plătești cu cardul online, prin ordin de plată sau prin mandat poștal. Dacă nu câștigi, ți se restituie în maximum 5 zile, în același cont din care ai plătit."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cât durează licitația ANAF?",
+          "parts": [
+            [
+              {
+                "text": "Licitația durează 5 zile pentru bunuri sub 20.000 de lei, 7 zile pentru bunuri între 20.000 de lei și 50.000 de lei și 10 zile pentru bunuri de cel puțin 50.000 de lei. Înainte de licitație, bunul stă 30 de zile la publicitate."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Pot vedea bunul înainte să licitez?",
+          "parts": [
+            [
+              {
+                "text": "Da. În perioada de publicitate, de 30 de zile, te programezi pentru vizionare din platformă, în zilele și la orele afișate. ANAF nu răspunde pentru vicii ascunse, așa că vezi bunul înainte să oferi un preț."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce plătesc după ce câștig licitația?",
+          "parts": [
+            [
+              {
+                "text": "Prețul în maximum 5 zile de la comunicarea procesului-verbal cu rezultatul licitației. Pentru bunurile sechestrate poți plăti un avans de minimum 50% și restul în rate, cu dobândă. După confirmarea plății primești procesul-verbal de adjudecare, procesul-verbal de predare-primire și factura fiscală."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum verifici un dosar de executare?",
+          "parts": [
+            [
+              {
+                "text": "Actele dosarului de executare silită ajung la tine prin SPV, Spațiul Privat Virtual al ANAF: somația, titlul executoriu și popririle. Dacă nu ai cont SPV, cauți dosarul la organul fiscal care a pornit executarea. Dacă un act încalcă legea, faci contestație la executare în 15 zile, la instanța competentă."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce se întâmplă dacă bunul nu se vinde la licitație?",
+          "parts": [
+            [
+              {
+                "text": "Prețul de pornire scade la licitațiile următoare. La a doua licitație, prețul de pornire este prețul de evaluare minus 25%. La a treia și la a patra, minus 50%. Dacă bunul sechestrat nu se vinde nici la a patra licitație, licitațiile se reiau cel mult 12 luni, cu un preț de pornire de minimum 50% din prețul de evaluare."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-12",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Verificare firmă ANAF după CUI: ghid complet",
+                "href": "/verificare-firma-anaf/"
+              }
+            ],
+            [
+              {
+                "text": "Decont TVA și e-TVA 2026: D300 și decontul precompletat",
+                "href": "/decont-tva/"
+              }
+            ],
+            [
+              {
+                "text": "Poprire salariu 2026: cât se poate reține",
+                "href": "/poprire-salariu/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-13",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Legea nr. 207/2015 privind Codul de procedură fiscală, art. 227, 230, 232, 247, 252, 253, 255 și 260"
+              }
+            ],
+            [
+              {
+                "text": "Ordinul președintelui ANAF nr. 354/2026 privind aprobarea Procedurii de vânzare la licitație, prin mijloace electronice, a bunurilor sechestrate și a celor intrate, potrivit legii, în proprietatea privată a statului"
+              }
+            ],
+            [
+              {
+                "text": "Termenii și condițiile platformei eLicitațiiANAF"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, comunicat de presă din 24 martie 2026, lansarea platformei eLicitațiiANAF"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, Stingerea creanțelor fiscale prin executare silită, prezentare DGRFP Ploiești, 11 august 2026"
+              }
+            ],
+            [
+              {
+                "text": "Ordonanța Guvernului nr. 14/2007 și Hotărârea Guvernului nr. 731/2007, valorificarea bunurilor intrate în proprietatea privată a statului"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "id": 144,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "reges-online",
+  "path": "/reges-online",
+  "title": "REGES-Online 2026: registrul salariaților",
+  "h1": "REGES-Online 2026: registrul salariaților",
+  "seoTitle": "REGES-Online 2026: registrul salariaților",
+  "seoDescription": "REGES-Online 2026: afli ce este registrul salariaților, cine îl folosește, ce se înregistrează și care sunt termenele.",
+  "categories": [
+    "Salariu"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "REGES-Online este registrul general de evidență a salariaților, în formă online. Angajatorii înregistrează aici contractele de muncă, iar salariații își văd propriile date din registru. Pagina arată cine folosește registrul, ce se înregistrează, termenele care se aplică și amenzile pentru neînregistrare.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "REGES-Online este registrul general de evidență a salariaților, în formă online. Angajatorii înregistrează aici contractele de muncă, iar salariații își văd propriile date din registru. Pagina arată cine folosește registrul, ce se înregistrează, termenele care se aplică și amenzile pentru neînregistrare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Sistemul a pornit la 1 aprilie 2025, prin Hotărârea Guvernului nr. 295/2025. El înlocuiește registrul vechi REVISAL și aplicația anterioară. Vechea metodologie a registrului era HG 500/2011. Angajatorii au avut 6 luni să se înregistreze în noul sistem, iar datele vechi au trecut în noul registru."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este REGES-Online",
+      "id": "ce-este-reges-online-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Registrul general de evidență a salariaților ține evidența tuturor contractelor individuale de muncă din România. Inspecția Muncii administrează sistemul și primește datele de la angajatori. Datele din registru dovedesc vechimea în muncă, salariul de bază, funcția și norma de lucru a fiecărui salariat."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Diferența față de vechiul sistem stă în modul de lucru. Înregistrările se fac direct online, fără fișiere transmise separat și fără aplicație instalată pe calculatorul firmei. Angajatorul intră în contul lui, completează datele și le trimite în sistem. Sistemul păstrează istoricul fiecărui contract, de la încheiere până la încetare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Registrul servește trei părți. Angajatorul își ține evidența contractelor într-un singur loc. Salariatul își verifică datele fără să ceară adeverințe de la firmă. Inspecția Muncii verifică dacă angajatorii respectă legea muncii, pe baza datelor din registru."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cine îl folosește",
+      "id": "cine-il-foloseste-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Orice angajator cu salariați folosește registrul. Regula se aplică firmelor cu răspundere limitată, persoanelor fizice autorizate cu salariați, instituțiilor publice și oricărei persoane fizice care angajează personal cu contract de muncă. Contractul de mandat versus contractul de muncă: mandatul, inclusiv cel al administratorului, nu intră în registru, pentru că nu este contract de muncă și nu aduce vechime în muncă. Diferența dintre contractul de mandat și contractul de muncă este că numai contractul de muncă se înregistrează în registru. Diferența între cele două contracte este că numai contractul de muncă aduce vechime în muncă. Mărimea firmei nu schimbă obligația. Un angajator cu un singur salariat înregistrează contractul la fel ca o firmă cu 500 de salariați."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "REGES-Online: autentificare și creare cont"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Contul de angajator se creează pe platforma Inspecției Muncii, cu semnătură electronică. Persoana care administrează contul firmei se autentifică cu datele ei și cu semnătura electronică a firmei. După crearea contului, angajatorul adaugă salariații și contractele lor. Salariatul își face un cont separat, ca persoană fizică, pentru a-și vedea propriile date. Autentificarea salariatului se face cu datele lui de identificare, pe aceeași platformă."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Firmele care au lucrat cu vechiul REVISAL au trecut datele în noul sistem în perioada de tranziție de 6 luni. După trecerea la noul sistem, aplicația veche nu se mai folosește pentru înregistrări noi. Dacă o firmă nu a făcut trecerea la timp, ea trebuie să își creeze contul și să își înregistreze contractele active fără întârziere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce se înregistrează",
+      "id": "ce-se-inregistreaza-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Angajatorul înregistrează încheierea, modificarea, suspendarea și încetarea fiecărui contract individual de muncă. Pentru fiecare contract se trec datele salariatului, funcția, salariul de bază brut, norma de lucru, locul de muncă și data începerii activității. Se trece și repartizarea timpului de muncă. Orice schimbare a acestor date se înregistrează la fel, cu data de la care se aplică."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Eveniment înregistrat în REGES-Online"
+                }
+              ],
+              [
+                {
+                  "text": "Ce se trece în registru"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Contract nou"
+                }
+              ],
+              [
+                {
+                  "text": "Datele salariatului, funcția, salariul de bază brut, norma, locul de muncă, data începerii"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Modificare de contract"
+                }
+              ],
+              [
+                {
+                  "text": "Noul salariu, noua funcție sau noua normă, cu data de la care se aplică schimbarea"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Suspendare de contract"
+                }
+              ],
+              [
+                {
+                  "text": "Motivul suspendării și perioada în care contractul este suspendat"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Încetare de contract"
+                }
+              ],
+              [
+                {
+                  "text": "Data încetării și temeiul legal al încetării contractului de muncă"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pe lângă contracte, angajatorul înregistrează și datele despre salariați care țin de evidența muncii. Fiecare înregistrare rămâne în istoric, iar corectarea unei date greșite se face printr-o nouă înregistrare, nu prin ștergerea celei vechi. Istoricul complet arată parcursul salariatului la firmă, de la angajare până la plecare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Termenele de înregistrare",
+      "id": "termenele-de-inregistrare-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Contractul nou se înregistrează înainte de începerea activității salariatului. Salariatul nu începe munca fără contract înregistrat. Regula aceasta este cea mai strictă din sistem, pentru că munca fără contract înregistrat înseamnă muncă nedeclarată."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Hotărârea Guvernului nr. 295/2025 fixează termenul pentru fiecare tip de înregistrare. Modificările de contract, suspendările și încetările au termenele lor, trecute în hotărâre. Verifică termenul pentru tipul tău de modificare înainte de a trimite datele, pentru că o înregistrare târzie se sancționează la fel ca o înregistrare lipsă."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Perioada de tranziție la noul sistem a durat 6 luni de la 1 aprilie 2025. În acest interval, angajatorii și-au creat conturile și au trecut datele din vechiul registru în noul sistem. După încheierea perioadei de tranziție, înregistrările se fac numai în noul sistem, iar termenele din hotărâre se aplică tuturor angajatorilor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Verificarea datelor de către salariat",
+      "id": "verificarea-datelor-de-catre-salariat-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Salariatul își vede contractul, salariul de bază, funcția, norma și vechimea din contul lui din sistem. Verificarea se face online, fără adeverință de la angajator și fără drum la inspectoratul teritorial de muncă. Îți verifici contractul de muncă după CNP, din contul tău de salariat. Extrasul de salariat din registru arată contractele tale, salariul de bază și vechimea. Dacă o dată din registru este greșită, salariatul cere angajatorului corectarea ei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verificarea regulată a datelor ajută la pensie și la alte drepturi legate de vechime. Vechimea din registru contează la stagiul de cotizare și la sporul de vechime. Un salariu trecut greșit în registru schimbă baza de calcul pentru indemnizații și pentru pensie, așa că merită verificat la fiecare modificare de contract."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă angajatorul nu corectează o dată greșită, salariatul se adresează inspectoratului teritorial de muncă (ITM) din județul unde lucrează. Ghidul de utilizare REGES-Online este publicat de Inspecția Muncii pentru platforma reges.inspectiamuncii.ro. Inspectoratul verifică datele din registru și cere angajatorului corectarea lor. Salariatul păstrează fluturașii de salariu și contractul de muncă drept dovadă a datelor corecte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Amenzi pentru neînregistrare",
+      "id": "amenzi-pentru-neinregistrare-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Neînregistrarea contractelor la timp atrage amenzi, potrivit legii. Munca fără contract înregistrat se sancționează distinct și mai aspru decât o înregistrare târzie a unei modificări. Controlul îl face Inspecția Muncii, prin inspectoratele teritoriale de muncă, pe baza datelor din registru și a verificărilor la sediul firmei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Inspectorii verifică dacă fiecare salariat găsit la lucru are contract înregistrat și dacă datele din registru se potrivesc cu realitatea din firmă. O firmă care nu are cont în sistem sau care nu și-a înregistrat contractele primește amendă și termen de remediere. La un control repetat, lipsa înregistrărilor se sancționează din nou."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Cea mai sigură protecție este înregistrarea la timp. Înregistrează contractul nou înainte de prima zi de lucru a salariatului, treci modificările în termenul din hotărâre și verifică lunar dacă datele din registru se potrivesc cu contractele din firmă. O verificare lunară de câteva minute te ferește de amenzi și de corecturi grele la control."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-7",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce este REGES-Online?",
+          "parts": [
+            [
+              {
+                "text": "REGES-Online este registrul general de evidență a salariaților, în formă online. El ține evidența contractelor de muncă din România și este administrat de Inspecția Muncii."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cu ce diferă REGES-Online de registrul vechi?",
+          "parts": [
+            [
+              {
+                "text": "Noul sistem înlocuiește registrul vechi REVISAL și aplicația anterioară. Înregistrările se fac direct online, fără fișiere transmise separat și fără aplicație instalată pe calculator."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce trebuie să înregistreze angajatorul?",
+          "parts": [
+            [
+              {
+                "text": "Angajatorul înregistrează încheierea, modificarea, suspendarea și încetarea fiecărui contract de muncă. Pentru fiecare contract se trec funcția, salariul de bază brut, norma, locul de muncă și data începerii activității."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Când se înregistrează un contract nou?",
+          "parts": [
+            [
+              {
+                "text": "Contractul nou se înregistrează înainte de începerea activității salariatului. Salariatul nu începe munca fără contract înregistrat în sistem."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum își verifică salariatul datele?",
+          "parts": [
+            [
+              {
+                "text": "Salariatul își verifică datele din registru prin contul lui din sistem. Dacă găsește o eroare, cere angajatorului corectarea datelor. Dacă angajatorul nu corectează, salariatul se adresează inspectoratului teritorial de muncă."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se face autentificarea în REGES-Online?",
+          "parts": [
+            [
+              {
+                "text": "Autentificarea angajatorului se face pe platforma Inspecției Muncii, cu semnătură electronică. Salariatul se autentifică separat, cu contul lui de persoană fizică, pe aceeași platformă."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Carnet de muncă online: ce este?",
+          "parts": [
+            [
+              {
+                "text": "Carnetul de muncă online este extrasul din REGES-Online. Salariatul își vede contractul, salariul de bază, funcția, norma și vechimea din contul lui din sistem, fără adeverință de la angajator."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-8",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026, brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Salariu minim pe economie 2026, 4.325 lei brut și 2.699 lei net",
+                "href": "/salariu-minim-pe-economie/"
+              }
+            ],
+            [
+              {
+                "text": "Transparența salarială 2026, ce trebuie să știi",
+                "href": "/transparenta-salariala/"
+              }
+            ],
+            [
+              {
+                "text": "Concediu paternal 2026, 10 sau 15 zile",
+                "href": "/concediu-paternal/"
+              }
+            ],
+            [
+              {
+                "text": "Protecția muncii 2026: Legea 319/2006, pe scurt",
+                "href": "/protectia-muncii/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-9",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Hotărârea Guvernului nr. 295/2025 privind registrul general de evidență a salariaților"
+              }
+            ],
+            [
+              {
+                "text": "Inspecția Muncii, reges.inspectiamuncii.ro"
+              }
+            ],
+            [
+              {
+                "text": "Codul muncii, Legea nr. 53/2003"
+              }
+            ],
+            [
+              {
+                "text": "Monitorul Oficial, publicarea Hotărârii Guvernului nr. 295/2025"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

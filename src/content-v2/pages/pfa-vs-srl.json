@@ -1,0 +1,477 @@
+{
+  "id": 147,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "pfa-vs-srl",
+  "path": "/pfa-vs-srl",
+  "title": "PFA vs SRL 2026: ce alegi și de ce",
+  "h1": "PFA vs SRL 2026: ce alegi și de ce",
+  "seoTitle": "PFA vs SRL 2026: ce alegi și de ce",
+  "seoDescription": "PFA vs SRL 2026: afli diferențele de răspundere, taxe și contabilitate dintre cele două forme și când convine fiecare.",
+  "categories": [
+    "Salariu"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-25",
+  "author": "bilal",
+  "excerpt": "Alegerea dintre PFA și SRL ține de răspundere, de taxe și de planurile tale de creștere. PFA înseamnă persoană fizică autorizată. Lucrezi pe numele tău, cu răspundere deplină și cu reguli simple. SRL înseamnă societate cu răspundere limitată. Firma este o persoană juridică separată de tine, cu răspundere limitată și cu reguli mai stricte.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Alegerea dintre PFA și SRL ține de răspundere, de taxe și de planurile tale de creștere. PFA înseamnă persoană fizică autorizată. Lucrezi pe numele tău, cu răspundere deplină și cu reguli simple. SRL înseamnă societate cu răspundere limitată. Firma este o persoană juridică separată de tine, cu răspundere limitată și cu reguli mai stricte."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Nicio formă nu este bună pentru toată lumea. PFA convine la început, cu activitate simplă și venituri mici. SRL convine când ai clienți mari, angajezi oameni sau vrei să îți protejezi patrimoniul personal. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este PFA",
+      "id": "ce-este-pfa-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "PFA este o persoană fizică autorizată să desfășoare o activitate economică independentă. Te înregistrezi la Oficiul Național al Registrului Comerțului, cu documente puține și cu taxe mici de înregistrare. Activitatea se desfășoară pe numele tău, iar veniturile se declară prin Declarația Unică, formularul 212."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La PFA, tu ești firma. Contractele cu clienții se semnează pe numele tău, ca persoană fizică autorizată. Veniturile intră în contul tău, iar cheltuielile activității se scad din venituri pentru a ajunge la venitul net. Impozitul se plătește pe venitul net, în sistem real, sau pe norma de venit, acolo unde norma se aplică activității tale."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Contabilitatea la PFA este simplă, în partidă simplă. Ții evidența veniturilor și a cheltuielilor, păstrezi facturile și depui Declarația Unică până la 25 mai 2027 pentru veniturile din 2026. Nu depui situații financiare anuale și nu ai bilanț. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este SRL",
+      "id": "ce-este-srl-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "SRL este o societate cu răspundere limitată, persoană juridică distinctă de asociați. Se înființează prin acte constitutive, cu capital social și cu înregistrare la Oficiul Național al Registrului Comerțului. Firma are cont bancar propriu, iar contractele cu clienții se semnează pe numele firmei, nu pe numele tău."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La SRL, banii firmei nu sunt banii tăi. Scoți bani din firmă prin salariu sau prin dividende, după aprobarea situațiilor financiare anuale. Firma plătește impozit pe veniturile microîntreprinderii sau impozit pe profit, după regimul ales. Contabilitatea este în partidă dublă și cere contabil angajat sau firmă de contabilitate."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "SRL are costuri de administrare mai mari decât PFA. Plătești contabilitate lunară și depui situații financiare anuale. În schimb, primești o structură care angajează oameni și semnează contracte mari fără să îți expună patrimoniul personal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "PFA vs SRL: răspunderea",
+      "id": "pfa-vs-srl-raspunderea-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Răspunderea este diferența cea mai mare dintre cele două forme. La PFA, răspunzi cu tot patrimoniul tău personal pentru datoriile activității. Dacă activitatea intră în datorii, creditorii se îndreaptă asupra bunurilor tale personale, nu numai asupra bunurilor folosite în activitate."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La SRL, răspunderea se limitează la patrimoniul firmei și la capitalul social. Bunurile tale personale rămân separate de datoriile firmei, în condițiile legii. Răspunderea limitată nu te scutește de răspundere pentru faptele tale ca administrator, iar datoriile personale rămân ale tale, nu ale firmei."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "PFA vs SRL: tabel comparativ"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Comparație PFA vs SRL"
+                }
+              ],
+              [
+                {
+                  "text": "PFA"
+                }
+              ],
+              [
+                {
+                  "text": "SRL"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Formă juridică"
+                }
+              ],
+              [
+                {
+                  "text": "Persoană fizică autorizată"
+                }
+              ],
+              [
+                {
+                  "text": "Persoană juridică, societate"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Răspundere"
+                }
+              ],
+              [
+                {
+                  "text": "Cu tot patrimoniul personal"
+                }
+              ],
+              [
+                {
+                  "text": "Limitată la patrimoniul firmei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Impozit principal"
+                }
+              ],
+              [
+                {
+                  "text": "10% pe venitul net sau pe normă"
+                }
+              ],
+              [
+                {
+                  "text": "1% micro sau 16% pe profit"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "CAS și CASS"
+                }
+              ],
+              [
+                {
+                  "text": "Pe trepte, după venitul net"
+                }
+              ],
+              [
+                {
+                  "text": "La salarii, ca orice angajator"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Contabilitate"
+                }
+              ],
+              [
+                {
+                  "text": "Partidă simplă, fără bilanț"
+                }
+              ],
+              [
+                {
+                  "text": "Partidă dublă, cu bilanț anual"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Scoaterea banilor"
+                }
+              ],
+              [
+                {
+                  "text": "Direct, venitul este al tău"
+                }
+              ],
+              [
+                {
+                  "text": "Salariu sau dividende, cu impozit 16%"
+                }
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Taxe și contabilitate",
+      "id": "taxe-si-contabilitate-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Comparația PFA vs SRL la taxe pornește de la același exemplu. Încasări 100.000 de lei într-un an, cheltuieli deductibile 20.000 de lei. Venitul net este 80.000 de lei. La PFA în sistem real, impozitul este 10% din 80.000, adică 8.000 de lei. CAS este 25% pe treapta de 48.600 de lei, adică 12.150 de lei. CASS este 4.860 de lei, pe treapta de 48.600 de lei. Totalul taxelor este 25.010 lei, iar din venitul net rămân 54.990 de lei. Sumele nu includ costul contabilității."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La SRL microîntreprindere, cu aceleași cifre, impozitul micro este 1% din cifra de afaceri de 100.000 de lei, adică 1.000 de lei. Profitul după impozitul micro este 79.000 de lei. Dacă scoți tot profitul ca dividende, impozitul pe dividende este 16%, adică 12.640 de lei. CASS pe dividende este 4.860 de lei, pe treapta veniturilor pasive de 48.600 de lei. Totalul taxelor este 18.500 de lei, iar din profit rămân 61.500 de lei. Exemplul nu include costul contabilității lunare a SRL, care este mai mare decât la PFA."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Regulile de bază pentru fiecare formă sunt acestea. PFA plătește impozit pe venit de 10%. CAS este 25% pe 48.600 de lei, adică 12.150 de lei, sau pe 97.200 de lei, adică 24.300 de lei, după venitul net. CASS este 10% pe trepte, cu sumele de 2.430, 4.860 sau 9.720 de lei. Norma minimă de venit este 48.600 de lei. Declarația Unică se depune până la 25 mai 2027 pentru veniturile din 2026."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "SRL plătește impozit micro de 1% pe venituri, cu plafon de 100.000 de euro, sau impozit pe profit de 16%. Pragul la care cele două regimuri se egalează este marja de profit de 6,25%. Sub această marjă convine impozitul pe profit, peste ea convine microîntreprinderea. Dividendele se impozitează cu 16%, reținut la sursă de firmă. La salariile din SRL se aplică CAS 25%, CASS 10%, impozit pe venit 10% și CAM 2,25%. Plafonul de înregistrare ca plătitor de TVA este 395.000 de lei, la fel pentru PFA și SRL."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Când alegi PFA",
+      "id": "cand-alegi-pfa-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Alegi PFA când începi o activitate simplă, singur, cu venituri mici și cu cheltuieli puține. Freelancerii, consultanții, programatorii independenți și meseriașii care lucrează singuri aleg PFA pentru simplitate și pentru costuri mici de administrare. PFA convine când nu ai angajați, nu ai nevoie de credite mari și nu semnezi contracte care cer o firmă cu răspundere limitată."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "PFA convine și când venitul net rămâne sub treptele mari de CAS și CASS. Dacă activitatea ta are normă de venit, compară norma cu venitul real. Norma publicată de direcția regională a finanțelor publice stabilește baza, iar CAS se calculează pe treapta corespunzătoare normei, după reduceri, unde se aplică."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Când alegi SRL",
+      "id": "cand-alegi-srl-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Alegi SRL când vrei să crești, să angajezi oameni și să îți protejezi patrimoniul personal. Clienții mari cer de multe ori o firmă cu răspundere limitată și cu contabilitate completă. SRL convine când ai mai mulți asociați, când vrei să vinzi părți din firmă sau când activitatea cere investiții și credite."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Comparația la taxe arată că SRL micro câștigă la venituri cu cheltuieli mici, în exemplul de mai sus, cu 61.500 de lei rămași față de 54.990 de lei la PFA. Diferența se micșorează după ce scazi costul contabilității lunare și costurile de administrare ale firmei. Verifică ambele variante cu cifrele tale reale înainte de a decide. Folosește calculatorul PFA pentru a afla cât rămâne la venitul tău net."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-7",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Cât costă înființarea unui PFA?",
+          "parts": [
+            [
+              {
+                "text": "Înființarea unui PFA cere taxe mici de înregistrare și documente puține. Costul exact depinde de tarifele Oficiului Național al Registrului Comerțului în vigoare la data înregistrării."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cât costă înființarea unui SRL?",
+          "parts": [
+            [
+              {
+                "text": "Înființarea unui SRL cere capital social și acte constitutive, cu taxe de înregistrare. Costul exact depinde de tarifele Oficiului Național al Registrului Comerțului în vigoare la data înregistrării."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce taxe plătește un PFA?",
+          "parts": [
+            [
+              {
+                "text": "PFA plătește impozit pe venit de 10% și contribuții CAS și CASS, după plafoanele din lege. CAS este 25% pe 48.600 sau 97.200 de lei, iar CASS este 2.430, 4.860 sau 9.720 de lei, după venitul net. Sumele se declară prin Declarația Unică."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce taxe plătește un SRL?",
+          "parts": [
+            [
+              {
+                "text": "SRL plătește impozit pe veniturile microîntreprinderii de 1% sau impozit pe profit de 16%, după regimul ales. La dividende se plătește impozit de 16%, reținut de firmă. La salarii se plătesc CAS, CASS, impozit pe venit și CAM."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Poți avea și PFA, și SRL în același timp?",
+          "parts": [
+            [
+              {
+                "text": "Da, ai voie să ai PFA și SRL în același timp, pentru activități diferite. Veniturile se declară separat, iar contribuțiile se calculează pe fiecare formă, după regulile ei."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "PFA vs SRL: ce alegi pentru freelancing?",
+          "parts": [
+            [
+              {
+                "text": "Pentru freelancing, PFA convine la început, cu activitate simplă și venituri mici. SRL convine când ai clienți mari, contracte pe termen lung sau vrei răspundere limitată pentru patrimoniul tău personal."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-8",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator PFA 2026, CAS, CASS și impozit 10%",
+                "href": "/calculator-pfa/"
+              }
+            ],
+            [
+              {
+                "text": "Cheltuieli deductibile 2026, PFA și SRL",
+                "href": "/cheltuieli-deductibile/"
+              }
+            ],
+            [
+              {
+                "text": "Taxe SRL 2026, ce plătește firma la stat",
+                "href": "/taxe-srl/"
+              }
+            ],
+            [
+              {
+                "text": "Micro vs impozit pe profit 2026",
+                "href": "/micro-vs-impozit-pe-profit/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-9",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015"
+              }
+            ],
+            [
+              {
+                "text": "Legea societăților, Legea nr. 31/1990"
+              }
+            ],
+            [
+              {
+                "text": "Ordonanța de urgență nr. 44/2008 privind persoanele fizice autorizate"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, Declarația Unică, formularul 212"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

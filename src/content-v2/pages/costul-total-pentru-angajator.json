@@ -1,0 +1,807 @@
+{
+  "id": 116,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "costul-total-pentru-angajator",
+  "path": "/costul-total-pentru-angajator",
+  "title": "Cost total angajator 2026: cât costă, de fapt, un salariu",
+  "h1": "Cost total angajator 2026: cât costă, de fapt, un salariu",
+  "seoTitle": "Cost total angajator 2026: formulă, CAM 2,25% și exemple",
+  "seoDescription": "Cost total angajator 2026: salariul brut + CAM 2,25%. Formulă, exemple pe salarii uzuale și diferența dintre brut, net și costul firmei.",
+  "categories": [
+    "Salariu"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-25",
+  "author": "bilal",
+  "excerpt": "Costul total al angajatorului este suma pe care firma o plătește pentru un salariat, peste netul primit de acesta. El cuprinde brutul și CAM de 2,25%. Pagina arată formula și exemple pe salarii uzuale. Cost total angajator înseamnă brutul plus CAM de 2,25%.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Costul total al angajatorului este suma pe care firma o plătește pentru un salariat, peste netul primit de acesta. El cuprinde brutul și CAM de 2,25%. Pagina arată formula și exemple pe salarii uzuale. Cost total angajator înseamnă brutul plus CAM de 2,25%."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Mulți confundă brutul cu costul firmei. Brut este salariul din contract. Costul firmei este brutul plus contribuția angajatorului. Diferența dintre net și costul firmei arată cât ia statul, din buzunarul salariatului și din buzunarul firmei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este costul total al angajatorului?",
+      "id": "ce-este-costul-total-al-angajatorului-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Costul total al angajatorului este brutul salariatului plus CAM, contribuția asiguratorie pentru muncă, de 2,25%. CAM se calculează pe salariul brut și se plătește de angajator. Ea nu se scade din brutul salariatului și nu micșorează netul."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La un brut de 5.000 de lei, CAM este 113 lei, iar costul total este 5.113 lei. La salariul minim de 4.325 de lei brut, costul total este 4.418 lei. Diferența față de brut este CAM de 93 de lei, calculată pe baza de 4.125 de lei, după suma neimpozabilă de 200 de lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Costul total arată bugetul real al unui post. Când negociezi un salariu, firma se uită la costul total, nu la net. Un net de 2.981 de lei costă firma 5.113 lei pe lună, la un brut de 5.000 de lei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cost total angajator: cum se calculează",
+      "id": "cost-total-angajator-cum-se-calculeaza-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Calculul are doi pași. Primul pas: iei salariul brut din contract. Al doilea pas: aduni CAM de 2,25% din brut. Suma celor două este costul total al angajatorului."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Formula se scrie pe scurt: cost total egal brut plus CAM. CAM se calculează pe brutul lunar, fără rotunjiri intermediare. Rezultatul se rotunjește la leu la final."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Un "
+            },
+            {
+              "text": "calculator de salariu net",
+              "href": "/calculator-salariu-net/"
+            },
+            {
+              "text": " îți arată toate cele trei sume dintr-o privire: netul, brutul și costul total al angajatorului. Compari ofertele de muncă pe cost total, nu pe net, când evaluezi bugetul firmei."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Cost total angajator: formula brut + CAM 2,25%"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Formula este: cost total egal brut plus 2,25% din brut. La 5.000 de lei brut, 2,25% înseamnă 113 lei. Costul total este 5.113 lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La 10.000 de lei brut, 2,25% înseamnă 225 de lei. Costul total este 10.225 de lei. La 8.548 de lei brut, 2,25% înseamnă 192 de lei. Costul total este 8.740 de lei, iar netul este 5.000 de lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Excepția este salariul minim. Acolo, CAM se calculează pe baza de 4.125 de lei, după suma neimpozabilă de 200 de lei. CAM este 93 de lei, nu 97 de lei. Costul total la minim este 4.418 lei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce plătește angajatorul peste salariul brut?",
+      "id": "ce-plateste-angajatorul-peste-salariul-brut-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Peste brut, angajatorul plătește CAM de 2,25%. La contractele part-time, angajatorul plătește și completarea CAS și CASS până la nivelul minimelor. Completarea este diferența dintre contribuțiile calculate pe brutul real și contribuțiile minime."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Angajatorul virează și reținerile salariatului la stat: CAS 25%, CASS 10% și impozitul de 10%. Aceste sume se scad din brut, nu se adaugă la cost. Angajatorul este intermediarul care le transferă la buget."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Peste costul total, firma plătește beneficii, dacă le acordă: tichete de masă, abonamente, prime. Acestea nu intră în formula costului total din această pagină. Ele sunt costuri separate, decise de firmă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "CAS și CASS nu sunt costul angajatorului",
+      "id": "cas-si-cass-nu-sunt-costul-angajatorului-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "CAS 25% și CASS 10% se rețin din brutul salariatului. Ele nu sunt un cost separat al firmei. Ele sunt partea salariatului din contribuții, plătită din salariul lui brut."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La un brut de 5.000 de lei, CAS este 1.250 de lei și CASS 500 de lei. Cele două sume se scad din brut, împreună cu impozitul, și dau netul de 2.981 de lei. Firma virează sumele la stat, dar banii vin din brutul salariatului."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Greșeala frecventă este adunarea CAS și CASS la brut pentru a obține costul firmei. Costul firmei este brutul plus CAM, adică 5.113 lei la un brut de 5.000 de lei. CAS și CASS nu se adună la brut, pentru că ele sunt deja în brut."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Costul angajatorului la salariul minim și la part-time",
+      "id": "costul-angajatorului-la-salariul-minim-si-la-part-time-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La salariul minim, costul este 4.418 lei. Brut 4.325 de lei, CAM 93 de lei pe baza de 4.125 de lei. Netul salariatului este 2.699 de lei. Diferența dintre costul firmei și net este 1.719 lei, adică CAS, CASS, impozit și CAM la un loc."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La part-time, baza contribuțiilor este 4.125 de lei, deși brutul din contract este mai mic. CAS minim este 1.031 de lei și CASS minim este 413 lei. Diferența dintre minime și contribuțiile pe brutul real o plătește angajatorul."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tabelul arată costul angajatorului pe norme de lucru, la salariul minim pe oră din 2026."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": " wp:table "
+            },
+            {
+              "text": "Normă"
+            },
+            {
+              "text": "Brut"
+            },
+            {
+              "text": "Completare CAS și CASS"
+            },
+            {
+              "text": "CAM"
+            },
+            {
+              "text": "Cost total angajator"
+            },
+            {
+              "text": "2 ore pe zi"
+            },
+            {
+              "text": "1.081 lei"
+            },
+            {
+              "text": "1.066 lei"
+            },
+            {
+              "text": "24 lei"
+            },
+            {
+              "text": "2.171 lei"
+            },
+            {
+              "text": "4 ore pe zi"
+            },
+            {
+              "text": "2.163 lei"
+            },
+            {
+              "text": "687 lei"
+            },
+            {
+              "text": "49 lei"
+            },
+            {
+              "text": "2.899 lei"
+            },
+            {
+              "text": "6 ore pe zi"
+            },
+            {
+              "text": "3.244 lei"
+            },
+            {
+              "text": "309 lei"
+            },
+            {
+              "text": "73 lei"
+            },
+            {
+              "text": "3.626 lei"
+            },
+            {
+              "text": "8 ore pe zi"
+            },
+            {
+              "text": "4.325 lei"
+            },
+            {
+              "text": "0 lei"
+            },
+            {
+              "text": "93 lei"
+            },
+            {
+              "text": "4.418 lei"
+            },
+            {
+              "text": " /wp:table "
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Normă"
+                }
+              ],
+              [
+                {
+                  "text": "Brut"
+                }
+              ],
+              [
+                {
+                  "text": "Completare CAS și CASS"
+                }
+              ],
+              [
+                {
+                  "text": "CAM"
+                }
+              ],
+              [
+                {
+                  "text": "Cost total angajator"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "2 ore pe zi"
+                }
+              ],
+              [
+                {
+                  "text": "1.081 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1.066 lei"
+                }
+              ],
+              [
+                {
+                  "text": "24 lei"
+                }
+              ],
+              [
+                {
+                  "text": "2.171 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "4 ore pe zi"
+                }
+              ],
+              [
+                {
+                  "text": "2.163 lei"
+                }
+              ],
+              [
+                {
+                  "text": "687 lei"
+                }
+              ],
+              [
+                {
+                  "text": "49 lei"
+                }
+              ],
+              [
+                {
+                  "text": "2.899 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "6 ore pe zi"
+                }
+              ],
+              [
+                {
+                  "text": "3.244 lei"
+                }
+              ],
+              [
+                {
+                  "text": "309 lei"
+                }
+              ],
+              [
+                {
+                  "text": "73 lei"
+                }
+              ],
+              [
+                {
+                  "text": "3.626 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "8 ore pe zi"
+                }
+              ],
+              [
+                {
+                  "text": "4.325 lei"
+                }
+              ],
+              [
+                {
+                  "text": "0 lei"
+                }
+              ],
+              [
+                {
+                  "text": "93 lei"
+                }
+              ],
+              [
+                {
+                  "text": "4.418 lei"
+                }
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Exemple: 5.000, 8.548 și 10.000 de lei brut",
+      "id": "exemple-5-000-8-548-si-10-000-de-lei-brut-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tabelul arată cele trei sume pentru fiecare brut: netul salariatului, CAM și costul total al angajatorului. Toate exemplele sunt pentru funcția de bază, 0 persoane în întreținere, în iulie-decembrie 2026."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": " wp:table "
+            },
+            {
+              "text": "Brut"
+            },
+            {
+              "text": "Net"
+            },
+            {
+              "text": "CAM 2,25%"
+            },
+            {
+              "text": "Cost total"
+            },
+            {
+              "text": "4.325 lei"
+            },
+            {
+              "text": "2.699 lei"
+            },
+            {
+              "text": "93 lei"
+            },
+            {
+              "text": "4.418 lei"
+            },
+            {
+              "text": "5.000 lei"
+            },
+            {
+              "text": "2.981 lei"
+            },
+            {
+              "text": "113 lei"
+            },
+            {
+              "text": "5.113 lei"
+            },
+            {
+              "text": "8.548 lei"
+            },
+            {
+              "text": "5.000 lei"
+            },
+            {
+              "text": "192 lei"
+            },
+            {
+              "text": "8.740 lei"
+            },
+            {
+              "text": "10.000 lei"
+            },
+            {
+              "text": "5.850 lei"
+            },
+            {
+              "text": "225 lei"
+            },
+            {
+              "text": "10.225 lei"
+            },
+            {
+              "text": " /wp:table "
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Brut"
+                }
+              ],
+              [
+                {
+                  "text": "Net"
+                }
+              ],
+              [
+                {
+                  "text": "CAM 2,25%"
+                }
+              ],
+              [
+                {
+                  "text": "Cost total"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "4.325 lei"
+                }
+              ],
+              [
+                {
+                  "text": "2.699 lei"
+                }
+              ],
+              [
+                {
+                  "text": "93 lei"
+                }
+              ],
+              [
+                {
+                  "text": "4.418 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "5.000 lei"
+                }
+              ],
+              [
+                {
+                  "text": "2.981 lei"
+                }
+              ],
+              [
+                {
+                  "text": "113 lei"
+                }
+              ],
+              [
+                {
+                  "text": "5.113 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "8.548 lei"
+                }
+              ],
+              [
+                {
+                  "text": "5.000 lei"
+                }
+              ],
+              [
+                {
+                  "text": "192 lei"
+                }
+              ],
+              [
+                {
+                  "text": "8.740 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "10.000 lei"
+                }
+              ],
+              [
+                {
+                  "text": "5.850 lei"
+                }
+              ],
+              [
+                {
+                  "text": "225 lei"
+                }
+              ],
+              [
+                {
+                  "text": "10.225 lei"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La 8.548 de lei brut, netul este exact 5.000 de lei. CAS este 2.137 de lei, CASS 855 de lei, iar impozitul 556 de lei. La 10.000 de lei brut, CAS este 2.500 de lei, CASS 1.000 de lei, iar impozitul 650 de lei, cu deducere zero peste plafonul de 6.325 de lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Diferența dintre costul total și net crește odată cu brutul. La minim, diferența este 1.719 lei. La 10.000 de lei brut, diferența este 4.375 de lei. Diferența este suma tuturor taxelor și contribuțiilor, din brut și din buzunarul firmei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-7",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce este costul total al angajatorului?",
+          "parts": [
+            [
+              {
+                "text": "Costul total este brutul salariatului plus CAM de 2,25%, plătită de angajator. El arată cât cheltuie firma, în total, pentru un salariu."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se calculează costul total al angajatorului?",
+          "parts": [
+            [
+              {
+                "text": "Formula este brut plus CAM de 2,25% din brut. Pentru un brut de 5.000 de lei, CAM este 113 lei, iar costul total este 5.113 lei."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce plătește angajatorul peste salariul brut?",
+          "parts": [
+            [
+              {
+                "text": "Angajatorul plătește CAM de 2,25% din brut. La part-time, el plătește și completarea CAS și CASS până la minime. El virează și reținerile salariatului la stat, dar acelea se scad din brut, nu se adaugă la cost."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "CAS și CASS sunt costul angajatorului?",
+          "parts": [
+            [
+              {
+                "text": "Nu, CAS 25% și CASS 10% se rețin din brutul salariatului. Angajatorul le virează la stat, iar costul lui separat este CAM."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cât costă un salariu minim pentru angajator?",
+          "parts": [
+            [
+              {
+                "text": "Pentru salariul minim de 4.325 de lei brut, costul total al angajatorului este 4.418 lei. Diferența față de brut este CAM de 93 de lei, calculată pe baza de 4.125 de lei."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cât costă un salariu part-time pentru angajator?",
+          "parts": [
+            [
+              {
+                "text": "La part-time, baza contribuțiilor este 4.125 de lei, deși brutul din contract este mai mic. Angajatorul plătește completarea CAS și CASS până la minime, plus CAM pe brutul real. La 2 ore pe zi, costul total este 2.171 de lei."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-8",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026: brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Fluturaș de salariu: cum se citește și cum verifici calculul",
+                "href": "/fluturasul-de-salariu/"
+              }
+            ],
+            [
+              {
+                "text": "Sporuri salariale 2026: tipuri, procente și impozitare",
+                "href": "/sporuri-si-ore-suplimentare/"
+              }
+            ],
+            [
+              {
+                "text": "Salariu part-time 2026: cum se calculează taxele și netul",
+                "href": "/part-time/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-9",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015"
+              }
+            ],
+            [
+              {
+                "text": "Hotărârea Guvernului nr. 146/2026"
+              }
+            ],
+            [
+              {
+                "text": "Codul muncii, Legea nr. 53/2003"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

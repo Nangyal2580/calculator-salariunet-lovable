@@ -1,0 +1,515 @@
+{
+  "id": 126,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "sporuri-si-ore-suplimentare",
+  "path": "/sporuri-si-ore-suplimentare",
+  "title": "Sporuri salariale 2026: tipuri, procente și impozitare",
+  "h1": "Sporuri salariale 2026: tipuri, procente și impozitare",
+  "seoTitle": "Sporuri salariale 2026: tipuri, calcul și impozitare | Ghid",
+  "seoDescription": "Sporuri salariale 2026: spor de vechime, condiții grele, spor de noapte și ore suplimentare — cum se calculează și cum se impozitează.",
+  "categories": [
+    "Salariu"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-25",
+  "author": "bilal",
+  "excerpt": "Sporurile salariale sunt sume adăugate la salariul de bază pentru condiții speciale de muncă. Ele măresc brutul și se impozitează ca venit salarial. Pagina arată tipurile de sporuri, procentele din lege și modul de calcul. Sporuri salariale măresc brutul și apar pe fluturaș ca linii separate.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Sporurile salariale sunt sume adăugate la salariul de bază pentru condiții speciale de muncă. Ele măresc brutul și se impozitează ca venit salarial. Pagina arată tipurile de sporuri, procentele din lege și modul de calcul. Sporuri salariale măresc brutul și apar pe fluturaș ca linii separate."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Orele suplimentare au regula lor: spor minim de 75% sau timp liber plătit în 90 de zile. Sporul de noapte este de 25% și se cumulează cu sporul pentru ore suplimentare, în condițiile din Codul muncii. Pentru tariful orar și plata orelor, folosești "
+            },
+            {
+              "text": "calculatorul de ore suplimentare",
+              "href": "/calculator-ore-suplimentare/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce sunt sporurile salariale?",
+      "id": "ce-sunt-sporurile-salariale-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Sporurile sunt sume peste salariul de bază, stabilite prin contractul individual de muncă sau prin contractul colectiv. Ele răsplătesc vechimea, condițiile grele de muncă, munca de noapte și orele peste program. Fiecare spor are regula lui de acordare și de calcul."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Sporurile intră în salariul brut. Pe brutul mărit cu sporuri se calculează CAS 25%, CASS 10% și impozitul pe venit 10%. Sporurile apar pe fluturaș ca linii separate, cu sumele lor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Tipuri de sporuri salariale",
+      "id": "tipuri-de-sporuri-salariale-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tabelul arată tipurile de sporuri și regula de calcul pentru fiecare. Secțiunile de mai jos dau detaliile pentru fiecare tip de spor."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Tip de spor (sporuri salariale)"
+                }
+              ],
+              [
+                {
+                  "text": "Regula de calcul"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Spor de vechime"
+                }
+              ],
+              [
+                {
+                  "text": "Procent din salariul de bază, după anii lucrați"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Spor pentru condiții grele"
+                }
+              ],
+              [
+                {
+                  "text": "Procent din contract, CAS suplimentar 4% sau 8% la angajator"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Spor de noapte"
+                }
+              ],
+              [
+                {
+                  "text": "25% din salariul de bază, pentru munca între 22:00 și 06:00"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Ore suplimentare"
+                }
+              ],
+              [
+                {
+                  "text": "Spor minim 75% din tariful orar sau timp liber în 90 de zile"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Sărbători legale"
+                }
+              ],
+              [
+                {
+                  "text": "Timp liber în 30 de zile sau spor de 100%"
+                }
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sporul de vechime în muncă",
+      "id": "sporul-de-vechime-in-munca-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Sporul de vechime se calculează ca procent din salariul de bază, după anii lucrați. Procentul și treptele de vechime sunt cele din contractul tău de muncă sau din contractul colectiv. Legea nu stabilește o grilă unică de procente, valabilă pentru toți salariații."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplu: salariu de bază 5.000 de lei și spor de vechime 10% înseamnă 500 de lei spor. Bruturile se adună: 5.000 plus 500 înseamnă brut 5.500 de lei. Contribuțiile și impozitul se calculează pe 5.500 de lei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sporuri pentru condiții grele, deosebite și speciale (+4% / +8% CAS)",
+      "id": "sporuri-pentru-conditii-grele-deosebite-si-speciale-4-8-cas-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Sporul pentru condiții grele se acordă pentru munca în condiții deosebite sau speciale: noxe, temperaturi extreme, risc de accident, efort fizic mare. Procentul sporului se stabilește prin contract, după evaluarea locului de muncă."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Angajatorul plătește CAS suplimentar pentru aceste locuri de muncă: 4% pentru condiții deosebite de muncă și 8% pentru condiții speciale de muncă. Cota suplimentară se aplică la baza de calcul a CAS și se adaugă la costul angajatorului, nu se reține din salariul tău."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sporul de noapte, de weekend și orele suplimentare",
+      "id": "sporul-de-noapte-de-weekend-si-orele-suplimentare-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Munca de noapte înseamnă munca între 22:00 și 06:00. Sporul de noapte este de cel puțin 25% din salariul de bază și se acordă salariatului de noapte, potrivit art. 125 din Codul muncii. Salariat de noapte este salariatul care lucrează cel puțin 3 ore din program în intervalul de noapte sau cel puțin 30% din timpul lunar de lucru noaptea."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Sporuri salariale: orele suplimentare și sporul de noapte"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Orele suplimentare se plătesc cu tariful orar plus un spor de cel puțin 75%. În locul plății, angajatorul acordă timp liber plătit, în 90 de zile de la efectuarea orelor. Timpul liber se acordă mai întâi. Plata vine când timpul liber nu se acordă în termen."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Munca în weekend nu înseamnă automat ore suplimentare. Weekendul intră la ore suplimentare când orele depășesc norma săptămânală sau programul din contract. Munca în zilele de sărbătoare legală se compensează cu timp liber plătit în 30 de zile sau cu un spor de 100%."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Durata maximă a timpului de muncă este de 48 de ore pe săptămână, în medie, cu orele suplimentare incluse. Media se calculează pe o perioadă de referință, iar angajatorul ține evidența orelor în pontaj."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Tipul orei"
+                }
+              ],
+              [
+                {
+                  "text": "Tarif orar (lei)"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Oră normală"
+                }
+              ],
+              [
+                {
+                  "text": "29,76"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Oră suplimentară (+75%)"
+                }
+              ],
+              [
+                {
+                  "text": "52,08"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Oră suplimentară noaptea (+100%)"
+                }
+              ],
+              [
+                {
+                  "text": "59,52"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Oră în sărbătoare legală (+100%)"
+                }
+              ],
+              [
+                {
+                  "text": "59,52"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tarifele sunt la 5.000 de lei brut și 168 de ore pe lună. Tariful orar normal este 5.000 împărțit la 168, adică 29,76 lei. Zece ore suplimentare într-o lună înseamnă 10 ori 52,08, adică 520,80 lei brut peste salariu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum intră sporurile în salariul brut și în fluturaș",
+      "id": "cum-intra-sporurile-in-salariul-brut-si-in-fluturas-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Sporurile se adaugă la salariul de bază și formează brutul din fluturaș. Fluturașul arată fiecare spor pe linia lui, cu suma aferentă. CAS, CASS și impozitul se calculează pe brutul total, nu pe salariul de bază singur."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplu: bază 5.000 de lei plus spor de noapte 200 de lei înseamnă brut 5.200 de lei. Contribuțiile și impozitul se calculează pe 5.200 de lei. Verifici fluturașul cu "
+            },
+            {
+              "text": "calculatorul de salariu net",
+              "href": "/calculator-salariu-net/"
+            },
+            {
+              "text": ", ca să vezi dacă sumele corespund."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sporurile și salariul minim",
+      "id": "sporurile-si-salariul-minim-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Salariul de bază este cel puțin salariul minim brut, 4.325 de lei în 2026. Sporurile se adaugă peste salariul de bază, nu se scad din el ca să atingi minimul. Minimul se verifică pe salariul de bază, înainte de sporuri."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Un salariat cu baza la minim și cu spor de noapte ia baza de 4.325 de lei plus sporul. Baza din contract stă la cel puțin minimul din lege. Sporurile nu completează baza până la minim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-8",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce sunt sporurile salariale?",
+          "parts": [
+            [
+              {
+                "text": "Sporurile sunt sume adăugate la salariul de bază pentru condiții speciale de muncă. Ele se stabilesc prin contractul de muncă sau prin contractul colectiv și se impozitează ca venit salarial."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce tipuri de sporuri există?",
+          "parts": [
+            [
+              {
+                "text": "Există spor de vechime, spor pentru condiții grele sau periculoase, spor de noapte și spor pentru ore suplimentare. Fiecare spor are regulile lui de acordare și de calcul."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se calculează sporul de vechime?",
+          "parts": [
+            [
+              {
+                "text": "Sporul de vechime se calculează ca procent din salariul de bază, după anii lucrați. Procentul exact și treptele de vechime sunt cele din contractul de muncă. Legea nu stabilește o grilă unică de procente."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce este sporul pentru condiții grele?",
+          "parts": [
+            [
+              {
+                "text": "Sporul pentru condiții grele se acordă pentru munca în condiții deosebite sau speciale. El compensează riscurile și efortul din acele locuri de muncă. Angajatorul plătește CAS suplimentar de 4% sau 8% pentru ele."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se plătesc orele suplimentare?",
+          "parts": [
+            [
+              {
+                "text": "Orele suplimentare se plătesc cu tariful orar plus un spor de cel puțin 75% din tariful orar al salariului de bază. În locul plății, angajatorul acordă timp liber plătit în 90 de zile."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Sporurile intră în salariul minim?",
+          "parts": [
+            [
+              {
+                "text": "Salariul de bază trebuie să fie cel puțin 4.325 de lei în 2026. Sporurile se adaugă peste salariul de bază, nu se scad din el ca să atingi minimul. Minimul se verifică pe salariul de bază, înainte de sporuri."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-9",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator ore suplimentare 2026: spor 75% și plată",
+                "href": "/calculator-ore-suplimentare/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator salariu net 2026: brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Zile lucrătoare 2026: calendar și zile libere legale",
+                "href": "/zile-lucratoare/"
+              }
+            ],
+            [
+              {
+                "text": "Salariu part-time 2026: cum se calculează taxele și netul",
+                "href": "/part-time/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-10",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul muncii, Legea nr. 53/2003"
+              }
+            ],
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, anaf.ro"
+              }
+            ],
+            [
+              {
+                "text": "Ministerul Muncii, mmuncii.ro"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

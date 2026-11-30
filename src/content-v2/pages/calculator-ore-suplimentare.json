@@ -1,0 +1,666 @@
+{
+  "id": 106,
+  "kind": "calculator",
+  "status": "draft",
+  "slug": "calculator-ore-suplimentare",
+  "path": "/calculator-ore-suplimentare",
+  "title": "Calculator ore suplimentare 2026: spor 75% și plată",
+  "h1": "Calculator ore suplimentare 2026: spor 75% și plată",
+  "seoTitle": "Calculator ore suplimentare 2026: spor 75% și plată",
+  "seoDescription": "Calculator ore suplimentare 2026: afli tariful orar și plata cu spor de cel puțin 75%. Ore libere sau bani, după regulile din lege.",
+  "categories": [],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Calculează cât valorează orele tale suplimentare în România: tariful tău orar, sporul legal minim de 75% peste acesta, brutul suplimentar și netul suplimentar care ajunge la tine, sau orele libere plătite pe care angajatorul ți le datorează în schimb, în 90 de zile. Include verificarea limitei de 48 de ore pe săptămână.",
+  "fields": [
+    {
+      "label": "Salariul de bază lunar (brut, lei)",
+      "hint": "",
+      "value": "5000",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Luna în care s-au lucrat orele suplimentare (2026)",
+      "hint": "",
+      "value": "",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "Ore lucrătoare în luna respectivă (completat automat, editabil)",
+      "hint": "",
+      "value": "",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Ore suplimentare lucrate în luna respectivă",
+      "hint": "",
+      "value": "10",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Spor (%)",
+      "hint": "",
+      "value": "75",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Plătite în bani, cu spor Varianta implicită când nu se convin ore libere: fiecare oră suplimentară se plătește la tariful orar plus spor.",
+      "hint": "",
+      "value": "true",
+      "type": "radio",
+      "options": []
+    },
+    {
+      "label": "Compensate cu ore libere plătite (în 90 de zile) Prima opțiune a legii (art. 122): ore libere plătite oră pentru oră în următoarele 90 de zile calendaristice. Dacă devine imposibil, se transformă în bani — calculatorul le arată pe amândouă.",
+      "hint": "",
+      "value": "false",
+      "type": "radio",
+      "options": []
+    },
+    {
+      "label": "Persoane în întreținere",
+      "hint": "",
+      "value": "0",
+      "type": "select",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4+"
+      ]
+    },
+    {
+      "label": "Aceasta este funcția de bază — necesară pentru deducerea personală în estimarea netului",
+      "hint": "",
+      "value": "true",
+      "type": "checkbox",
+      "options": []
+    }
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Calculează cât valorează orele tale suplimentare în România: tariful tău orar, sporul legal minim de 75% peste acesta, brutul suplimentar și netul suplimentar care ajunge la tine, sau orele libere plătite pe care angajatorul ți le datorează în schimb, în 90 de zile. Include verificarea limitei de 48 de ore pe săptămână."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Reguli verificate la 18 nov. 2026 · Codul muncii (Legea 53/2003), art. 114, 120–124 · Motor salarial: reguli oficiale 2026, salariu minim 4.050 lei (ian.–iun.) / 4.325 lei (iul.–dec.). Construit pentru contract cu normă întreagă (8 ore/zi)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "1 · Orele tale suplimentare, plata ta",
+      "id": "1-orele-tale-suplimentare-plata-ta-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Gratuit pentru totdeauna — calcule nelimitate, fără înregistrare, fără limită orară, zilnică, săptămânală, lunară sau anuală."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Salariul tău și luna"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Folosește salariul de bază din contract, fără sporuri. Legea leagă sporul pentru ore suplimentare de salariul de bază (art. 123), deci aceasta — nu brutul total — este cifra corectă de pornire."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Zile lucrătoare × 8 ore, fără weekenduri și sărbători legale — vezi calendarul de mai jos. Modifică doar dacă fluturașul tău folosește altă cifră."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Orele suplimentare"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Se aplică cota din contractul tău sau din contractul colectiv, dar nu poate fi niciodată sub 75%. Dacă introduci mai puțin, calculatorul rulează și semnalează acest lucru."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Cum se compensează orele suplimentare?"
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Pentru estimarea netului"
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Rezultatul tău"
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Calendar — luna aleasă"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Istoricul sesiunii (doar vizita aceasta)",
+      "id": "istoricul-sesiunii-doar-vizita-aceasta-2",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Nimic calculat încă."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum folosești calculatorul: ghid complet pas cu pas",
+      "id": "cum-folosesti-calculatorul-ghid-complet-pas-cu-pas-3",
+      "blocks": [
+        {
+          "type": "ol",
+          "parts": [
+            [
+              {
+                "text": "1. Introdu salariul de bază lunar (brut)."
+              },
+              {
+                "text": "Ia salariul de bază din contractul de muncă, suma fixă lunară, înainte de sporuri sau indemnizații. Legea calculează sporul pentru ore suplimentare din salariul de bază (Codul muncii, art. 123), deci introducerea brutului total ar umfla rezultatul."
+              }
+            ],
+            [
+              {
+                "text": "2. Alege luna în care s-au lucrat orele suplimentare."
+              },
+              {
+                "text": "Lunile nu sunt egale: o lună cu 23 de zile lucrătoare (iulie 2026, 184 ore) dă un tarif orar mai mic decât una cu 18 (ianuarie 2026, 144 ore). Calendarul de sub rezultat arată exact ce zile s-au numărat, weekendurile cu gri, sărbătorile legale cu chihlimbar."
+              }
+            ],
+            [
+              {
+                "text": "3. Verifică orele lucrătoare ale lunii."
+              },
+              {
+                "text": "Câmpul se completează singur: zile lucrătoare × 8 ore. Acesta este divizorul tarifului tău orar. Schimbă-l doar dacă fluturașul sau pontajul folosește altă cifră, rezultatul urmează atunci cifra ta."
+              }
+            ],
+            [
+              {
+                "text": "4. Introdu orele suplimentare din luna respectivă."
+              },
+              {
+                "text": "Numără doar orele peste programul normal, adică peste 40 de ore într-o săptămână la normă întreagă. Fracțiile sunt acceptate, 7,5 este o valoare validă. Orele lucrate într-o zi de repaus săptămânal sau o sărbătoare legală pot avea alt spor în contractul colectiv. Introdu cota respectivă la pasul următor."
+              }
+            ],
+            [
+              {
+                "text": "5. Setează sporul."
+              },
+              {
+                "text": "75% este minimul legal și valoarea implicită. Folosește butoanele pentru 75%, 100% sau 200% sau scrie cota exactă din contract. Dacă scrii sub 75%, primești o avertizare chihlimbar: niciun contract nu poate coborî legal sub minim, deci o cifră mai mică pe fluturaș merită contestată."
+              }
+            ],
+            [
+              {
+                "text": "6. Alege cum se compensează orele suplimentare."
+              },
+              {
+                "text": "Bani (tarif orar + spor) sau ore libere plătite. Orele libere sunt prima opțiune a legii: același număr de ore libere plătite, în următoarele 90 de zile calendaristice (art. 122). Rezultatul arată data-limită exactă. Dacă orele libere nu pot fi luate în cele 90 de zile, dreptul se transformă în bani, de aceea calculatorul arată și valoarea în bani, ca rezervă."
+              }
+            ],
+            [
+              {
+                "text": "7. Setează persoanele în întreținere și funcția de bază (pentru cifrele nete)."
+              },
+              {
+                "text": "Cifrele brute nu depind de acestea. Cele nete da, pentru că deducerea personală scade pe măsură ce brutul crește. Orele suplimentare se impozitează la noul brut, mai mare, de aceea 100 de lei brut suplimentar nu înseamnă niciodată 100 de lei în mână."
+              }
+            ],
+            [
+              {
+                "text": "8. Apasă „Calculează orele suplimentare”."
+              },
+              {
+                "text": "Sub butoane apare o linie de confirmare, apoi rezultatul: cifre mari verzi pentru brutul și netul suplimentar, un tabel complet de detaliere și un panou albastru „de ce” care explică fiecare cifră într-o propoziție. Nimic nu se trimite nicăieri, calculul rulează în browserul tău."
+              }
+            ],
+            [
+              {
+                "text": "9. Citește verificarea orelor săptămânale."
+              },
+              {
+                "text": "Orele suplimentare sunt transformate într-o săptămână medie. Plafonul legal este 48 de ore pe săptămână, inclusiv orele suplimentare, mediat pe o perioadă de referință de până la 4 luni (art. 114). Verde înseamnă confortabil în limită. Chihlimbar înseamnă că folosești aproape tot spațiul legal. Roșu înseamnă că luna, repetată, ar depăși plafonul, orele suplimentare peste el nu pot fi o practică regulată și sunt interzise cu totul sub 18 ani (art. 124)."
+              }
+            ],
+            [
+              {
+                "text": "10. Compară, copiază sau salvează rezultatul."
+              },
+              {
+                "text": "Schimbă orice valoare și calculează din nou, fiecare calcul intră în istoricul sesiunii de sub instrument, ca să poți compara noiembrie cu iulie sau 75% cu 100%, în aceeași listă. „Copiază rezultatul” pune un rezumat text în clipboard. „Descarcă rezumatul” îl salvează ca fișier. Istoricul trăiește doar în această vizită și dispare când închizi pagina."
+              }
+            ],
+            [
+              {
+                "text": "11. Încarcă exemplul."
+              },
+              {
+                "text": "„Încarcă exemplul” completează formularul cu exemplul calculat din acest ghid: salariu de bază 5.000 lei, 10 ore suplimentare în noiembrie 2026 la sporul minim legal de 75%. Nu calculează până nu apeși „Calculează orele suplimentare”."
+              }
+            ],
+            [
+              {
+                "text": "12. Șterge formularul."
+              },
+              {
+                "text": "„Șterge formularul” golește toate câmpurile și ascunde rezultatul, ca să poți începe din nou de la zero. Istoricul sesiunii de mai jos se păstrează. Folosește „Șterge istoricul” de sub listă dacă vrei să dispară și el."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Cheia culorilor: fiecare culoare de pe pagină înseamnă un singur lucru"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Nicio altă culoare de fundal nu este folosită cu semnificație în acest instrument."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce se consideră muncă suplimentară?",
+      "id": "ce-se-considera-munca-suplimentara-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Munca suplimentară este munca prestată la solicitarea angajatorului, în afara duratei normale de lucru: 40 de ore pe săptămână la un contract cu normă întreagă (Codul muncii, art. 111, 112 și 120). Angajatorul nu o poate impune oricui. Salariații sub 18 ani nu pot lucra deloc suplimentar, iar cei cu normă parțială pot lucra peste orele din contract doar în cazuri restrânse (art. 124 și 105). Verifică mai întâi contractul tău: el stabilește durata normală de lucru, și doar orele peste ea se consideră suplimentare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum se calculează plata orelor suplimentare",
+      "id": "cum-se-calculeaza-plata-orelor-suplimentare-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Calculul are trei pași. Mai întâi, tariful orar: salariul de bază lunar împărțit la orele lucrătoare ale lunii. Apoi, plata pentru o oră suplimentară: tariful orar × (1 + spor %). În final, brutul suplimentar: orele suplimentare × plata pentru o oră suplimentară. Brutul suplimentar se adaugă la brutul lunar și se impozitează ca salariul: CAS 25%, CASS 10%, apoi impozit 10% după deducerea personală. De aceea acest calculator ore suplimentare rulează calculul salarial complet pe noul brut, nu un procent fix."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Calculator ore suplimentare 2026: tarif orar și sporuri",
+      "id": "calculator-ore-suplimentare-2026-tarif-orar-si-sporuri-6",
+      "blocks": [
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Calculator ore suplimentare: cât câștigi la 5.000 lei brut"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Tipul orei"
+                }
+              ],
+              [
+                {
+                  "text": "Tarif orar (lei)"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Oră normală"
+                }
+              ],
+              [
+                {
+                  "text": "29,76"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Oră suplimentară (+75%)"
+                }
+              ],
+              [
+                {
+                  "text": "52,08"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Oră suplimentară noaptea (+100%)"
+                }
+              ],
+              [
+                {
+                  "text": "59,52"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Oră în sărbătoare legală (+100%)"
+                }
+              ],
+              [
+                {
+                  "text": "59,52"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tarifele sunt la un salariu de bază de 5.000 de lei și 168 ore lucrătoare pe lună. Tariful orar normal este 5.000 împărțit la 168, adică 29,76 lei. Zece ore suplimentare într-o lună înseamnă de 10 ori 52,08, adică 520,80 lei brut peste salariu. Verifică sumele cu calculatorul de ore suplimentare de mai sus, cu salariul tău de bază și luna ta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sporul minim de 75%",
+      "id": "sporul-minim-de-75-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Când orele suplimentare se plătesc în bani, sporul adăugat la salariu nu poate fi mai mic de 75% din salariul de bază (art. 123). Cota exactă o stabilește contractul tău individual sau contractul colectiv aplicabil, și poate fi mai mare. Cota de 100% este frecventă. Mai mică nu poate fi niciodată. Un fluturaș care arată ore suplimentare plătite cu un spor mai mic, sau la simplul tarif orar, nu respectă Codul."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Munca de noapte și sărbătorile legale",
+      "id": "munca-de-noapte-si-sarbatorile-legale-8",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Munca de noapte are sporul ei. Munca între 22:00 și 06:00 aduce un spor de noapte de cel puțin 25% din salariul de bază, doar pentru salariatul de noapte, potrivit art. 125. Sporul de noapte se adună cu sporul pentru ore suplimentare: o oră suplimentară noaptea aduce tariful orar plus ambele sporuri, de aceea tabelul de mai sus arată 59,52 lei pentru ora aceea. Munca în zi de sărbătoare legală este alt caz: primești timp liber plătit în 30 de zile sau un spor de 100%. Munca de weekend nu este singură ore suplimentare. Orele de weekend se consideră suplimentare doar când te trec peste durata normală de lucru."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ore libere în loc de bani: regula celor 90 de zile",
+      "id": "ore-libere-in-loc-de-bani-regula-celor-90-de-zile-9",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Codul plătește mai întâi orele suplimentare cu timp liber: ore libere plătite, oră pentru oră, în următoarele 90 de zile (art. 122). Doar când acest timp liber nu poate fi acordat în termen, salariatul primește plata orară plus sporul, în bani. Cele două opțiuni nu se cumulează. Primești orele libere sau banii, nu amândouă pentru aceleași ore."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Plafonul de 48 de ore pe săptămână",
+      "id": "plafonul-de-48-de-ore-pe-saptamana-10",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Durata maximă legală a timpului de muncă, inclusiv orele suplimentare, este de 48 de ore pe săptămână, ca medie pe o perioadă de referință de până la 4 luni (art. 114). Perioade de referință mai lungi se aplică doar în cazurile exprese din Cod. Într-o lună obișnuită rămân circa 8 ore suplimentare pe săptămână, în jur de 32-37 pe lună, după lungimea ei. Calculatorul transformă luna ta într-o săptămână medie și te avertizează înainte să treci linia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Greșeli frecvente",
+      "id": "greseli-frecvente-11",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Folosirea brutului total în loc de salariul de bază pentru tariful orar. Împărțirea la un număr fix de 168 sau 170 de ore pentru fiecare lună, în loc de orele lucrătoare reale ale lunii. Așteptarea întregului brut suplimentar în mână. Orele suplimentare se impozitează la noul brut, iar deducerea personală scade pe măsură ce brutul crește, deci cota netă din orele suplimentare este mai mică decât cota netă din salariul de bază. La salariul minim, atenție la prag: trecerea brutului peste 4.600 lei în iulie-decembrie 2026 elimină felia neimpozabilă de 200 de lei pentru toată luna, iar calculatorul arată acest lucru în panoul cu explicații când se întâmplă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-12",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Sporul de 75% este peste tariful orar sau în locul lui?",
+          "parts": [
+            [
+              {
+                "text": "Peste. O oră suplimentară plătită în bani aduce tariful orar normal pentru ora însăși, plus un spor de cel puțin 75% din tariful orar al salariului de bază. Deci, la minimul legal, primești 175% din tariful orar pentru fiecare oră suplimentară."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Poate angajatorul să aleagă ore libere în loc să mă plătească?",
+          "parts": [
+            [
+              {
+                "text": "Orele libere sunt prima cale de compensare din Cod: ore libere plătite în 90 de zile (art. 122). Dacă nu pot fi acordate în acest interval, orele suplimentare trebuie plătite în bani, cu spor. Ce nu este permis este niciuna dintre ele: ore suplimentare absorbite, fără nicio compensare."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Câte ore suplimentare pot lucra legal într-o lună?",
+          "parts": [
+            [
+              {
+                "text": "Nu există un număr lunar fix în Cod. Limita este săptămâna medie de 48 de ore (art. 114). În practică, înseamnă aproximativ 8 ore pe săptămână, deci circa 32-37 de ore pe lună, după zilele ei lucrătoare. Verificarea săptămânală a calculatorului arată unde se află luna ta."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Orele suplimentare se impozitează diferit față de salariul normal?",
+          "parts": [
+            [
+              {
+                "text": "Nu. Brutul suplimentar este venit salarial și trece prin aceleași CAS 25%, CASS 10% și impozit de 10%. Ce se schimbă este totalul tău: la un brut mai mare, deducerea personală e mai mică (și dispare peste 6.325 lei în iul.-dec. 2026), deci o parte mai mare din fiecare leu suplimentar merge la stat decât dintr-un leu de salariu de bază."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Am contract part-time. Mi se aplică acest calculator?",
+          "parts": [
+            [
+              {
+                "text": "Doar parțial. La contractele part-time, orele peste norma contractată, dar în interiorul normei întregi, se plătesc de regulă fără sporul de ore suplimentare, iar orele peste norma întreagă sunt restricționate (art. 105). Acest calculator este construit pentru normă întreagă. La part-time, cere departamentului HR sau unui contabil să-ți clasifice mai întâi orele suplimentare."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se calculează tariful orar pentru orele suplimentare?",
+          "parts": [
+            [
+              {
+                "text": "Tariful orar se calculează din salariul de bază împărțit la numărul de ore lucrătoare din lună. Ora suplimentară plătită în bani aduce tariful orar plus sporul de cel puțin 75%."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Orele de weekend se plătesc automat ca ore suplimentare?",
+          "parts": [
+            [
+              {
+                "text": "Nu, weekendul nu înseamnă automat ore suplimentare. Orele suplimentare sunt orele peste programul normal, iar munca de weekend se plătește după regulile din contract."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce este limita săptămânală de lucru?",
+          "parts": [
+            [
+              {
+                "text": "Limita este de 48 de ore pe săptămână, ca medie, cu orele suplimentare incluse (art. 114). Orele peste programul normal, în această limită, sunt ore suplimentare."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Surse oficiale: Codul muncii, Legea 53/2003 (art. 111-114 timpul de muncă și plafonul de 48 de ore; art. 120-124 munca suplimentară, compensarea cu timp liber, sporul minim de 75%), portalul oficial de legislație al Guvernului; reguli de impozitare salarială pentru estimarea netului: Codul fiscal, Legea 227/2015; salariul minim 4.050 lei (ian.-iun. 2026) și 4.325 lei (iul.-dec. 2026) conform hotărârii oficiale a Guvernului HG 146/2026; felia neimpozabilă de 200/300 lei la salariul minim conform OUG 89/2025. Estimări orientative. Cifra obligatorie o dau fluturașul sau departamentul HR."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Calculator Ore Suplimentare, calculator-salariunet.ro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Instrumente conexe",
+      "id": "instrumente-conexe-13",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026 — brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator concediu de odihnă 2026: zile și bani",
+                "href": "/calculator-concediu-odihna/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator diurnă 2026: plafon neimpozabil 57,50 lei",
+                "href": "/calculator-diurna/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator șomaj tehnic 2026: indemnizație 75%",
+                "href": "/calculator-somaj-tehnic/"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

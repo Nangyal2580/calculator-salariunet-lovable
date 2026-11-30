@@ -1,0 +1,544 @@
+{
+  "id": 132,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "pfa-srl-tva",
+  "path": "/pfa-srl-tva",
+  "title": "PFA și SRL plătitori de TVA 2026: plafon 395.000 lei",
+  "h1": "PFA și SRL plătitori de TVA 2026: plafon 395.000 lei",
+  "seoTitle": "PFA și SRL plătitori de TVA 2026: plafon 395.000 lei",
+  "seoDescription": "PFA și SRL plătitori de TVA 2026: afli când devii plătitor la plafonul de 395.000 de lei, pașii de înregistrare și diferențele.",
+  "categories": [
+    "TVA"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-25",
+  "author": "bilal",
+  "excerpt": "PFA și SRL devin plătitoare de TVA la același plafon de 395.000 de lei cifră de afaceri. Regulile de înregistrare sunt aceleași, iar diferențele țin de organizare, nu de TVA. Pagina arată pașii de înregistrare și ce au la fel PFA și SRL la TVA.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "PFA și SRL devin plătitoare de TVA la același plafon de 395.000 de lei cifră de afaceri. Regulile de înregistrare sunt aceleași, iar diferențele țin de organizare, nu de TVA. Pagina arată pașii de înregistrare și ce au la fel PFA și SRL la TVA."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă ai un PFA sau un SRL și te apropii de plafon, verifică din timp ce intră în calcul. O depășire ratată înseamnă facturi emise fără TVA când trebuia să emiți cu TVA și o înregistrare făcută cu întârziere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "PFA și SRL plătitori de TVA: plafonul de 395.000 lei",
+      "id": "pfa-si-srl-platitori-de-tva-plafonul-de-395-000-lei-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Plafonul este prevăzut la art. 310 din Codul fiscal. Când cifra de afaceri a anului calendaristic depășește 395.000 de lei, devii plătitor de TVA. Plafonul este același pentru PFA și pentru SRL, pentru că legea nu face diferență între formele de organizare la înregistrarea în scopuri de TVA."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Plătitori de TVA: când devii plătitor, PFA sau SRL"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Ca PFA, devii plătitor de TVA în momentul în care cifra ta de afaceri depășește 395.000 de lei. Un PFA cu încasări de 35.000 de lei pe lună ajunge la 385.000 de lei după 11 luni și rămâne neplătitor. În luna a 12-a, cu încă 35.000 de lei, cifra ajunge la 420.000 de lei și plafonul este depășit. De la acel moment trebuie să te înregistrezi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Când devii plătitor de TVA în 2026",
+      "id": "cand-devii-platitor-de-tva-in-2026-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Depășirea se măsoară pe cifra de afaceri a anului calendaristic, de la 1 ianuarie până la 31 decembrie. În luna în care depășești plafonul, depui declarația 700 prin SPV, în termen de 10 zile de la data depășirii. Înregistrarea intră în vigoare de la data stabilită de ANAF. Din acel moment emiți facturi cu TVA și deduci TVA din achiziții. Află cum se calculează plafonul pe pagina "
+            },
+            {
+              "text": "plafon TVA 2026",
+              "href": "/plafon-inregistrare-tva/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Nu aștepta sfârșitul anului ca să verifici plafonul. Ține evidența lunară a cifrei de afaceri și compar-o cu 395.000 de lei. O depășire descoperită târziu nu se mai poate corecta retroactiv fără penalități. După înregistrare, "
+            },
+            {
+              "text": "calculezi TVA cu calculatorul TVA",
+              "href": "/calculator-tva/"
+            },
+            {
+              "text": " pentru fiecare factură."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce intră și ce nu intră în plafon",
+      "id": "ce-intra-si-ce-nu-intra-in-plafon-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "În plafon intră livrările de bunuri și prestările de servicii taxabile, la cota de 21% sau la cota redusă de 11%. Veniturile din activitatea curentă, facturate sau nu, se adună la cifra de afaceri. Nu contează dacă ai încasat banii sau nu: plafonul se calculează pe livrări și prestări, nu pe încasări."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Intră în plafon (plătitori de TVA)"
+                }
+              ],
+              [
+                {
+                  "text": "Nu intră în plafon"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Livrări de bunuri taxabile"
+                }
+              ],
+              [
+                {
+                  "text": "Vânzarea mijloacelor fixe (bunuri de capital)"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Prestări de servicii taxabile"
+                }
+              ],
+              [
+                {
+                  "text": "Operațiuni scutite fără drept de deducere"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Vânzări la cota redusă de 11%"
+                }
+              ],
+              [
+                {
+                  "text": "Livrări intracomunitare scutite de TVA"
+                }
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Exemple calculate",
+      "id": "exemple-calculate-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplul 1: un PFA facturează 35.000 de lei pe lună. După 11 luni are 385.000 de lei și rămâne neplătitor. În luna a 12-a facturează încă 35.000 de lei, ajunge la 420.000 de lei și depășește plafonul. Trebuie să se înregistreze în 10 zile de la depășire."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplul 2: un SRL facturează 400.000 de lei în 9 luni. Plafonul este depășit în luna a 9-a, la 395.000 de lei. Din acel moment firma se înregistrează și emite facturi cu TVA. Cele 5.000 de lei peste plafon nu schimbă regula: depășirea se măsoară la 395.000 de lei, nu la sfârșitul lunii."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplul 3: un SRL are 390.000 de lei din activitatea curentă și vinde un utilaj vechi cu 50.000 de lei. Vânzarea utilajului este vânzare de mijloc fix și nu intră în plafon. Cifra de afaceri pentru plafon rămâne 390.000 de lei, deci firma nu devine plătitoare de TVA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum devii plătitor de TVA: pașii",
+      "id": "cum-devii-platitor-de-tva-pasii-5",
+      "blocks": [
+        {
+          "type": "ol",
+          "parts": [
+            [
+              {
+                "text": "Verifici cifra de afaceri a anului și stabilești luna în care ai depășit 395.000 de lei."
+              }
+            ],
+            [
+              {
+                "text": "Depui declarația 700 prin SPV, în termen de 10 zile de la data depășirii."
+              }
+            ],
+            [
+              {
+                "text": "Primești certificatul de înregistrare în scopuri de TVA, cu codul de TVA cu prefix RO."
+              }
+            ],
+            [
+              {
+                "text": "Emiți facturi cu TVA de la data înregistrării și ții evidența TVA colectat și deductibil."
+              }
+            ],
+            [
+              {
+                "text": "Depui decontul de TVA (D300) la termenele din lege, lunar sau trimestrial."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Înregistrarea voluntară",
+      "id": "inregistrarea-voluntara-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Te poți înregistra voluntar ca plătitor de TVA și când ești sub plafon. Înregistrarea voluntară merită când ai clienți plătitori de TVA și vrei să deduci TVA din achiziții. Ea nu merită când vinzi în principal către persoane fizice, pentru că prețul crește cu TVA și devii mai scump decât concurenții neplătitori."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Înregistrarea voluntară se face tot cu declarația 700, prin SPV. Odată înregistrat, rămâi plătitor de TVA și trebuie să depui deconturi la termenele din lege, și în lunile fără activitate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "PFA vs SRL la TVA: ce este la fel",
+      "id": "pfa-vs-srl-la-tva-ce-este-la-fel-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La TVA, PFA și SRL au aceleași reguli: același plafon, aceeași înregistrare și aceeași perioadă fiscală. Pentru diferențele de organizare, răspundere, contabilitate și impozit, vezi "
+            },
+            {
+              "text": "comparația PFA vs SRL",
+              "href": "/pfa-vs-srl/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Aspect la TVA"
+                }
+              ],
+              [
+                {
+                  "text": "PFA"
+                }
+              ],
+              [
+                {
+                  "text": "SRL"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Plafon de înregistrare"
+                }
+              ],
+              [
+                {
+                  "text": "395.000 de lei"
+                }
+              ],
+              [
+                {
+                  "text": "395.000 de lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Înregistrare"
+                }
+              ],
+              [
+                {
+                  "text": "Declarația 700 prin SPV, în 10 zile"
+                }
+              ],
+              [
+                {
+                  "text": "Declarația 700 prin SPV, în 10 zile"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Perioadă fiscală"
+                }
+              ],
+              [
+                {
+                  "text": "Trimestrială sau lunară, după cifra de afaceri"
+                }
+              ],
+              [
+                {
+                  "text": "Trimestrială sau lunară, după cifra de afaceri"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "TVA la încasare"
+                }
+              ],
+              [
+                {
+                  "text": "Se poate aplica, la același plafon"
+                }
+              ],
+              [
+                {
+                  "text": "Se poate aplica, la același plafon"
+                }
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Perioada fiscală: trimestrială sau lunară",
+      "id": "perioada-fiscala-trimestriala-sau-lunara-8",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Perioada fiscală este trimestrială dacă cifra de afaceri este sub 100.000 de euro și nu ai achiziții intracomunitare de bunuri. În rest, perioada fiscală este lunară. Când depășești 100.000 de euro sau faci achiziții intracomunitare, treci la perioada lunară din luna următoare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Perioada fiscală se stabilește la înregistrare și se schimbă când se schimbă condițiile. Decontul se depune până pe 25 ale lunii următoare perioadei fiscale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "TVA la încasare pentru PFA/SRL",
+      "id": "tva-la-incasare-pentru-pfa-srl-9",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "TVA la încasare se poate aplica și la PFA, și la SRL, dacă se îndeplinesc condițiile de plafon. Plafonul este 5.000.000 de lei pentru perioada 1 martie până la 31 decembrie 2026 și 5.500.000 de lei de la 1 ianuarie 2027 (OUG 8/2026). În acest sistem, TVA devine exigibilă la încasarea facturii, nu la emiterea ei. Regimul ajută firmele care încasează târziu de la clienți, pentru că nu plătesc TVA pe facturi neîncasate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-10",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Când devii plătitor de TVA ca PFA sau SRL?",
+          "parts": [
+            [
+              {
+                "text": "Devii plătitor când cifra de afaceri depășește plafonul de 395.000 de lei. Plafonul este același pentru PFA și pentru SRL, iar înregistrarea se face cu declarația 700, prin SPV, în 10 zile de la depășire."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce intră în plafon pentru PFA și SRL?",
+          "parts": [
+            [
+              {
+                "text": "În plafon intră livrările de bunuri și prestările de servicii taxabile, la 21% sau 11%. Nu intră vânzarea mijloacelor fixe, operațiunile scutite fără drept de deducere și livrările intracomunitare scutite."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum devii plătitor de TVA?",
+          "parts": [
+            [
+              {
+                "text": "Depui declarația 700 prin SPV, cu datele firmei și cifra de afaceri. Înregistrarea intră în vigoare de la data stabilită de ANAF, iar de atunci emiți facturi cu TVA și deduci TVA din achiziții."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Merită înregistrarea voluntară pentru PFA sau SRL?",
+          "parts": [
+            [
+              {
+                "text": "Înregistrarea voluntară merită când ai clienți plătitori de TVA și vrei să deduci TVA din achiziții. Ea nu merită când vinzi în principal către persoane fizice, pentru că prețul crește cu TVA."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Care sunt diferențele dintre PFA și SRL la TVA?",
+          "parts": [
+            [
+              {
+                "text": "Regulile de TVA sunt aceleași pentru PFA și SRL: același plafon, aceeași înregistrare și aceeași perioadă fiscală. Diferențele de organizare, răspundere și contabilitate țin de alegerea formei, nu de TVA."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Se aplică TVA la încasare pentru PFA și SRL?",
+          "parts": [
+            [
+              {
+                "text": "TVA la încasare se poate aplica și la PFA, și la SRL, dacă se îndeplinesc condițiile de plafon. Plafonul este 5.000.000 de lei pentru perioada 1 martie până la 31 decembrie 2026 și 5.500.000 de lei de la 1 ianuarie 2027."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-11",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator TVA 2026 — adaugă sau scoate TVA 21% și 11%",
+                "href": "/calculator-tva/"
+              }
+            ],
+            [
+              {
+                "text": "Micro vs impozit pe profit 2026: care convine mai mult",
+                "href": "/micro-vs-impozit-pe-profit/"
+              }
+            ],
+            [
+              {
+                "text": "TVA intracomunitar 2026: VIES, D390 și taxare inversă",
+                "href": "/tva-intracomunitar/"
+              }
+            ],
+            [
+              {
+                "text": "Plafon TVA 2026: 395.000 de lei — când devii plătitor de TVA",
+                "href": "/plafon-inregistrare-tva/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-12",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015, art. 310 și art. 316"
+              }
+            ],
+            [
+              {
+                "text": "OUG nr. 8/2026 (plafonul TVA la încasare)"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, anaf.ro"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

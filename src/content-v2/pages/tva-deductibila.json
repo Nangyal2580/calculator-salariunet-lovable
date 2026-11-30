@@ -1,0 +1,718 @@
+{
+  "id": 119,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "tva-deductibila",
+  "path": "/tva-deductibila",
+  "title": "TVA deductibil: ce este, când se deduce și cum se calculează",
+  "h1": "TVA deductibil: ce este, când se deduce și cum se calculează",
+  "seoTitle": "TVA deductibil: ce este, condiții și calcul | Ghid 2026",
+  "seoDescription": "TVA deductibil: ce înseamnă, în ce condiții deduci TVA-ul de la achiziții, ce nu se deduce și cum se face diferența față de TVA colectat.",
+  "categories": [
+    "TVA"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "TVA deductibilă este TVA din facturile de achiziție pe care o firmă plătitoare o scade din TVA colectată de la clienți. Statul primește diferența dintre cele două sume. Dacă TVA din achiziții este mai mare decât TVA din vânzări, diferența se reportează sau se cere la rambursare, după regulile din Codul fiscal.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "TVA deductibilă este TVA din facturile de achiziție pe care o firmă plătitoare o scade din TVA colectată de la clienți. Statul primește diferența dintre cele două sume. Dacă TVA din achiziții este mai mare decât TVA din vânzări, diferența se reportează sau se cere la rambursare, după regulile din Codul fiscal."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Deducerea funcționează pentru firmele înregistrate în scopuri de TVA. O firmă neplătitoare de TVA nu deduce TVA, iar TVA din achiziții intră în costul bunurilor. Pagina arată ce înseamnă deducerea, în ce condiții se face și ce sume rămân în afara ei. Pentru sumele brute și nete, folosești "
+            },
+            {
+              "text": "calculatorul TVA",
+              "href": "/calculator-tva/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este TVA deductibil?",
+      "id": "ce-este-tva-deductibil-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Este taxa pe valoarea adăugată din facturile primite pentru bunuri și servicii cumpărate pentru activitatea firmei. Suma se scade din taxa colectată la vânzări, în decontul perioadei fiscale. Deducerea se face în D300, decontul de TVA al perioadei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dreptul de deducere apare la persoana impozabilă înregistrată în scopuri de TVA, pentru achiziții folosite la operațiuni care dau drept de deducere. Codul fiscal stabilește dreptul de deducere la art. 297. Factura trebuie să fie corectă, cu TVA evidențiată separat și cu datele firmei tale."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Deducerea nu este o rambursare automată. Ea scade taxa de plată din perioada respectivă. Când taxa din achiziții depășește taxa colectată, diferența se reportează în perioada următoare sau se cere la rambursare, după regulile în vigoare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum funcționează deducerea în lanț",
+      "id": "cum-functioneaza-deducerea-in-lant-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Fiecare firmă din lanț scade TVA plătită la achiziții din TVA colectată la vânzări. Taxa ajunge la consumatorul final, care nu deduce TVA. Firmele din lanț plătesc statului diferența dintre taxa colectată și taxa din achiziții."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Un lanț scurt arată mecanismul. Producătorul vinde cu TVA, distribuitorul deduce TVA din achiziție și colectează TVA la vânzarea lui, magazinul face la fel. La fiecare verigă, statul primește diferența."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Operațiune (TVA deductibil)"
+                }
+              ],
+              [
+                {
+                  "text": "Sumă fără TVA (lei)"
+                }
+              ],
+              [
+                {
+                  "text": "TVA (lei)"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Achiziție de marfă"
+                }
+              ],
+              [
+                {
+                  "text": "10.000"
+                }
+              ],
+              [
+                {
+                  "text": "2.100"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Vânzare de marfă"
+                }
+              ],
+              [
+                {
+                  "text": "15.000"
+                }
+              ],
+              [
+                {
+                  "text": "3.150"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "TVA de plată (3.150 minus 2.100)"
+                }
+              ],
+              [
+                {
+                  "text": "Nu se aplică"
+                }
+              ],
+              [
+                {
+                  "text": "1.050"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Firma plătește 1.050 de lei, diferența dintre taxa colectată și taxa din achiziție. Cota folosită în exemplu este 21%, cota standard din 2026."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Condițiile deducerii TVA",
+      "id": "conditiile-deducerii-tva-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Deducerea cere patru condiții, îndeplinite în același timp. Dacă una lipsește, suma nu se deduce în perioada respectivă."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Deducerea se face în decontul de TVA al perioadei în care apar dreptul și factura, D300. Suma dedusă peste taxa colectată se reportează în perioada următoare sau se cere la rambursare."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Ești persoană impozabilă înregistrată în scopuri de TVA la data achiziției."
+              }
+            ],
+            [
+              {
+                "text": "Achiziția servește operațiuni taxabile sau operațiuni scutite cu drept de deducere."
+              }
+            ],
+            [
+              {
+                "text": "Ai o factură corectă, cu TVA evidențiată și cu datele tale de identificare."
+              }
+            ],
+            [
+              {
+                "text": "Bunul sau serviciul intră în activitatea firmei, nu în consumul personal."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "TVA la motorină se deduce în limita de 50% pentru autoturismele folosite și în scop personal, la fel ca TVA de la achiziție și închiriere. TVA la cherestea, la telefoane și la beton se deduce în condițiile generale: cumperi pentru operațiuni taxabile și ai factură corectă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce TVA nu se poate deduce?",
+      "id": "ce-tva-nu-se-poate-deduce-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Legea oprește deducerea pentru câteva categorii clare. Sumele respective rămân în costul firmei și nu se scad din taxa colectată. Verifici categoria fiecărei achiziții înainte să o treci în decont."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Operațiuni scutite fără drept de deducere"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Achizițiile folosite pentru operațiuni scutite fără drept de deducere nu dau drept de deducere. Exemplele uzuale sunt serviciile medicale scutite, serviciile de învățământ scutite și operațiunile financiare scutite."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Când o achiziție servește în parte operațiuni scutite, deducerea se face pe prorată. Regula proratei este pe pagina despre "
+            },
+            {
+              "text": "prorata TVA",
+              "href": "/prorata-tva/"
+            },
+            {
+              "text": ", cu formula și cu un exemplu de calcul."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "TVA deductibil pentru facturile din deplasări"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Cazarea și transportul în deplasări în interes de serviciu se deduc în condițiile generale, cu factură și cu ordin de deplasare. Legătura cu activitatea firmei trebuie să rezulte din documente."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Păstrezi factura, ordinul de deplasare și dovada plății pentru fiecare deplasare. O deplasare fără ordin de deplasare și fără documente justificative nu susține deducerea la un control."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "TVA deductibilă la autoturisme: limita de 50%"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pentru autoturismele folosite și în scop personal, deducerea se limitează la 50% din TVA de la achiziție, închiriere și combustibil. Limita este în Codul fiscal și se aplică pe fiecare autoturism în parte."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Deducerea integrală se face pentru vehiculele folosite exclusiv în activitate, de exemplu taxiurile și mașinile școlilor de șoferi. Folosința exclusivă trebuie să rezulte din evidența firmei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă firma face și operațiuni scutite, la autoturisme se aplică și limita de 50%, și prorata. Detaliile despre prorată sunt pe pagina despre "
+            },
+            {
+              "text": "prorata TVA",
+              "href": "/prorata-tva/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "TVA deductibil pe transport și curierat",
+      "id": "tva-deductibil-pe-transport-si-curierat-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Transportul de marfă pentru activitatea firmei se deduce cu factură, când serviciul servește operațiuni taxabile. Curieratul pentru firmă intră în aceeași regulă: factura de curierat susține deducerea dacă pachetele țin de activitatea firmei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Transportul salariaților între domiciliu și locul de muncă se tratează separat, după regulile firmei și după contract. Păstrezi factura și dovada că serviciul a fost prestat pentru firmă, nu pentru uz personal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Regularizarea TVA deductibil",
+      "id": "regularizarea-tva-deductibil-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Regularizarea corectează deducerea inițială când se schimbă destinația bunului sau proporția de utilizare. Ajustarea se face la final de an, pe baza datelor reale ale anului încheiat."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pentru bunurile de capital, ajustarea se urmărește pe 5 ani la bunurile mobile și pe 20 de ani la bunurile imobile. Dacă bunul trece de la activitate taxabilă la activitate scutită, o parte din TVA dedusă se returnează. Dacă trece invers, o parte din TVA se recuperează."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Deducerea TVA doar cu e-Factura în 2026",
+      "id": "deducerea-tva-doar-cu-e-factura-in-2026-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "În 2026, factura care susține deducerea este factura electronică transmisă prin RO e-Factura. Verifică în SPV că factura primită apare în sistem, cu datele corecte. O factură lipsă din e-Factura nu susține deducerea în perioada respectivă."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Regula prinde și facturile vechi rămase în lucru. Înainte să deduci o sumă, verifică factura în e-Factura și în decontul precompletat e-TVA. Diferențele se corectează cu furnizorul, înainte de depunerea decontului."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "TVA în contabilitate: monografia",
+      "id": "tva-in-contabilitate-monografia-8",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Monografia TVA înseamnă înregistrările din contabilitate pentru taxa colectată și taxa deductibilă. Fiecare factură intră în conturile de TVA, iar la final de lună conturile se închid prin regularizare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Conturile de TVA sunt 4426 pentru TVA deductibilă, 4427 pentru TVA colectată, 4423 pentru TVA de plată și 4424 pentru TVA de recuperat."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplu, cu sumele din tabelul de mai sus. Cumperi marfă de 10.000 de lei, cu TVA 2.100 lei. Vinzi marfă de 15.000 de lei, cu TVA 3.150 lei."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Înregistrare"
+                }
+              ],
+              [
+                {
+                  "text": "Debit"
+                }
+              ],
+              [
+                {
+                  "text": "Credit"
+                }
+              ],
+              [
+                {
+                  "text": "Sumă (lei)"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Achiziția de marfă"
+                }
+              ],
+              [
+                {
+                  "text": "371 Mărfuri, 4426 TVA deductibilă"
+                }
+              ],
+              [
+                {
+                  "text": "401 Furnizori"
+                }
+              ],
+              [
+                {
+                  "text": "12.100"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Vânzarea de marfă"
+                }
+              ],
+              [
+                {
+                  "text": "4111 Clienți"
+                }
+              ],
+              [
+                {
+                  "text": "707 Venituri, 4427 TVA colectată"
+                }
+              ],
+              [
+                {
+                  "text": "18.150"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Regularizarea TVA"
+                }
+              ],
+              [
+                {
+                  "text": "4427 TVA colectată"
+                }
+              ],
+              [
+                {
+                  "text": "4426 TVA deductibilă, 4423 TVA de plată"
+                }
+              ],
+              [
+                {
+                  "text": "3.150"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "După regularizare, firma plătește 1.050 de lei, diferența dintre taxa colectată și taxa deductibilă. Suma ajunge în decontul D300, la TVA de plată. Decontul D300 adună aceste sume. Vezi cum se verifică decontul față de cel precompletat, pe pagina despre "
+            },
+            {
+              "text": "decontul TVA și e-TVA",
+              "href": "/decont-tva/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă TVA deductibilă este mai mare decât TVA colectată, diferența intră în 4424, TVA de recuperat. Ea se reportează în perioada următoare sau se cere la rambursare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-9",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce este TVA deductibilă?",
+          "parts": [
+            [
+              {
+                "text": "Este TVA din facturile de achiziție pe care firma o scade din TVA colectată. Statul primește diferența dintre taxa colectată și taxa din achiziții. Deducerea cere firmă plătitoare de TVA, achiziție pentru operațiuni taxabile și factură corectă."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum funcționează deducerea în lanț?",
+          "parts": [
+            [
+              {
+                "text": "Fiecare firmă din lanț scade TVA plătită la achiziții din TVA colectată la vânzări. Taxa ajunge la consumatorul final, care nu deduce TVA. Firmele plătesc statului diferența dintre taxa colectată și taxa din achiziții."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Care sunt condițiile deducerii TVA?",
+          "parts": [
+            [
+              {
+                "text": "Deducerea cere patru condiții: firmă înregistrată în scopuri de TVA, achiziție pentru operațiuni taxabile, factură corectă cu TVA evidențiată și bun folosit în activitatea firmei. Dacă o condiție lipsește, suma nu se deduce în perioada respectivă."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce TVA nu se poate deduce?",
+          "parts": [
+            [
+              {
+                "text": "Nu se deduce TVA pentru operațiuni scutite fără drept de deducere și nici TVA pentru bunuri folosite în scop personal. TVA pentru autoturismele cu folosință mixtă se deduce în limita de 50%. Sumele nedeductibile rămân în costul firmei."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Se deduce TVA pentru facturile din deplasări?",
+          "parts": [
+            [
+              {
+                "text": "Cazarea și transportul în deplasări în interes de serviciu se deduc în condițiile generale, cu factură și cu ordin de deplasare. Legătura cu activitatea firmei trebuie să rezulte din documente."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se corectează deducerea la final de an?",
+          "parts": [
+            [
+              {
+                "text": "Regularizarea corectează deducerea inițială când se schimbă destinația bunului sau proporția de utilizare. Ajustarea se face la final de an, pe baza datelor reale. Pentru bunurile de capital, ajustarea se urmărește pe 5 ani la bunurile mobile și pe 20 de ani la bunurile imobile."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se înregistrează TVA deductibilă în contabilitate?",
+          "parts": [
+            [
+              {
+                "text": "TVA deductibilă se înregistrează în contul 4426, la achiziție. La final de lună, contul 4427, TVA colectată, se închide cu 4426 și cu 4423, TVA de plată, sau cu 4424, TVA de recuperat."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-10",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator TVA 2026: adaugă sau scoate TVA 21% și 11%",
+                "href": "/calculator-tva/"
+              }
+            ],
+            [
+              {
+                "text": "Prorata TVA 2026: calcul, provizorie și definitivă",
+                "href": "/prorata-tva/"
+              }
+            ],
+            [
+              {
+                "text": "Taxare inversă TVA 2026: când se aplică și cum se declară",
+                "href": "/taxare-inversa/"
+              }
+            ],
+            [
+              {
+                "text": "Decont TVA și e-TVA 2026: D300 și decontul precompletat",
+                "href": "/decont-tva/"
+              }
+            ],
+            [
+              {
+                "text": "TVA la marjă 2026: calcul 21/121, mașini second-hand",
+                "href": "/tva-la-marja/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-11",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, anaf.ro"
+              }
+            ],
+            [
+              {
+                "text": "Ministerul Finanțelor, mfinante.gov.ro"
+              }
+            ],
+            [
+              {
+                "text": "RO e-Factura, ANAF"
+              }
+            ],
+            [
+              {
+                "text": "Planul de conturi, OMFP nr. 1802/2014"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

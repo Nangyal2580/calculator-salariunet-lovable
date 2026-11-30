@@ -1,0 +1,42 @@
+{
+  "responsive": [
+    {
+      "width": 360,
+      "routesChecked": 60,
+      "failures": [],
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "routesChecked": 60,
+      "failures": [],
+      "pageErrors": []
+    },
+    {
+      "width": 768,
+      "routesChecked": 60,
+      "failures": [],
+      "pageErrors": []
+    },
+    {
+      "width": 1024,
+      "routesChecked": 60,
+      "failures": [],
+      "pageErrors": []
+    },
+    {
+      "width": 1440,
+      "routesChecked": 60,
+      "failures": [],
+      "pageErrors": []
+    },
+    {
+      "width": 1920,
+      "routesChecked": 60,
+      "failures": [],
+      "pageErrors": []
+    }
+  ],
+  "runtimeErrors": [],
+  "currentViewport633": "PASS"
+}

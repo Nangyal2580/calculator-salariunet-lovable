@@ -1,0 +1,548 @@
+{
+  "id": 121,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "plafon-inregistrare-tva",
+  "path": "/plafon-inregistrare-tva",
+  "title": "Plafon TVA 2026: 395.000 de lei — când devii plătitor de TVA",
+  "h1": "Plafon TVA 2026: 395.000 de lei — când devii plătitor de TVA",
+  "seoTitle": "Plafon TVA 2026: 395.000 lei | Când devii plătitor de TVA",
+  "seoDescription": "Plafon TVA 2026: 395.000 de lei cifră de afaceri. Când devii plătitor de TVA, termenul de 10 zile, înregistrarea voluntară și perioada fiscală.",
+  "categories": [
+    "TVA"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Plafonul de înregistrare TVA este 395.000 de lei cifră de afaceri. Când îl depășești, devii plătitor de TVA și începi să colectezi taxa. Pagina arată ce intră în plafon și cum se face înregistrarea. Plafon TVA se verifică lunar, pe cifra de afaceri cumulată.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Plafonul de înregistrare TVA este 395.000 de lei cifră de afaceri. Când îl depășești, devii plătitor de TVA și începi să colectezi taxa. Pagina arată ce intră în plafon și cum se face înregistrarea. Plafon TVA se verifică lunar, pe cifra de afaceri cumulată."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Plafonul se aplică și persoanelor fizice autorizate, și societăților. Regula este aceeași pentru PFA și SRL, potrivit art. 310 din Codul fiscal. Urmărești cifra de afaceri în fiecare lună, ca să prinzi la timp momentul depășirii."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Care este plafonul TVA în 2026?",
+      "id": "care-este-plafonul-tva-in-2026-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Plafonul TVA în 2026 este 395.000 de lei cifră de afaceri anuală. El este în vigoare de la 1 septembrie 2025, potrivit OG 22/2025. Înainte de această dată, plafonul era 300.000 de lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Cifra de afaceri se calculează pe anul calendaristic, de la 1 ianuarie la 31 decembrie. Aduni toate livrările de bunuri și prestările de servicii care intră în calcul, luna de lună. Când totalul trece de 395.000 de lei, ești obligat să te înregistrezi în scopuri de TVA."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Plafonul se aplică separat pentru fiecare persoană impozabilă. Două firme diferite nu își adună cifrele de afaceri. Fiecare firmă urmărește propriul plafon."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Plafon TVA: ce intră în cifra de afaceri?",
+      "id": "plafon-tva-ce-intra-in-cifra-de-afaceri-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "În cifra de afaceri pentru plafon intră livrările de bunuri și prestările de servicii taxabile. Intră și livrările și prestările scutite cu drept de deducere, cum sunt exporturile și livrările intracomunitare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Nu intră livrările de bunuri de capital, adică activele fixe vândute ocazional. Nu intră operațiunile scutite fără drept de deducere. Nu intră sumele care nu sunt contravaloarea unei livrări sau prestări, cum sunt despăgubirile."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Operațiune (plafon TVA)"
+                }
+              ],
+              [
+                {
+                  "text": "Intră în cifra de afaceri?"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Livrări de bunuri și prestări de servicii taxabile"
+                }
+              ],
+              [
+                {
+                  "text": "Da"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Livrări și prestări scutite cu drept de deducere (exporturi, livrări intracomunitare)"
+                }
+              ],
+              [
+                {
+                  "text": "Da"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Livrări de bunuri de capital (active fixe vândute ocazional)"
+                }
+              ],
+              [
+                {
+                  "text": "Nu"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Operațiuni scutite fără drept de deducere"
+                }
+              ],
+              [
+                {
+                  "text": "Nu"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Sume care nu sunt contravaloarea unei livrări sau prestări (despăgubiri)"
+                }
+              ],
+              [
+                {
+                  "text": "Nu"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verifici lunar ce ai facturat și ce intră în calcul. O evidență simplă, cu o coloană pentru cifra de afaceri cumulată, te ferește de depășirea neobservată. Când te apropii de 395.000 de lei, pregătești din timp înregistrarea."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Când devii plătitor de TVA",
+      "id": "cand-devii-platitor-de-tva-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Devii plătitor de TVA când cifra de afaceri depășește plafonul de 395.000 de lei. Depășirea se măsoară la sfârșitul lunii în care totalul anual trece de plafon. Din acel moment, ai obligația să ceri înregistrarea."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplu: o firmă are 380.000 de lei cifră de afaceri la sfârșitul lui septembrie. În octombrie facturează 25.000 de lei și ajunge la 405.000 de lei. Ea a depășit plafonul în octombrie și trebuie să se înregistreze."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "După înregistrare, emiți facturi cu TVA și deduci TVA din achiziții. Cota standard este 21%, iar cota redusă este 11% pentru produsele și serviciile din lege. Verifici cota corectă cu "
+            },
+            {
+              "text": "calculatorul TVA",
+              "href": "/calculator-tva/"
+            },
+            {
+              "text": " înainte de prima factură cu TVA. Un neplătitor de TVA este o firmă sub plafonul de 395.000 de lei cifră de afaceri, care nu este înregistrată în scopuri de TVA. Ea nu colectează TVA și nu deduce TVA din facturi. Factura unui neplătitor de TVA nu are TVA pe ea, iar facturile primite se înregistrează fără TVA deductibilă. Vrei să devii plătitor de TVA? Te înregistrezi voluntar prin formularul 700, înainte să atingi plafonul. Plătitor de TVA devii când treci de limita de 395.000 de lei cifră de afaceri. Trecerea la TVA se face prin înregistrarea în scopuri de TVA, cu formularul 700, în 10 zile de la depășirea plafonului. O întreprindere individuală (II) neplătitoare de TVA ține contabilitatea în partidă simplă, fără TVA."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Plafon TVA: termenul de 10 zile și efectele înregistrării"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Cererea de înregistrare se depune în termen de 10 zile de la data depășirii plafonului. Depunerea se face prin formularul 700, în SPV. ANAF emite certificatul de înregistrare în scopuri de TVA, iar firma primește codul de TVA cu prefixul RO."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Efectele înregistrării încep de la data înscrisă în certificat. De la acea dată, facturezi cu TVA. Facturile emise între depășirea plafonului și înregistrare se corectează, dacă este cazul, potrivit regulilor din Codul fiscal."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Întârzierea înregistrării atrage TVA de plată pentru perioada de întârziere și penalități. ANAF calculează TVA colectată pentru livrările din perioada în care firma trebuia să fie deja plătitoare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Înregistrarea voluntară în scopuri de TVA: când merită",
+      "id": "inregistrarea-voluntara-in-scopuri-de-tva-cand-merita-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Te înregistrezi voluntar în scopuri de TVA și sub plafon, la cerere. Cererea se depune tot prin formularul 700, în SPV. ANAF analizează cererea și emite certificatul dacă sunt îndeplinite condițiile din lege."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Înregistrarea voluntară merită când ai mulți clienți plătitori de TVA și vrei să deduci TVA din achiziții. Ea merită când cumperi echipamente scumpe sau marfă cu TVA mare. Deducerea TVA din achiziții scade costul real al investițiilor."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Înregistrarea voluntară nu merită când vinzi în principal către persoane fizice. Prețul tău crește cu TVA, iar clientul persoană fizică nu deduce taxa. Ea nu merită nici când marja ta este mică și TVA colectată depășește TVA deductibilă în fiecare lună."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Perioada fiscală: lunar sau trimestrial?",
+      "id": "perioada-fiscala-lunar-sau-trimestrial-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Perioada fiscală este luna sau trimestrul, în funcție de cifra de afaceri. Perioada este trimestrială când cifra de afaceri din anul precedent este sub 100.000 de euro și firma nu face achiziții intracomunitare de bunuri. În celelalte cazuri, perioada este lunară."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Perioada trimestrială înseamnă patru deconturi pe an, câte unul pe trimestru. Perioada lunară înseamnă douăsprezece deconturi pe an. Decontul D300 se depune până la data de 25 a lunii următoare perioadei fiscale."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Perioada fiscală se stabilește la înregistrare și se schimbă când se schimbă condițiile. Verifici la fiecare început de an dacă mai îndeplinești condițiile pentru perioada trimestrială."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Când treci de la trimestrial la lunar"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Treci de la trimestrial la lunar când cifra de afaceri depășește 100.000 de euro. Pragul se măsoară în lei, la cursul BNR. Trecerea se face din luna următoare celei în care ai depășit pragul."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Treci la lunar și când începi să faci achiziții intracomunitare de bunuri. O singură achiziție intracomunitară schimbă perioada fiscală. Anunți ANAF și depui deconturi lunare de la data achiziției."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă cifra de afaceri scade sub 100.000 de euro, poți reveni la perioada trimestrială de la începutul anului următor. Revenirea se face la cerere, potrivit regulilor din Codul fiscal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ieșirea din evidența plătitorilor de TVA",
+      "id": "iesirea-din-evidenta-platitorilor-de-tva-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Ieșirea din evidența plătitorilor de TVA se face la cerere, când cifra de afaceri scade sub plafonul de 395.000 de lei. Cererea se depune la ANAF, iar anularea înregistrării se face de la data stabilită în decizie. Anularea înregistrării în scopuri de TVA înseamnă ieșirea din evidența plătitorilor."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "După ieșire, firma nu mai colectează TVA și nu mai deduce TVA din achiziții. Facturile se emit fără TVA. Stocurile și bunurile de capital rămân cu obligația de ajustare a TVA deduse, potrivit regulilor din Codul fiscal."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Ieșirea nu este automată. ANAF verifică dacă sunt îndeplinite condițiile din lege, inclusiv perioada minimă de înregistrare și situația deconturilor depuse. Un decont nedepus blochează anularea."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Verifică unde ești față de plafon",
+      "id": "verifica-unde-esti-fata-de-plafon-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Faci o verificare simplă în fiecare lună. Aduni cifra de afaceri din ianuarie până în luna curentă. Compari totalul cu 395.000 de lei. Diferența îți arată cât mai poți factura fără să devii plătitor."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplu: la sfârșitul lui iunie ai 200.000 de lei cifră de afaceri cumulată. Mai poți factura 195.000 de lei până la plafon. Dacă în iulie facturezi 200.000 de lei, depășești plafonul și trebuie să te înregistrezi în 10 zile."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă ești deja plătitor, verifici codul TVA al partenerilor înainte de livrări. Folosești "
+            },
+            {
+              "text": "verificarea TVA după CUI",
+              "href": "/verificare-tva/"
+            },
+            {
+              "text": " pentru firmele din România și "
+            },
+            {
+              "text": "verificarea VIES",
+              "href": "/verificare-vies/"
+            },
+            {
+              "text": " pentru codurile din UE."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-8",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Care este plafonul TVA în 2026?",
+          "parts": [
+            [
+              {
+                "text": "Plafonul de înregistrare TVA este 395.000 de lei cifră de afaceri anuală. El este în vigoare de la 1 septembrie 2025, potrivit OG 22/2025."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce intră în cifra de afaceri pentru plafon?",
+          "parts": [
+            [
+              {
+                "text": "În cifra de afaceri intră livrările de bunuri și prestările de servicii taxabile și cele scutite cu drept de deducere. Nu intră livrările de bunuri de capital și operațiunile scutite fără drept de deducere."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Când devii plătitor de TVA?",
+          "parts": [
+            [
+              {
+                "text": "Devii plătitor când cifra de afaceri depășește plafonul de 395.000 de lei. Înregistrarea se face prin formularul 700, în SPV, în termen de 10 zile de la depășire."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Merită înregistrarea voluntară în scopuri de TVA?",
+          "parts": [
+            [
+              {
+                "text": "Înregistrarea voluntară merită când ai mulți clienți plătitori de TVA și vrei să deduci TVA din achiziții. Ea nu merită când vinzi în principal către persoane fizice, pentru că prețul tău crește cu TVA."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Perioada fiscală este lunară sau trimestrială?",
+          "parts": [
+            [
+              {
+                "text": "Perioada fiscală este trimestrială când cifra de afaceri din anul precedent este sub 100.000 de euro și firma nu face achiziții intracomunitare. În celelalte cazuri, perioada este lunară."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum ieși din evidența plătitorilor de TVA?",
+          "parts": [
+            [
+              {
+                "text": "Ieșirea se face la cerere, când cifra de afaceri scade sub plafon și se îndeplinesc condițiile din lege. După ieșire, firma nu mai colectează TVA și nu mai deduce TVA din achiziții."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-9",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator TVA 2026: adaugă sau scoate TVA 21% și 11%",
+                "href": "/calculator-tva/"
+              }
+            ],
+            [
+              {
+                "text": "Verificare VIES: cum verifici un cod TVA din UE",
+                "href": "/verificare-vies/"
+              }
+            ],
+            [
+              {
+                "text": "TVA deductibil: ce este, când se deduce și cum se calculează",
+                "href": "/tva-deductibila/"
+              }
+            ],
+            [
+              {
+                "text": "Decont TVA și e-TVA 2026: D300 și decontul precompletat",
+                "href": "/decont-tva/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-10",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015"
+              }
+            ],
+            [
+              {
+                "text": "Ordonanța Guvernului nr. 22/2025"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, anaf.ro"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

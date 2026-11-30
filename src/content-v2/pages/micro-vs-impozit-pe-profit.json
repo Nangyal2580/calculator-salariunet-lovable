@@ -1,0 +1,606 @@
+{
+  "id": 133,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "micro-vs-impozit-pe-profit",
+  "path": "/micro-vs-impozit-pe-profit",
+  "title": "Micro vs impozit pe profit 2026: care convine mai mult",
+  "h1": "Micro vs impozit pe profit 2026: care convine mai mult",
+  "seoTitle": "Micro vs impozit pe profit 2026: 1% sau 16%, 6,25%",
+  "seoDescription": "Micro vs impozit pe profit 2026: afli diferențele dintre cele două regimuri, condițiile de micro și când trecerea este obligatorie.",
+  "categories": [
+    "TVA"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-25",
+  "author": "bilal",
+  "excerpt": "Microîntreprinderea plătește impozit pe venituri, iar firma pe profit plătește impozit pe profit. Alegerea depinde de marja de profit și de condițiile din lege. Pagina compară cele două regimuri și arată când trecerea este obligatorie.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Microîntreprinderea plătește impozit pe venituri, iar firma pe profit plătește impozit pe profit. Alegerea depinde de marja de profit și de condițiile din lege. Pagina compară cele două regimuri și arată când trecerea este obligatorie."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Regula de bază este simplă: la o marjă de profit peste 6,25%, impozitul de 1% pe venituri costă mai puțin decât 16% pe profit. Sub 6,25%, impozitul pe profit costă mai puțin. Restul paginii arată de unde vine pragul și cum se aplică la cifre reale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Micro vs impozit pe profit 2026: ce înseamnă fiecare",
+      "id": "micro-vs-impozit-pe-profit-2026-ce-inseamna-fiecare-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Microîntreprinderea plătește impozit pe veniturile încasate, nu pe profit. Cota este 1% din venituri, iar cheltuielile nu scad baza de calcul. Firma pe profit plătește 16% pe profit, adică pe venituri minus cheltuieli deductibile. Baza de calcul este profitul contabil ajustat cu regulile fiscale."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Micro vs impozit pe profit: cât îți rămâne la aceeași cifră de afaceri"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tabelul compară cele două regimuri la aceeași cifră de afaceri de 500.000 de lei, o dată cu o marjă de 20% și o dată cu o marjă de 5%. Sumele sunt înainte de CASS pe dividende, tratată separat mai jos."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Micro vs impozit pe profit (lei)"
+                }
+              ],
+              [
+                {
+                  "text": "Marjă 20%"
+                }
+              ],
+              [
+                {
+                  "text": "Marjă 5%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Cifră de afaceri"
+                }
+              ],
+              [
+                {
+                  "text": "500.000"
+                }
+              ],
+              [
+                {
+                  "text": "500.000"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Cheltuieli"
+                }
+              ],
+              [
+                {
+                  "text": "400.000"
+                }
+              ],
+              [
+                {
+                  "text": "475.000"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Profit înainte de impozit"
+                }
+              ],
+              [
+                {
+                  "text": "100.000"
+                }
+              ],
+              [
+                {
+                  "text": "25.000"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Impozit micro (1% din venituri)"
+                }
+              ],
+              [
+                {
+                  "text": "5.000"
+                }
+              ],
+              [
+                {
+                  "text": "5.000"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Impozit pe profit (16% din profit)"
+                }
+              ],
+              [
+                {
+                  "text": "16.000"
+                }
+              ],
+              [
+                {
+                  "text": "4.000"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Rămas după impozitul micro"
+                }
+              ],
+              [
+                {
+                  "text": "95.000"
+                }
+              ],
+              [
+                {
+                  "text": "20.000"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Rămas după impozitul pe profit"
+                }
+              ],
+              [
+                {
+                  "text": "84.000"
+                }
+              ],
+              [
+                {
+                  "text": "21.000"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Dividend 16% (micro)"
+                }
+              ],
+              [
+                {
+                  "text": "15.200"
+                }
+              ],
+              [
+                {
+                  "text": "3.200"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Dividend 16% (profit)"
+                }
+              ],
+              [
+                {
+                  "text": "13.440"
+                }
+              ],
+              [
+                {
+                  "text": "3.360"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "În mână (micro)"
+                }
+              ],
+              [
+                {
+                  "text": "79.800"
+                }
+              ],
+              [
+                {
+                  "text": "16.800"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "În mână (profit)"
+                }
+              ],
+              [
+                {
+                  "text": "70.560"
+                }
+              ],
+              [
+                {
+                  "text": "17.640"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La marjă de 20%, micro câștigă cu 9.240 de lei. La marjă de 5%, impozitul pe profit câștigă cu 840 de lei. Pragul la care cele două regimuri costă la fel este o marjă de 6,25%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce s-a schimbat pentru microîntreprinderi de la 1 ianuarie 2026?",
+      "id": "ce-s-a-schimbat-pentru-microintreprinderi-de-la-1-ianuarie-2026-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Plafonul de venituri a scăzut la 100.000 de euro, de la 250.000 de euro. Cota este unică, 1% pe venituri. Cota de 3% a dispărut. Impozitul pe dividende este 16%, reținut la sursă. Firmele care au depășit noul plafon în 2025 au trecut la impozit pe profit de la 1 ianuarie 2026."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Schimbarea plafonului este cea care a scos cele mai multe firme din regimul micro. O firmă cu venituri de 150.000 de euro a fost micro în 2025 și este plătitoare de impozit pe profit în 2026, fără să se fi schimbat nimic altceva la ea."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce condiții trebuie să îndeplinești ca să rămâi microîntreprindere în 2026?",
+      "id": "ce-conditii-trebuie-sa-indeplinesti-ca-sa-ramai-microintreprinder-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Veniturile nu trebuie să depășească 100.000 de euro pe an. Firma trebuie să aibă cel puțin un salariat cu normă întreagă. Firmele nou-înființate au 90 de zile de la înființare ca să angajeze. Veniturile întreprinderilor legate se cumulează la plafon, deci nu poți împărți cifra de afaceri pe două firme legate ca să rămâi sub plafon."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Un asociat care deține peste 25% din capitalul social poate fi asociat în cel mult 3 microîntreprinderi. Anumite activități nu pot fi microîntreprinderi, de exemplu activitățile bancare, de asigurări și jocurile de noroc. Pierderea oricărei condiții duce la trecerea la impozit pe profit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce e mai avantajos: 1% pe venituri sau 16% pe profit?",
+      "id": "ce-e-mai-avantajos-1-pe-venituri-sau-16-pe-profit-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Micro vs impozit pe profit se compară la aceeași cifră de afaceri. Egalitatea este 1% din venituri = 16% din profit. Profitul împărțit la venituri dă pragul de 6,25%. Peste 6,25% marjă de profit, impozitul de 1% pe venituri este mai mic. Sub 6,25%, impozitul de 16% pe profit este mai mic."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pragul se aplică la marja reală, după cheltuieli deductibile. O firmă de servicii cu puține cheltuieli are marjă mare și câștigă ca micro. O firmă de comerț cu marjă mică, sub 6,25%, plătește mai puțin pe profit. Calculează marja ta pe ultimele 12 luni înainte să alegi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cât îți rămâne în buzunar după impozitul de 16% pe dividende?",
+      "id": "cat-iti-ramane-in-buzunar-dupa-impozitul-de-16-pe-dividende-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dividendele se impozitează cu 16%, reținut la sursă de firmă. Pe lângă impozit, datorezi CASS pe tranșe, în funcție de veniturile pasive ale anului: 2.430 de lei la venituri între 24.300 și 48.600 de lei, 4.860 de lei între 48.600 și 97.200 de lei și 9.720 de lei peste 97.200 de lei. Dividendele nu intră în baza CAS."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplu: iei un dividend de 95.000 de lei. Impozitul de 16% este 15.200 de lei. CASS este 4.860 de lei, pentru că 95.000 de lei intră în tranșa 48.600–97.200 de lei. În mână rămân 74.940 de lei. Calculezi dividendele cu "
+            },
+            {
+              "text": "calculatorul de dividende",
+              "href": "/calculator-dividende/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "1. Impozitul pe veniturile microîntreprinderilor",
+      "id": "1-impozitul-pe-veniturile-microintreprinderilor-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Impozitul este 1% din veniturile firmei. Baza de calcul este cifra de afaceri, iar cheltuielile nu scad baza. Impozitul se declară și se plătește trimestrial, cu declarația 100. Cheltuielile deductibile nu contează la micro, pentru că baza este venitul, nu profitul. La o cifră de afaceri de 500.000 de lei pe an, impozitul anual este 5.000 de lei, plătit în patru rate trimestriale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. Impozitul pe profit",
+      "id": "2-impozitul-pe-profit-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Impozitul este 16% din profit. Profitul este veniturile minus cheltuielile deductibile. Cheltuielile deductibile sunt cele făcute pentru activitatea firmei, cu documente justificative. Cheltuielile nedeductibile, de exemplu protocolul peste limita de 2% sau amenzile, nu scad profitul impozabil. Impozitul se plătește trimestrial, cu plăți anticipate, și se regularizează anual prin declarația 101."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Când trecerea de la micro la profit este obligatorie",
+      "id": "cand-trecerea-de-la-micro-la-profit-este-obligatorie-8",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Trecerea este obligatorie când firma depășește plafonul de 100.000 de euro sau nu mai îndeplinește o condiție de microîntreprindere, de exemplu rămâne fără salariat după cele 90 de zile. Trecerea se face de la trimestrul în care s-a produs depășirea sau pierderea condiției, potrivit legii."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Depășirea plafonului de venit"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "În trimestrul în care veniturile cumulate trec de 100.000 de euro, firma trece la impozit pe profit. Pentru trimestrele anterioare din același an plătește impozit micro. Din trimestrul depășirii, plătește impozit pe profit pe profitul trimestrului."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce opțiuni ai dacă vrei să treci la impozitul pe profit prin decizie proprie",
+      "id": "ce-optiuni-ai-daca-vrei-sa-treci-la-impozitul-pe-profit-prin-deci-9",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Poți trece voluntar la impozit pe profit și când îndeplinești condițiile de micro. Opțiunea se comunică la ANAF până la 31 martie a anului fiscal pentru care se solicită trecerea. Trecerea voluntară convine firmelor cu marjă mică, sub 6,25%, care plătesc mai puțin pe profit decât 1% pe venituri."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Trecerea la impozit pe profit prin opțiune"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "După trecerea prin opțiune, firma rămâne plătitoare de impozit pe profit cel puțin un an fiscal. Revenirea la micro se face tot prin opțiune, la începutul unui an fiscal, dacă firma îndeplinește din nou condițiile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-10",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce este impozitul pe veniturile microîntreprinderilor?",
+          "parts": [
+            [
+              {
+                "text": "Microîntreprinderea plătește impozit pe veniturile încasate, nu pe profit. Cota este 1% din cifra de afaceri, iar cheltuielile nu scad baza de calcul."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce este impozitul pe profit?",
+          "parts": [
+            [
+              {
+                "text": "Impozitul pe profit se aplică la profitul firmei, adică la venituri minus cheltuieli deductibile. Cota este 16%, iar baza de calcul este profitul contabil ajustat cu regulile fiscale."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce s-a schimbat pentru microîntreprinderi de la 1 ianuarie 2026?",
+          "parts": [
+            [
+              {
+                "text": "Plafonul de venituri a scăzut la 100.000 de euro, de la 250.000 de euro. Cota este unică, 1% pe venituri, iar cota de 3% a dispărut. Impozitul pe dividende este 16%."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce condiții trebuie să îndeplinești ca să rămâi microîntreprindere?",
+          "parts": [
+            [
+              {
+                "text": "Microîntreprinderea trebuie să respecte plafonul de 100.000 de euro, să aibă cel puțin un salariat cu normă întreagă și să respecte condițiile despre asociați și întreprinderi legate. Nerespectarea unei condiții duce la trecerea la impozit pe profit."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce este mai avantajos: impozitul pe venituri sau cel pe profit?",
+          "parts": [
+            [
+              {
+                "text": "Impozitul pe venituri convine la marje mari de profit, peste 6,25%, pentru că se plătește 1% pe venituri. Impozitul pe profit convine la marje mici, sub 6,25%, pentru că se plătește doar 16% pe profitul rămas după cheltuieli."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Când trecerea de la micro la profit este obligatorie?",
+          "parts": [
+            [
+              {
+                "text": "Trecerea este obligatorie când firma depășește plafonul de 100.000 de euro sau nu mai îndeplinește o condiție de microîntreprindere. Trecerea se face de la trimestrul în care s-a produs depășirea, potrivit legii."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-11",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator dividende 2026: impozit 16% și CASS",
+                "href": "/calculator-dividende/"
+              }
+            ],
+            [
+              {
+                "text": "PFA și SRL plătitori de TVA 2026: plafon 395.000 lei",
+                "href": "/pfa-srl-tva/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator TVA 2026 — adaugă sau scoate TVA 21% și 11%",
+                "href": "/calculator-tva/"
+              }
+            ],
+            [
+              {
+                "text": "TVA intracomunitar 2026: VIES, D390 și taxare inversă",
+                "href": "/tva-intracomunitar/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-12",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015, art. 47–48 și art. 56"
+              }
+            ],
+            [
+              {
+                "text": "Legea nr. 141/2025 (plafonul micro 100.000 euro, cota unică 1%)"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, anaf.ro"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

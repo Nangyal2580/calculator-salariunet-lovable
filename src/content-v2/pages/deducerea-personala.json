@@ -1,0 +1,899 @@
+{
+  "id": 112,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "deducerea-personala",
+  "path": "/deducerea-personala",
+  "title": "Deducere personală 2026: calcul și cine o primește",
+  "h1": "Deducere personală 2026: calcul și cine o primește",
+  "seoTitle": "Deducere personală 2026: calcul, grilă și plafon",
+  "seoDescription": "Deducere personală 2026: cine o primește, grila completă pe tranșe, plafonul salariul minim + 2.000 lei, deducerea pentru sub 26 de ani și copii.",
+  "categories": [
+    "Salariu"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-25",
+  "author": "bilal",
+  "excerpt": "Deducerea personală scade baza impozabilă și crește netul pentru salariile mici și medii. Ea nu este o sumă pe care o primești separat. Ea micșorează baza pe care se calculează impozitul de 10%, iar impozitul mai mic lasă un net mai mare.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Deducerea personală scade baza impozabilă și crește netul pentru salariile mici și medii. Ea nu este o sumă pe care o primești separat. Ea micșorează baza pe care se calculează impozitul de 10%, iar impozitul mai mic lasă un net mai mare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Ea se acordă la funcția de bază și depinde de salariul brut și de persoanele în întreținere. Deducere personală 2026 se calculează pe tranșe de 50 de lei peste salariul minim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este deducerea personală?",
+      "id": "ce-este-deducerea-personala-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Deducerea personală este o sumă care se scade din baza impozabilă înainte de calculul impozitului pe venit. Ordinea reținerilor este CAS 25%, CASS 10%, deducerea personală, apoi impozitul de 10% pe ce rămâne. Baza impozabilă este brutul minus CAS, minus CASS, minus deducere."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Deducerea nu scade din salariu. Ea scade din baza de impozitare. Valoarea ei în net este 10% din sumă, adică impozitul economisit."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Deducerea depinde de salariul brut. Cu cât brutul este mai mare, cu atât deducerea este mai mică. Peste plafon, deducerea ajunge la zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cine beneficiază de deducere personală 2026",
+      "id": "cine-beneficiaza-de-deducere-personala-2026-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Deducerea se acordă salariaților cu contract individual de muncă, la funcția de bază. Funcția de bază este locul de muncă principal. Un salariat cu două contracte primește deducerea numai la funcția de bază."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Deducerea se calculează de angajator la fiecare plată a salariului. Salariatul nu depune o cerere separată pentru deducerea de bază. Pentru persoanele în întreținere, angajatorul are nevoie de documentele care dovedesc calitatea lor."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Condiția funcției de bază"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Funcția de bază nu înseamnă primul loc de muncă. Ea înseamnă contractul principal, ales de salariat și trecut ca atare în contract."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Contractul de mandat nu primește deducere personală. Veniturile din contract de mandat se impozitează fără deducerea personală. Un administrator cu contract de mandat și cu contract de muncă primește deducerea numai pe contractul de muncă, dacă acela este funcția de bază."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Plafonul: salariul minim + 2.000 de lei"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Deducerea se acordă până la plafonul de salariul minim plus 2.000 de lei. Salariul minim brut din iulie 2026 este 4.325 de lei. Plafonul este 6.325 de lei brut. Peste 6.325 de lei brut, deducerea personală este zero."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Plafonul se aplică la venitul brut lunar din salarii. Un brut de 6.000 de lei mai primește o deducere mică, de 130 de lei, pentru o persoană fără persoane în întreținere. Un brut de 6.325 de lei sau mai mare nu mai primește deducere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum se calculează deducerea personală 2026",
+      "id": "cum-se-calculeaza-deducerea-personala-2026-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Deducerea de bază este un procent din salariul minim brut, între 20% și 45%, în funcție de persoanele în întreținere. La salariul minim, fără persoane în întreținere, ea este 865 de lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pentru fiecare 50 de lei peste salariul minim, procentul scade cu 0,5 puncte procentuale. Un brut mai mare cu 500 de lei față de minim scade procentul cu 5 puncte procentuale."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tabelul de mai jos arată deducerea în funcție de salariul brut și de numărul de persoane în întreținere."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Deducere personală 2026 pe tranșe de 50 de lei"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tabelul arată deducerea pe tranșe de 50 de lei, de la salariul minim de 4.325 de lei brut până la plafonul de 6.325 de lei. Valorile scad pe măsură ce brutul crește."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": " wp:table "
+            },
+            {
+              "text": "Salariu brut lunar"
+            },
+            {
+              "text": "0 persoane"
+            },
+            {
+              "text": "1 persoană"
+            },
+            {
+              "text": "2 persoane"
+            },
+            {
+              "text": "3 persoane"
+            },
+            {
+              "text": "4 sau mai multe"
+            },
+            {
+              "text": "4.325 lei"
+            },
+            {
+              "text": "865 lei"
+            },
+            {
+              "text": "1.081 lei"
+            },
+            {
+              "text": "1.298 lei"
+            },
+            {
+              "text": "1.514 lei"
+            },
+            {
+              "text": "1.946 lei"
+            },
+            {
+              "text": "4.600 lei"
+            },
+            {
+              "text": "735 lei"
+            },
+            {
+              "text": "952 lei"
+            },
+            {
+              "text": "1.168 lei"
+            },
+            {
+              "text": "1.384 lei"
+            },
+            {
+              "text": "1.817 lei"
+            },
+            {
+              "text": "5.000 lei"
+            },
+            {
+              "text": "562 lei"
+            },
+            {
+              "text": "779 lei"
+            },
+            {
+              "text": "995 lei"
+            },
+            {
+              "text": "1.211 lei"
+            },
+            {
+              "text": "1.644 lei"
+            },
+            {
+              "text": "5.500 lei"
+            },
+            {
+              "text": "346 lei"
+            },
+            {
+              "text": "562 lei"
+            },
+            {
+              "text": "779 lei"
+            },
+            {
+              "text": "995 lei"
+            },
+            {
+              "text": "1.427 lei"
+            },
+            {
+              "text": "6.000 lei"
+            },
+            {
+              "text": "130 lei"
+            },
+            {
+              "text": "346 lei"
+            },
+            {
+              "text": "562 lei"
+            },
+            {
+              "text": "779 lei"
+            },
+            {
+              "text": "1.211 lei"
+            },
+            {
+              "text": "6.300 lei"
+            },
+            {
+              "text": "0 lei"
+            },
+            {
+              "text": "216 lei"
+            },
+            {
+              "text": "433 lei"
+            },
+            {
+              "text": "649 lei"
+            },
+            {
+              "text": "1.081 lei"
+            },
+            {
+              "text": "Peste 6.325 lei"
+            },
+            {
+              "text": "0 lei"
+            },
+            {
+              "text": "0 lei"
+            },
+            {
+              "text": "0 lei"
+            },
+            {
+              "text": "0 lei"
+            },
+            {
+              "text": "0 lei"
+            },
+            {
+              "text": " /wp:table "
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Salariu brut lunar"
+                }
+              ],
+              [
+                {
+                  "text": "0 persoane"
+                }
+              ],
+              [
+                {
+                  "text": "1 persoană"
+                }
+              ],
+              [
+                {
+                  "text": "2 persoane"
+                }
+              ],
+              [
+                {
+                  "text": "3 persoane"
+                }
+              ],
+              [
+                {
+                  "text": "4 sau mai multe"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "4.325 lei"
+                }
+              ],
+              [
+                {
+                  "text": "865 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1.081 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1.298 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1.514 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1.946 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "4.600 lei"
+                }
+              ],
+              [
+                {
+                  "text": "735 lei"
+                }
+              ],
+              [
+                {
+                  "text": "952 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1.168 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1.384 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1.817 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "5.000 lei"
+                }
+              ],
+              [
+                {
+                  "text": "562 lei"
+                }
+              ],
+              [
+                {
+                  "text": "779 lei"
+                }
+              ],
+              [
+                {
+                  "text": "995 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1.211 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1.644 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "5.500 lei"
+                }
+              ],
+              [
+                {
+                  "text": "346 lei"
+                }
+              ],
+              [
+                {
+                  "text": "562 lei"
+                }
+              ],
+              [
+                {
+                  "text": "779 lei"
+                }
+              ],
+              [
+                {
+                  "text": "995 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1.427 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "6.000 lei"
+                }
+              ],
+              [
+                {
+                  "text": "130 lei"
+                }
+              ],
+              [
+                {
+                  "text": "346 lei"
+                }
+              ],
+              [
+                {
+                  "text": "562 lei"
+                }
+              ],
+              [
+                {
+                  "text": "779 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1.211 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "6.300 lei"
+                }
+              ],
+              [
+                {
+                  "text": "0 lei"
+                }
+              ],
+              [
+                {
+                  "text": "216 lei"
+                }
+              ],
+              [
+                {
+                  "text": "433 lei"
+                }
+              ],
+              [
+                {
+                  "text": "649 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1.081 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Peste 6.325 lei"
+                }
+              ],
+              [
+                {
+                  "text": "0 lei"
+                }
+              ],
+              [
+                {
+                  "text": "0 lei"
+                }
+              ],
+              [
+                {
+                  "text": "0 lei"
+                }
+              ],
+              [
+                {
+                  "text": "0 lei"
+                }
+              ],
+              [
+                {
+                  "text": "0 lei"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Deducerea pentru persoanele în întreținere"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Persoanele în întreținere sunt copiii, soțul sau soția fără venituri și alte persoane aflate în întreținerea salariatului, potrivit legii."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La 5.000 de lei brut, deducerea este 562 de lei fără persoane în întreținere și 1.644 de lei cu 4 persoane în întreținere."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Deducerea suplimentară: sub 26 de ani și 100 lei pe copil"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Salariații cu vârsta sub 26 de ani primesc o deducere suplimentară de 15% din salariul minim brut. La minimul de 4.325 de lei, suplimentul este 649 de lei. La salariul minim, un tânăr sub 26 de ani, fără persoane în întreținere, are o deducere totală de 1.514 lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Deducerea suplimentară pentru tineri sub 26 de ani are plafon propriu de venit. Ea se acordă numai până la plafonul din lege. Peste plafon, suplimentul se pierde, deși deducerea de bază se mai acordă."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pentru fiecare copil în întreținere se acordă 100 de lei la deducere. Această sumă de 100 de lei pe copil nu are plafon de venit. Ea se acordă și la salarii mari, peste plafonul de 6.325 de lei, unde deducerea de bază este zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Suma neimpozabilă de 200 de lei la salariul minim",
+      "id": "suma-neimpozabila-de-200-de-lei-la-salariul-minim-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Suma de 200 de lei este neimpozabilă la salariul minim, în două condiții. Salariul de bază trebuie să fie exact salariul minim, iar brutul lunar trebuie să fie de cel mult 4.600 de lei. Suma scade baza de calcul pentru CAS și CASS, nu numai pentru impozit."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La salariul minim de 4.325 de lei brut, baza de calcul devine 4.125 de lei. CAS este 1.031 lei și CASS 413 lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Suma neimpozabilă de 200 de lei expiră la 31 decembrie 2026. Ea nu se aplică la contractele part-time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Exemple de calcul",
+      "id": "exemple-de-calcul-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplul 1: brut 5.000 de lei, 0 persoane în întreținere. CAS este 1.250 de lei, CASS 500 de lei, deducerea 562 de lei. Baza impozabilă este 2.688 de lei, impozitul 269 de lei, netul 2.981 de lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplul 2: brut 4.325 de lei, 0 persoane în întreținere. Baza pentru contribuții este 4.125 de lei, după suma neimpozabilă de 200 de lei. CAS este 1.031 de lei, CASS 413 lei, deducerea 865 de lei. Baza impozabilă este 1.816 lei, impozitul 182 de lei, netul 2.699 de lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplul 3: brut 4.325 de lei, tânăr sub 26 de ani, 0 persoane în întreținere. Deducerea totală este 1.514 lei. Baza impozabilă este 1.167 lei, impozitul 117 lei, netul 2.764 de lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verifici exemplele cu "
+            },
+            {
+              "text": "calculatorul de salariu net",
+              "href": "/calculator-salariu-net/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Greșeli frecvente",
+      "id": "greseli-frecvente-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Prima greșeală: crezi că funcția de bază înseamnă primul loc de muncă. Funcția de bază este contractul principal, nu primul contract în timp. Dacă ai două contracte, deducerea se aplică numai la cel trecut ca funcție de bază. Contractul de mandat nu primește deducere personală, numai contractul individual de muncă de la funcția de bază."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "A doua greșeală: crezi că deducerea se scade din salariu. Deducerea se scade din baza impozabilă. Ea nu micșorează brutul și nu micșorează netul. Ea micșorează impozitul."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "A treia greșeală: uiți plafonul. Peste 6.325 de lei brut, deducerea de bază este zero. Rămâne numai suma de 100 de lei pe copil, care nu are plafon de venit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-7",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce este deducerea personală?",
+          "parts": [
+            [
+              {
+                "text": "Deducerea personală este o sumă care se scade din baza impozabilă înainte de calculul impozitului pe venit. Ea mărește netul, pentru că impozitul se aplică pe o bază mai mică."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cine primește deducerea personală în 2026?",
+          "parts": [
+            [
+              {
+                "text": "Deducerea se acordă la funcția de bază, adică la locul de muncă principal, trecut ca funcție de bază în contractul individual de muncă. Ea nu se acordă la un contract de mandat."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Până la ce venit se acordă deducerea personală?",
+          "parts": [
+            [
+              {
+                "text": "Deducerea se acordă până la plafonul salariul minim plus 2.000 de lei, adică 6.325 de lei brut. Peste acest plafon, deducerea personală de bază este zero. Suma de 100 de lei pe copil se acordă și peste plafon."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se calculează deducerea pe tranșe?",
+          "parts": [
+            [
+              {
+                "text": "Grila pornește de la 20% până la 45% din salariul minim, în funcție de persoanele în întreținere. Pentru fiecare 50 de lei peste minim, deducerea scade cu 0,5 puncte procentuale."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Se acordă deducere pentru copiii în întreținere?",
+          "parts": [
+            [
+              {
+                "text": "Da, se acordă 100 de lei pentru fiecare copil în întreținere, fără plafon de venit pentru această parte. Fiecare persoană în întreținere crește și deducerea de bază, la același brut."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce este suma neimpozabilă de 200 de lei?",
+          "parts": [
+            [
+              {
+                "text": "Suma de 200 de lei este neimpozabilă la salariul minim, dacă salariul de bază este exact minimul și brutul lunar nu depășește 4.600 de lei. Ea scade baza de calcul pentru CAS și CASS, nu numai pentru impozit. Ea expiră la 31 decembrie 2026."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-8",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026: brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Cost total angajator 2026: cât costă, de fapt, un salariu",
+                "href": "/costul-total-pentru-angajator/"
+              }
+            ],
+            [
+              {
+                "text": "Fluturaș de salariu: cum se citește și cum verifici calculul",
+                "href": "/fluturasul-de-salariu/"
+              }
+            ],
+            [
+              {
+                "text": "Salariu minim pe economie 2026: 4.325 lei brut, 2.699 net",
+                "href": "/salariu-minim-pe-economie/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-9",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015"
+              }
+            ],
+            [
+              {
+                "text": "Hotărârea Guvernului nr. 146/2026"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, anaf.ro"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

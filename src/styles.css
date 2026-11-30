@@ -1,0 +1,195 @@
+/*
+ * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
+ * - Keep every @import in this top block, above @theme and the rest of the file. Install an
+ *   npm package before @importing its CSS. Never @import a remote URL (web fonts, CDN CSS): the
+ *   build resolves @import from the filesystem. Load those with a <link> in the head() of
+ *   src/routes/__root.tsx and name the family in a --font-* token in @theme inline below.
+ */
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system definition.
+ *
+ * The design lives in this file: oklch color tokens on the shadcn variables
+ * (--background, --foreground, --primary, --secondary, --muted, --accent, ...) plus
+ * new tokens as needed, font tokens, and custom styles and animations.
+ *
+ * The @theme inline block maps CSS custom properties to Tailwind utility
+ * classes (e.g. --color-primary -> bg-primary, text-primary).
+ *
+ * The :root and .dark blocks define the actual color values using oklch.
+ * All colors MUST use oklch format.
+ *
+ * To add a new semantic color:
+ * 1. Add the variable to :root (light value) and .dark (dark value)
+ * 2. Register it in @theme inline as --color-<name>: var(--<name>)
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-primary-deep: var(--primary-deep);
+  --color-primary-soft: var(--primary-soft);
+  --color-accent-soft: var(--accent-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger-soft: var(--danger-soft);
+  --color-bar-net: var(--bar-net);
+  --color-bar-cas: var(--bar-cas);
+  --color-bar-cass: var(--bar-cass);
+  --color-bar-tax: var(--bar-tax);
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --shadow-card: var(--shadow-card);
+  --shadow-result: var(--shadow-result);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.75rem;
+  /* Paper + evergreen: evergreen is the existing salary calculator's own brand colour (#0b5d4e), amber its accent */
+  --background: oklch(0.985 0.005 100);
+  --foreground: oklch(0.22 0.02 170);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.02 170);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.02 170);
+  --primary: oklch(0.43 0.08 172);
+  --primary-foreground: oklch(0.985 0.005 100);
+  --primary-deep: oklch(0.34 0.065 172);
+  --primary-soft: oklch(0.95 0.025 168);
+  --secondary: oklch(0.955 0.01 120);
+  --secondary-foreground: oklch(0.26 0.03 170);
+  --muted: oklch(0.955 0.008 110);
+  --muted-foreground: oklch(0.47 0.02 165);
+  --accent: oklch(0.77 0.15 75);
+  --accent-foreground: oklch(0.25 0.04 60);
+  --accent-soft: oklch(0.96 0.045 85);
+  --destructive: oklch(0.5 0.17 27);
+  --destructive-foreground: oklch(0.985 0.005 100);
+  --success: oklch(0.45 0.1 150);
+  --success-soft: oklch(0.95 0.04 150);
+  --warning: oklch(0.5 0.1 70);
+  --warning-soft: oklch(0.96 0.05 85);
+  --danger-soft: oklch(0.95 0.03 25);
+  /* Result breakdown colours — preserved meanings from the existing calculator bars */
+  --bar-net: oklch(0.43 0.08 172);
+  --bar-cas: oklch(0.56 0.11 240);
+  --bar-cass: oklch(0.7 0.11 135);
+  --bar-tax: oklch(0.66 0.15 45);
+  --border: oklch(0.9 0.012 150);
+  --input: oklch(0.86 0.015 150);
+  --ring: oklch(0.6 0.13 70);
+  --chart-1: var(--bar-net);
+  --chart-2: var(--bar-cas);
+  --chart-3: var(--bar-cass);
+  --chart-4: var(--bar-tax);
+  --chart-5: oklch(0.77 0.15 75);
+  --sidebar: oklch(0.985 0.005 100);
+  --sidebar-foreground: oklch(0.22 0.02 170);
+  --sidebar-primary: oklch(0.43 0.08 172);
+  --sidebar-primary-foreground: oklch(0.985 0.005 100);
+  --sidebar-accent: oklch(0.955 0.01 120);
+  --sidebar-accent-foreground: oklch(0.26 0.03 170);
+  --sidebar-border: oklch(0.9 0.012 150);
+  --sidebar-ring: oklch(0.6 0.13 70);
+  --shadow-card: 0 1px 2px oklch(0.3 0.04 170 / 0.06), 0 8px 24px -12px oklch(0.3 0.04 170 / 0.18);
+  --shadow-result: 0 18px 40px -20px oklch(0.34 0.065 172 / 0.55);
+  --gradient-result: linear-gradient(150deg, var(--primary-deep), var(--primary));
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+  }
+}
+
+@layer base {
+  html { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+  h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.015em; text-wrap: balance; }
+  :focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
+}
+
+@utility num { font-variant-numeric: tabular-nums; }
+@utility bg-result { background-image: var(--gradient-result); }
+@utility prose-ro {
+  font-size: 1.0625rem; line-height: 1.7; color: var(--foreground);
+  & h2 { font-size: 1.5rem; font-weight: 700; margin: 2.25rem 0 0.75rem; }
+  & p { margin: 0 0 1rem; }
+  & a { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
+  & table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 0.95rem; margin: 1rem 0 1.5rem; }
+  & th { text-align: left; background: var(--muted); font-weight: 600; }
+  & th, & td { padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--border); }
+}
+
+/* Source-backed article templates: keep tables inside their own scroll region. */
+.source-layout { display: grid; gap: 2.5rem; grid-template-columns: minmax(0, 1fr); }
+.source-prose { line-height: 1.75; overflow-wrap: anywhere; max-width: 72ch; }
+.source-prose h2 { font-size: 1.5rem; font-weight: 700; margin: 2.25rem 0 .75rem; }
+.source-prose h3 { font-size: 1.2rem; font-weight: 700; margin: 1.5rem 0 .75rem; }
+.source-prose h4 { font-size: 1.1rem; font-weight: 700; margin: 1rem 0 .5rem; }
+.source-prose p { margin: .85rem 0; }
+.source-prose a { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
+.source-prose ol, .source-prose ul { padding-left: 1.5rem; margin: 1rem 0; }
+.source-prose ol { list-style-type: decimal; }
+.source-prose ul { list-style-type: disc; }
+.source-prose li { margin: .5rem 0; }
+.source-table { max-width: 100%; overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); margin: 1rem 0; }
+.source-table table { width: 100%; min-width: 420px; border-collapse: collapse; font-size: .95rem; font-variant-numeric: tabular-nums; }
+.source-table th, .source-table td { padding: .65rem .8rem; border-bottom: 1px solid var(--border); text-align: left; min-width: 100px; }
+.source-table th { background: var(--secondary); }
+.source-faq { border-bottom: 1px solid var(--border); padding: .85rem 0; }
+.source-faq summary { cursor: pointer; font-weight: 600; padding: .5rem 0; }
+.source-toc { border-left: 3px solid var(--accent); padding-left: 1.25rem; }
+@media (min-width: 1024px) {
+ .source-layout { grid-template-columns: 260px minmax(0,1fr); }
+ .source-toc { position: sticky; top: 6rem; max-height: calc(100dvh - 8rem); overflow-y: auto; }
+}

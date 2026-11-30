@@ -1,0 +1,772 @@
+{
+  "id": 104,
+  "kind": "calculator",
+  "status": "draft",
+  "slug": "calculator-dividende",
+  "path": "/calculator-dividende",
+  "title": "Calculator dividende 2026: impozit 16% și CASS",
+  "h1": "Calculator dividende 2026: impozit 16% și CASS",
+  "seoTitle": "Calculator dividende 2026: impozit 16% și CASS",
+  "seoDescription": "Calculator dividende 2026: afli cât rămâne din dividende după impozitul de 16% și CASS pe plafoanele din lege. Gratuit, fără cont.",
+  "categories": [],
+  "date": "2026-11-24",
+  "modified": "2026-11-25",
+  "author": "bilal",
+  "excerpt": "Introdu dividendele brute pe care le iei din firmă într-un an și vezi toate cele trei sume care contează: impozitul pe dividende de 16% reținut la sursă, CASS-ul fix (contribuția la sănătate) stabilit de plafoanele anului, 0, 2.430, 4.860 sau 9.720 lei, și netul final care îți rămâne. Alte venituri pasive contează la aceleași plafoane, așa că instrumentul le cere și pe ele.",
+  "fields": [
+    {
+      "label": "Dividende brute anuale (lei)",
+      "hint": "Suma totală pe care firma v-o distribuie în anul respectiv, înainte de orice impozit. Introdu totalul anual, nu o singură plată.",
+      "value": "50000",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Alte venituri pasive anuale, după impozitul lor (lei)",
+      "hint": "Chirii, dobânzi, câștiguri de capital și venituri pasive similare, socotite după impozitul deja perceput pe ele. Împart aceleași plafoane CASS cu dividendele — lași 0 dacă nu ai.",
+      "value": "0",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Vreau să-mi rămână atât pe an (lei)",
+      "hint": "",
+      "value": "50000",
+      "type": "number",
+      "options": []
+    }
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Introdu dividendele brute pe care le iei din firmă într-un an și vezi toate cele trei sume care contează: impozitul pe dividende de 16% reținut la sursă, CASS-ul fix (contribuția la sănătate) stabilit de plafoanele anului, 0, 2.430, 4.860 sau 9.720 lei, și netul final care îți rămâne. Alte venituri pasive contează la aceleași plafoane, așa că instrumentul le cere și pe ele."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Gratuit pentru totdeauna — calcule nelimitate, fără înregistrare, fără limită orară, zilnică, săptămânală, lunară sau anuală."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "O persoană, un singur CASS: plafoanele se aplică per persoană, per an, pentru toate veniturile pasive la un loc — nu per plată și nu per firmă. Dacă ești și angajat, CASS-ul de pe salariu este separat și nu schimbă aceste praguri."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Cheia culorilor: ce înseamnă culorile pragurilor"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pragul tău CASS:"
+            },
+            {
+              "text": "Yellow — first band · CASS 2,430 lei"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Linie"
+                }
+              ],
+              [
+                {
+                  "text": "Cum se calculează"
+                }
+              ],
+              [
+                {
+                  "text": "Lei"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": []
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Important: doar impozitul de 16% este reținut de firmă când te plătește. CASS-ul NU este reținut — îl declari și îl plătești tu prin Declarația Unică pentru acel an. Pune-l în buget: este o sumă fixă anuală, nu un procent din fiecare plată."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Calculator invers: ce dividend brut îmi trebuie?",
+      "id": "calculator-invers-ce-dividend-brut-imi-trebuie-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Spune cât vrei să-ți rămână în mână după impozitul de 16% și după CASS. Calculatorul ține cont de salturile CASS: lângă un prag, un brut puțin mai mare te poate lăsa cu mai puțin, așa că verifică fiecare prag și returnează cel mai mic brut care atinge ținta."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "⚠ Prăpastia CASS: în momentul în care venitul pasiv total atinge 24.300 lei, apare dintr-o dată un CASS fix de 2.430 lei, deci imediat sub un prag poate valora mai mult în mână decât imediat peste. Pragurile sar din nou la 48.600 lei (+2.430) și 97.200 lei (+4.860)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cele trei praguri CASS pentru 2026",
+      "id": "cele-trei-praguri-cass-pentru-2026-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "CASS este 10% dintr-o bază fixă stabilită de salariul minim de la 1 ianuarie 2026 (4.050 lei), nu este niciodată 10% din dividendele tale reale. Pragul tău este stabilit de venitul pasiv total după impozit. Pragul curent este evidențiat."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Venit pasiv total / an"
+                }
+              ],
+              [
+                {
+                  "text": "Bază"
+                }
+              ],
+              [
+                {
+                  "text": "CASS datorat"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Sub 24.300 lei"
+                }
+              ],
+              [
+                {
+                  "text": "Nu se aplică"
+                }
+              ],
+              [
+                {
+                  "text": "0 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "24,300 – 48,599 lei"
+                }
+              ],
+              [
+                {
+                  "text": "6 × 4,050"
+                }
+              ],
+              [
+                {
+                  "text": "2,430 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "48,600 – 97,199 lei"
+                }
+              ],
+              [
+                {
+                  "text": "12 × 4,050"
+                }
+              ],
+              [
+                {
+                  "text": "4,860 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "97.200 lei și peste"
+                }
+              ],
+              [
+                {
+                  "text": "24 × 4,050"
+                }
+              ],
+              [
+                {
+                  "text": "9,720 lei"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verificare: 50.000 lei brut → impozit 8.000 → 42.000 lei socotiți → primul prag → CASS 2.430 → îți rămân 39.570 lei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ultimele tale calcule",
+      "id": "ultimele-tale-calcule-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Păstrate doar cât pagina este deschisă — nimic nu este stocat sau trimis nicăieri."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Niciun calcul încă în această vizită — modifici orice câmp și istoricul începe aici."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum folosești acest calculator: ghid complet pas cu pas",
+      "id": "cum-folosesti-acest-calculator-ghid-complet-pas-cu-pas-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tot ce conține instrumentul, ce face fiecare funcție, ce rezultat să aștepți și cum îl citești. Calculator dividende îți arată impozitul, CASS-ul și netul pentru fiecare sumă. Urmează pașii în ordine prima dată. După aceea vei avea nevoie doar de pașii 1–3."
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "parts": [
+            [
+              {
+                "text": "Pasul 1: Introdu dividendele brute anuale."
+              },
+              {
+                "text": "Folosește totalul pe care firma vi-l distribuie în tot anul, înainte de impozit. Adună toate plățile dacă iei dividende de mai multe ori. Așteaptă-te: fiecare rezultat de mai jos se actualizează instantaneu pe măsură ce tastezi. Pagina nu se reîncarcă."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 2: Sau atinge un exemplu rapid."
+              },
+              {
+                "text": "Cele patru butoane completează câmpul cu 10.000, 50.000, 100.000 sau 200.000 lei, câte unul în fiecare zonă CASS, ca să vezi cum se schimbă pragurile. Așteaptă-te: insigna, bara cu marcaj și rândul evidențiat din tabelul pragurilor se mișcă împreună."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 3: Adaugă alte venituri pasive (după impozitul lor)."
+              },
+              {
+                "text": "Chiriile, dobânzile, câștigurile de capital și veniturile similare contează la aceleași praguri, la valoarea lor după impozit. Așteaptă-te: dividendele singure pot fi într-un prag, dar totalul combinat te poate împinge în următorul. Detalierea arată ambele cifre separat, ca să vezi de ce."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 4: Citește cifra mare."
+              },
+              {
+                "text": "Este netul final pentru anul respectiv: brut − impozit 16% − CASS-ul fix al pragului tău Textul mic de lângă el este ponderea din brut pe care o păstrezi, iar linia de sub el repetă același lucru per 100 lei de dividend, cel mai simplu mod de a compara ani sau sume."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 5: Citește insigna pragului CASS și bara colorată."
+              },
+              {
+                "text": "Insigna numește pragul în cuvinte și culoare: verde = fără CASS, galben = 2.430 lei, portocaliu = 4.860 lei, roșu = 9.720 lei (maximul). Bara de sub ea arată cele patru praguri ca patru blocuri egale de culoare, cu un marcaj negru la venitul tău pasiv total. Blocurile sunt egale pentru lizibilitate, deci judeci poziția după culoare și legendă, nu după distanța exactă. Cheia culorilor de lângă butoane definește fiecare culoare. Același prag este evidențiat în tabelul pragurilor."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 6: Citește tabelul de detaliere linie cu linie."
+              },
+              {
+                "text": "În ordine: dividende brute, impozitul de 16% (reținut de firmă), dividende după impozit, celelalte venituri pasive, totalul socotit pentru CASS, CASS-ul pragului tău (plătit de tine, nu reținut) și netul final. Fiecare linie își arată propria formulă, ca să poți recalcula orice cifră de mână."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 7: Verifică cele patru casete rezumat."
+              },
+              {
+                "text": "Ele repetă impozitul, CASS-ul, povara totală ca procent din brut și, cel mai util pentru planificare, cât venit pasiv mai poți primi înainte să înceapă următorul prag CASS. În pragul maxim, caseta spune că ești deja la CASS-ul maxim, care nu mai crește."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 8: Citește panoul „De ce”."
+              },
+              {
+                "text": "O propoziție simplă per cifră, inclusiv avertismentul că CASS-ul nu este reținut: firma deduce întotdeauna doar cei 16%. CASS-ul este al tău de declarat și plătit prin Declarația Unică. Dacă cheltuiești toată suma, acest panou este memento-ul să pune CASS-ul deoparte."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 9: Calculează invers cu calculatorul de țintă netă."
+              },
+              {
+                "text": "Introdu suma pe care vrei să v-o rămână în mână pentru anul respectiv și atinge „Află brutul necesar”. Așteaptă-te: cel mai mic dividend brut care o atinge, cu impozitul, pragul și netul final afișate ca să le poți verifica. Pentru că CASS-ul sare în trepte fixe, unele ținte imediat peste un prag cer un brut vizibil mai mare. Calculatorul ține cont de asta. O simplă împărțire la 0,84 nu ar face-o."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 10: Folosește butoanele."
+              },
+              {
+                "text": "Calculează reîmprospătează după editări manuale. Copiază rezultatul pune un rezumat text în clipboard. Distribuie copiază o legătură care redeschide exact acest calcul. Descarcă adeverința salvează un rezumat imprimabil al rezultatului. Resetează revine la exemplul de referință de 50.000 lei. Fiecare buton se explică la trecerea mouse-ului sau la focalizare și confirmă dedesubt după ce a funcționat."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 11: Reia orice din istoric."
+              },
+              {
+                "text": "Ultimele calcule din această vizită sunt listate sub instrument. Lista trăiește doar cât pagina este deschisă, nimic nu este stocat sau trimis nicăieri, iar Șterge istoricul o golește."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 12: Verifică avertismentele, nu le ignoră."
+              },
+              {
+                "text": "Câmpurile goale sau negative arată o eroare în linie și niciun rezultat nu este falsificat. Un brut peste 1.000.000 lei se calculează în continuare. Confirmă doar că este intenționat. Și reține domeniul: acest instrument acoperă dividendele plus CASS-ul pe venituri pasive. Nu calculează impozitul pe profit sau pe microîntreprindere al firmei înainte de distribuire. Acea comparație vine cu pagina ei de ghid mai târziu."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pe ce se impozitează un dividend: cele două obligații separate",
+      "id": "pe-ce-se-impoziteaza-un-dividend-cele-doua-obligatii-separate-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Un dividend are două obligații separate, colectate în două moduri diferite. Mai întâi, impozitul pe dividende: 16% din suma brută, reținut la sursă, firma îl deduce și îl plătește statului, deci primești 84 lei din fiecare 100 lei distribuiți. Apoi, CASS (contribuția la sănătate): o sumă fixă anuală care depinde doar de pragul în care ajunge venitul tău pasiv total: 0, 2.430, 4.860 sau 9.720 lei pentru 2026. Nu este reținut de nimeni. Îl declari și îl plătești tu prin Declarația Unică. Confundarea celor două este cea mai frecventă greșeală la dividende: banii care ajung în cont nu sunt încă pe deplin ai tăi până nu se achită CASS-ul. La 20.000 lei dividende brute, impozitul este 3.200 lei, CASS 0 și îți rămân 16.800 lei. La 150.000 lei dividende brute, impozitul este 24.000 lei, CASS 9.720 lei și îți rămân 116.280 lei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Plafoanele CASS, explicate",
+      "id": "plafoanele-cass-explicate-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pragurile sunt construite din salariul minim în vigoare la 1 ianuarie al anului, 4.050 lei pentru 2026. Un venit pasiv total (după impozit) de cel puțin 6 × 4.050 = 24.300 lei te pune în primul prag, unde CASS este 10% din 24.300 = 2.430 lei. La 12 × 4.050 = 48.600 lei baza se dublează și CASS este 4.860 lei. La 24 × 4.050 = 97.200 lei se dublează din nou la 9.720 lei. Și se oprește acolo: oricât ar crește venitul pasiv, CASS-ul pentru el nu depășește niciodată 9.720 lei în 2026. Pentru că suma sare în trepte fixe, leii imediat sub un prag sunt cei mai valoroși pe care îi poți primi. Dacă venitul pasiv total rămâne sub 24.300 lei după impozit, nu datorezi CASS pe dividende. Pragul taie brusc: la 28.928 lei dividende brute îți rămân 24.300 lei, iar la 28.929 lei îți rămân 21.870 lei, pentru că treci în primul prag CASS și plătești 2.430 lei. Un leu brut peste prag înseamnă 2.429 lei net în minus. Zonele în care un dividend mai mare lasă mai puțin sunt 28.928 până la 31.819 lei, 57.857 până la 60.748 lei și 115.714 până la 121.498 lei brut."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce contează la praguri",
+      "id": "ce-conteaza-la-praguri-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dividendele se socotesc la valoarea lor după impozit (brut minus cei 16%). Alte venituri pasive, chirii, dobânzi, câștiguri de capital și categorii similare, se socotesc la valoarea lor după impozitul perceput pe ele. Adună-le pe toate pentru anul respectiv, per persoană, și acel total unic îți alege pragul. Venitul din salarii nu intră în acest total: CASS-ul unui angajat se percepe pe salariul însuși, separat. Dacă doi soți primesc fiecare dividende, fiecare are pragurile proprii."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Calculator dividende: exemple calculate pentru 2026",
+      "id": "calculator-dividende-exemple-calculate-pentru-2026-8",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Dividende brute (calculator dividende)"
+                }
+              ],
+              [
+                {
+                  "text": "Impozit 16%"
+                }
+              ],
+              [
+                {
+                  "text": "Socotit pentru CASS"
+                }
+              ],
+              [
+                {
+                  "text": "CASS"
+                }
+              ],
+              [
+                {
+                  "text": "Îți rămâne"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "10,000 lei"
+                }
+              ],
+              [
+                {
+                  "text": "1,600"
+                }
+              ],
+              [
+                {
+                  "text": "8,400"
+                }
+              ],
+              [
+                {
+                  "text": "0"
+                }
+              ],
+              [
+                {
+                  "text": "8,400 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "50,000 lei"
+                }
+              ],
+              [
+                {
+                  "text": "8,000"
+                }
+              ],
+              [
+                {
+                  "text": "42,000"
+                }
+              ],
+              [
+                {
+                  "text": "2,430"
+                }
+              ],
+              [
+                {
+                  "text": "39,570 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "100,000 lei"
+                }
+              ],
+              [
+                {
+                  "text": "16,000"
+                }
+              ],
+              [
+                {
+                  "text": "84,000"
+                }
+              ],
+              [
+                {
+                  "text": "4,860"
+                }
+              ],
+              [
+                {
+                  "text": "79,140 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "200,000 lei"
+                }
+              ],
+              [
+                {
+                  "text": "32,000"
+                }
+              ],
+              [
+                {
+                  "text": "168,000"
+                }
+              ],
+              [
+                {
+                  "text": "9,720"
+                }
+              ],
+              [
+                {
+                  "text": "158,280 lei"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Toate cele patru exemple presupun niciun alt venit pasiv. Introdu oricare în instrument pentru detalierea completă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum și când se plătește CASS-ul",
+      "id": "cum-si-cand-se-plateste-cass-ul-9",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Impozitul de 16% nu trece niciodată prin mâinile tale Firma distribuitoare îl reține și îl plătește. CASS-ul este opusul: nimeni nu-l reține, așa că este ușor de uitat și costisitor de descoperit târziu. Declară venitul pasiv al anului în Declarația Unică, adică declarația depusă la autoritatea fiscală oficială, și plătești suma fixă a pragului tău Regulă practică: când ajunge un dividend, pune imediat deoparte CASS-ul pragului tău A patra casetă rezumat a calculatorului îți spune suma, iar insigna pragului îți spune dacă o altă plată în acest an l-ar urca. Impozitul de 16% reținut de firmă se virează la stat până la data de 25 a lunii următoare plății dividendelor. Veniturile pasive se declară în Declarația Unică, până la 25 mai 2027 pentru veniturile din 2026."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-10",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Cât îmi rămâne din 50.000 lei dividende brute în 2026?",
+          "parts": [
+            [
+              {
+                "text": "39.570 lei. Impozit 16% = 8.000 lei reținut de firmă. Restul de 42.000 lei ajunge în primul prag CASS, deci CASS = 2.430 lei, plătit de tine prin Declarația Unică."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "CASS este 10% din dividendele mele?",
+          "parts": [
+            [
+              {
+                "text": "Nu. CASS este 10% dintr-o bază fixă, 6, 12 sau 24 de ori salariul minim de la 1 ianuarie (4.050 lei în 2026), aleasă de pragul în care ajunge venitul pasiv total. De aceea rezultă sumele fixe 2.430, 4.860 sau 9.720 lei, oricare ar fi dividendul exact în interiorul pragului."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Iau dividende în mai multe plăți. Fiecare se încadrează separat?",
+          "parts": [
+            [
+              {
+                "text": "Nu. Pragul este stabilit de totalul tău pe tot anul. Adună toate plățile (și orice alt venit pasiv) și introduci totalul anual. Împărțirea plăților nu împarte CASS-ul."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Sunt și angajat. Salariul meu schimbă CASS-ul pe dividende?",
+          "parts": [
+            [
+              {
+                "text": "Nu. CASS-ul pe salariu se percepe pe salariul însuși. Pragurile pentru dividende privesc doar venitul pasiv, per persoană, per an. Venitul pasiv înseamnă dividende după impozit, chirii, dobânzi, câștiguri de capital și venituri similare."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce dividend brut îmi lasă exact 50.000 lei în mână?",
+          "parts": [
+            [
+              {
+                "text": "65.309 lei brut, fără alt venit pasiv. Impozit 16% = 10.449 lei, rămânând 54.860 lei socotiți pentru CASS, al doilea prag, deci CASS este 4.860 lei și îți rămân exact 50.000 lei. Cu alt venit pasiv răspunsul se schimbă, așa că calculatorul invers de mai sus îl calculează exact pentru cifrele tale"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Acest instrument îmi stochează cifrele?",
+          "parts": [
+            [
+              {
+                "text": "Nu. Totul se calculează în browserul tău. Lista istoricului durează doar cât pagina este deschisă."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Când se plătește impozitul pe dividende?",
+          "parts": [
+            [
+              {
+                "text": "Impozitul de 16% se reține de firmă la plata dividendelor și se virează la stat. CASS se plătește separat de asociat, prin Declarația Unică, pe plafoanele din lege."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "De ce baza CASS folosește salariul minim de la 1 ianuarie?",
+          "parts": [
+            [
+              {
+                "text": "Baza CASS se raportează la salariul minim de la 1 ianuarie, adică 4.050 de lei în 2026. De aceea rezultă sumele fixe de 2.430, 4.860 sau 9.720 de lei, după pragul în care ajunge venitul pasiv total."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-11",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Toate cifrele sunt calculate din surse oficiale guvernamentale: Codul Fiscal: Legea 227/2015 (impozit pe dividende 16%; plafoane CASS la 6 / 12 / 24 × salariul minim în vigoare la 1 ianuarie, 4.050 lei pentru 2026, rezultând 2.430 / 4.860 / 9.720 lei). Caz de referință, calculat din acele reguli oficiale: 50.000 lei dividende brute → impozit 8.000 lei → 42.000 lei socotiți → CASS 2.430 lei → 39.570 lei rămași."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Calculator Dividende"
+            },
+            {
+              "text": " — calculator-salariunet.ro · "
+            },
+            {
+              "text": "Instrument pentru „calculator dividende” (o intenție, o pagină). Instrumente conexe: Calculator Salariu Net · Calculator TVA · Verificare TVA · Salariu Minim · Codul Fiscal · Blog (categorii: Salariu, TVA)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Estimări orientative. Pentru o cifră obligatorie, consultă un contabil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Instrumente conexe",
+      "id": "instrumente-conexe-12",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026 — brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator TVA 2026 — adaugă sau scoate TVA 21% și 11%",
+                "href": "/calculator-tva/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator PFA 2026: CAS, CASS și impozit 10%",
+                "href": "/calculator-pfa/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator creștere copil 2026: 85% din venitul net",
+                "href": "/calculator-crestere-copil/"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

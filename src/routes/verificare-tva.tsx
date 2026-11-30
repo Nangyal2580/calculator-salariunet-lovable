@@ -1,0 +1,16 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { useState } from "react";
+import { CheckCircle2, AlertTriangle, Search } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Shell, TrustNote, Crumbs, Field, inputCls, PreviewTag } from "@/components/site/Bits";
+import { SourceSections, RelatedReading } from "@/components/site/SourceArticle";
+import { sourceHead } from "@/lib/source-content";
+import page from "@/content-v2/pages/verificare-tva.json";
+export const Route = createFileRoute("/verificare-tva")({ head: () => sourceHead(page), component: Verif });
+function Verif() {
+ const [mode,setMode] = useState<"one"|"batch">("one"), [notice,setNotice] = useState(false);
+ return <Shell><div className="mx-auto max-w-6xl px-4 pt-6"><Crumbs items={[{label:"Verificare TVA"}]} /></div><section className="mx-auto max-w-6xl px-4 pb-6 pt-6"><h1 className="max-w-3xl text-3xl font-extrabold leading-tight md:text-4xl">{page.h1}</h1><p className="mt-4 max-w-3xl text-lg text-muted-foreground">{page.excerpt}</p><div className="mt-4 flex flex-wrap gap-3"><TrustNote/><PreviewTag/></div></section>
+ <section className="mx-auto max-w-6xl px-4"><div className="rounded-2xl border border-border bg-card p-5 shadow-card md:p-7"><div className="flex flex-wrap gap-2" role="tablist" aria-label="Mod verificare">{([["one","Un singur CUI"],["batch","În lot — până la 20"]] as const).map(([v,label])=><Button key={v} role="tab" aria-selected={mode===v} aria-controls="verificare-panou" id={`tab-${v}`} variant={mode===v?"default":"outline"} className="h-11" onClick={()=>{setMode(v);setNotice(false);}}>{label}</Button>)}</div><div id="verificare-panou" role="tabpanel" aria-labelledby={`tab-${mode}`} className="mt-5">{mode==="one" ? <div className="grid gap-4 sm:grid-cols-2"><Field label={page.fields[0]?.label ?? "Cod fiscal (CUI)"}><input readOnly className={inputCls} value="" placeholder="CUI · previzualizare"/></Field><Field label={page.fields[1]?.label ?? "Data verificării"}><input readOnly className={inputCls} value="26.11.2026"/></Field></div> : <Field label={page.fields[2]?.label ?? "CUI-uri"}><textarea readOnly rows={5} className={`${inputCls} h-auto py-3`} value=""/></Field>}<Button onClick={()=>setNotice(true)} className="mt-5 h-12"><Search aria-hidden/>Verifică · previzualizare</Button>{notice && <p role="status" className="mt-3 text-sm text-muted-foreground">Previzualizare: nu s-a trimis nicio cerere la ANAF. Stările de mai jos sunt exemple fixe.</p>}</div><p className="mt-6 text-sm text-muted-foreground">Exemplu vizual de stare — fără verificare ANAF.</p><div className="mt-3 grid gap-3 sm:grid-cols-3"><Status title="Plătitor de TVA"/><div className="flex items-center gap-3 rounded-lg bg-warning-soft p-4 text-warning"><AlertTriangle className="size-5 shrink-0" aria-hidden/><p className="font-semibold">TVA la încasare</p></div><Status title="Firmă activă — nu este inactivă"/></div></div></section>
+ <SourceSections page={page} skipIntro/><RelatedReading page={page}/></Shell>;
+}
+function Status({title}:{title:string}) { return <div className="flex items-center gap-3 rounded-lg bg-success-soft p-4 text-success"><CheckCircle2 className="size-5 shrink-0" aria-hidden/><p className="font-semibold">{title}</p></div>; }

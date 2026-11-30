@@ -1,0 +1,609 @@
+{
+  "id": 129,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "taxare-inversa",
+  "path": "/taxare-inversa",
+  "title": "Taxare inversă TVA 2026: când se aplică și cum se declară",
+  "h1": "Taxare inversă TVA 2026: când se aplică și cum se declară",
+  "seoTitle": "Taxare inversă TVA 2026: când se aplică și cum se declară",
+  "seoDescription": "Taxare inversă TVA 2026: afli când se aplică, cine plătește TVA, cum se face factura și cum se declară în e-Factura.",
+  "categories": [
+    "TVA"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Taxarea inversă înseamnă că TVA se plătește de cumpărător, nu de vânzător. Vânzătorul emite factura fără TVA, iar cumpărătorul calculează TVA și o declară în decontul lui. Mecanismul se numește autolichidare.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Taxarea inversă înseamnă că TVA se plătește de cumpărător, nu de vânzător. Vânzătorul emite factura fără TVA, iar cumpărătorul calculează TVA și o declară în decontul lui. Mecanismul se numește autolichidare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Regula se aplică la achiziții intracomunitare și la anumite operațiuni interne din Codul fiscal. Pagina arată când se aplică, cum se facturează și cum se declară. Pentru sumele brute și nete, folosești "
+            },
+            {
+              "text": "calculatorul TVA",
+              "href": "/calculator-tva/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Taxare inversă TVA: ce este și cine plătește TVA-ul",
+      "id": "taxare-inversa-tva-ce-este-si-cine-plateste-tva-ul-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Taxare inversă TVA este numele mecanismului din Codul fiscal prin care obligația de plată a TVA trece de la vânzător la cumpărător. Vânzătorul nu colectează TVA pentru operațiunea respectivă. Cumpărătorul înregistrează TVA colectată și TVA deductibilă în aceeași sumă, în decontul lui."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Când deducerea este integrală, efectul net este zero: TVA colectată de 2.100 de lei și TVA deductibilă de 2.100 de lei se anulează în decont. Mecanismul oprește frauda de tip carusel, în care vânzătorul încasează TVA și dispare fără să o plătească la stat."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Taxare inversă TVA: model de factură"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Factura cu taxare inversă se emite fără TVA, cu mențiunea «Taxare inversă» și cu articolul din Codul fiscal care o susține. Factura arată datele vânzătorului și ale cumpărătorului, codurile lor de TVA și valoarea fără TVA. Cumpărătorul calculează TVA la cota operațiunii și o trece în decont."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cele două regimuri de taxare inversă: achiziții intracomunitare și operațiuni interne",
+      "id": "cele-doua-regimuri-de-taxare-inversa-achizitii-intracomunitare-si-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Primul regim este cel al achizițiilor intracomunitare: cumperi bunuri sau servicii de la o firmă din alt stat al Uniunii Europene. Al doilea regim este cel al operațiunilor interne, pentru categoriile din art. 331 din Codul fiscal. Cele două regimuri au reguli diferite de declarare, dar mecanismul este același: cumpărătorul plătește TVA."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Taxarea inversă la achizițiile intracomunitare"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La achizițiile intracomunitare, ambele firme trebuie să aibă coduri TVA valide, verificate în VIES înainte de facturare. Vânzătorul din alt stat facturează fără TVA. Cumpărătorul român autolichidează TVA în D300 și declară achiziția în declarația recapitulativă D390."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verifici codul partenerului cu "
+            },
+            {
+              "text": "verificarea VIES",
+              "href": "/verificare-vies/"
+            },
+            {
+              "text": ", înainte să accepți factura. Un cod invalid în VIES anulează scutirea și schimbă tratamentul operațiunii."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cotele de TVA aplicabile în 2025-2026 și impactul asupra taxării inverse",
+      "id": "cotele-de-tva-aplicabile-in-2025-2026-si-impactul-asupra-taxarii--3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Cota standard este 21% din 1 august 2025, iar cota redusă este 11%. Autolichidarea se face la cota operațiunii respective: 21% pentru bunurile și serviciile la cotă standard, 11% pentru cele la cotă redusă. Cota nu schimbă mecanismul, schimbă suma autolichidată."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplu: achiziție intracomunitară de 10.000 de lei la cotă standard înseamnă TVA de 2.100 de lei, calculată de cumpărător. Aceeași achiziție la cota de 11% înseamnă TVA de 1.100 de lei. Suma apare ca TVA colectată și ca TVA deductibilă, în același decont."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pentru ce bunuri se aplică",
+      "id": "pentru-ce-bunuri-se-aplica-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Taxarea inversă internă se aplică pentru categoriile din art. 331 din Codul fiscal. Tabelul arată categoriile pentru taxare inversă TVA și termenul lor de valabilitate."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Categorie (taxare inversă TVA)"
+                }
+              ],
+              [
+                {
+                  "text": "Valabilitate"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Deșeuri și masă lemnoasă"
+                }
+              ],
+              [
+                {
+                  "text": "Fără termen"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Clădiri, părți de clădiri și aur"
+                }
+              ],
+              [
+                {
+                  "text": "Fără termen"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Cereale și plante tehnice"
+                }
+              ],
+              [
+                {
+                  "text": "Până la 31 decembrie 2026"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Telefoane, microprocesoare și energie"
+                }
+              ],
+              [
+                {
+                  "text": "Până la 31 decembrie 2026"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Telefoane mobile, laptopuri, tablete și console de jocuri"
+                }
+              ],
+              [
+                {
+                  "text": "Până la 31 decembrie 2026, peste 22.500 de lei pe factură"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pentru telefoane mobile, laptopuri, tablete și console de jocuri, taxarea inversă internă se aplică peste pragul de 22.500 de lei pe factură. Sub prag, factura se emite cu TVA, în regim normal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Model factură cu taxare inversă",
+      "id": "model-factura-cu-taxare-inversa-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Factura arată valoarea fără TVA, mențiunea «Taxare inversă» și articolul din Codul fiscal. Câmpul de TVA rămâne gol sau arată zero, iar totalul de plată este valoarea fără TVA. Cumpărătorul primește factura, verifică codul de TVA al vânzătorului și înregistrează operațiunea în contabilitate."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Câmp"
+                }
+              ],
+              [
+                {
+                  "text": "Conținut"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Vânzător"
+                }
+              ],
+              [
+                {
+                  "text": "Datele firmei și codul TVA"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Cumpărător"
+                }
+              ],
+              [
+                {
+                  "text": "Datele firmei și codul TVA"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Valoare bunuri"
+                }
+              ],
+              [
+                {
+                  "text": "10.000 lei, fără TVA"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "TVA"
+                }
+              ],
+              [
+                {
+                  "text": "0 lei, cu mențiunea «Taxare inversă»"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Total de plată"
+                }
+              ],
+              [
+                {
+                  "text": "10.000 lei"
+                }
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Monografie contabilă: exemplu",
+      "id": "monografie-contabila-exemplu-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Achiziția intracomunitară de bunuri de 10.000 de lei se înregistrează în contabilitate cu TVA autolichidată la 21%."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Cont"
+                }
+              ],
+              [
+                {
+                  "text": "Sumă (lei)"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "371 Mărfuri = 401 Furnizori"
+                }
+              ],
+              [
+                {
+                  "text": "10.000"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "4426 TVA deductibilă = 4427 TVA colectată"
+                }
+              ],
+              [
+                {
+                  "text": "2.100"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "TVA colectată și TVA deductibilă sunt egale, așa că efectul net în decont este zero, când deducerea este integrală. Dacă firma are prorată, partea deductibilă se stabilește după prorată, iar diferența rămâne de plată."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Taxarea inversă și RO e-TVA / e-Factura",
+      "id": "taxarea-inversa-si-ro-e-tva-e-factura-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Facturile cu taxare inversă se transmit prin RO e-Factura, ca orice factură între firme. Operațiunile apar în decontul precompletat e-TVA, iar firma verifică datele precompletate față de contabilitatea ei. Diferențele se corectează înainte de depunerea D300."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Achiziții din afara UE cu taxare inversă și declarația 394",
+      "id": "achizitii-din-afara-ue-cu-taxare-inversa-si-declaratia-394-8",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La importurile din afara Uniunii Europene, TVA se achită la vamă sau prin autolichidare, după tipul operațiunii și după calitatea de importator. Operațiunea apare în D300 și în datele din e-Factura. La achiziția de servicii din afara UE (non-UE), un neplătitor de TVA datorează TVA în România, prin taxare inversă, și o declară în formularul 301, până pe 25 a lunii următoare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Declarația 394 se depune în continuare: ea raportează livrările și achizițiile cu parteneri din țară, iar modelul ei a fost actualizat prin OPANAF 2194/2025 pentru operațiunile din 1 august 2025. ANAF păstrează declarația 394 alături de e-Factura și de decontul precompletat e-TVA, pentru că verificările încrucișate arată diferențe între surse. Verifică în SPV ce declarații ai de depus pentru perioada respectivă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Taxarea inversă în tranzacțiile din România",
+      "id": "taxarea-inversa-in-tranzactiile-din-romania-9",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "În România, taxarea inversă internă rămâne valabilă până la 31 decembrie 2026 pentru categoriile cu termen. După această dată, verifică textul Codului fiscal în vigoare, înainte să emiți o factură fără TVA."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Regimul intracomunitar nu are acest termen: el se aplică în continuare, după regulile Uniunii Europene. Pentru operațiunile interne fără termen, regimul rămâne valabil și după 31 decembrie 2026."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-10",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce este taxarea inversă TVA?",
+          "parts": [
+            [
+              {
+                "text": "Taxarea inversă este mecanismul prin care cumpărătorul plătește TVA, nu vânzătorul. Vânzătorul emite factura fără TVA, iar cumpărătorul o calculează și o declară."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cine plătește TVA-ul la taxarea inversă?",
+          "parts": [
+            [
+              {
+                "text": "Cumpărătorul plătește TVA-ul, prin autolichidare în decontul lui. Vânzătorul nu colectează TVA pentru acea operațiune."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Când se aplică taxarea inversă la achiziții intracomunitare?",
+          "parts": [
+            [
+              {
+                "text": "Taxarea inversă se aplică la achizițiile de bunuri și servicii din alte state ale Uniunii Europene. Condiția este ca ambele firme să aibă coduri TVA valide, verificate în VIES."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Pentru ce bunuri se aplică taxarea inversă internă?",
+          "parts": [
+            [
+              {
+                "text": "Taxarea inversă internă se aplică pentru categoriile din Codul fiscal, precum deșeurile, cerealele și unele bunuri cu risc de fraudă. Regimul intern este valabil până la 31 decembrie 2026 pentru categoriile cu termen."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se face factura cu taxare inversă?",
+          "parts": [
+            [
+              {
+                "text": "Factura cu taxare inversă se emite fără TVA și menționează că se aplică taxarea inversă. Cumpărătorul înregistrează TVA colectată și TVA deductibilă în aceeași sumă. La un avans, factura se emite cu TVA, iar factura finală scade avansul plătit."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se declară taxarea inversă în e-TVA și e-Factura?",
+          "parts": [
+            [
+              {
+                "text": "Operațiunile cu taxare inversă se raportează prin e-Factura și apar în decontul precompletat e-TVA. Firma verifică datele precompletate și le corectează unde este nevoie."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-11",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator TVA 2026: adaugă sau scoate TVA 21% și 11%",
+                "href": "/calculator-tva/"
+              }
+            ],
+            [
+              {
+                "text": "Verificare VIES: cum verifici un cod TVA din UE",
+                "href": "/verificare-vies/"
+              }
+            ],
+            [
+              {
+                "text": "Prorata TVA 2026: calcul, provizorie și definitivă",
+                "href": "/prorata-tva/"
+              }
+            ],
+            [
+              {
+                "text": "TVA deductibil: ce este, când se deduce și cum se calculează",
+                "href": "/tva-deductibila/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-12",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015, art. 331"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, anaf.ro"
+              }
+            ],
+            [
+              {
+                "text": "OPANAF 2194/2025, noul model al declarației 394"
+              }
+            ],
+            [
+              {
+                "text": "VIES, ec.europa.eu"
+              }
+            ],
+            [
+              {
+                "text": "Ministerul Finanțelor, mfinante.gov.ro"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

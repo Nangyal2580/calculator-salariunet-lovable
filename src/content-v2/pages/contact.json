@@ -1,0 +1,40 @@
+{
+  "id": 153,
+  "kind": "info",
+  "status": "publish",
+  "slug": "contact",
+  "path": "/contact",
+  "title": "Contact",
+  "h1": "Contact",
+  "seoTitle": "Contact | Calculator Salariu Net",
+  "seoDescription": "Contactează-ne pentru întrebări despre calculatoarele de salariu și TVA sau pentru a semnala o eroare de calcul.",
+  "categories": [],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Pentru întrebări despre calculatoarele de salariu și TVA de pe site, ne poți scrie la adresa ghandalkhan04@gmail.com. Spune-ne ce pagină ai folosit și ce sumă ai calculat, ca să îți răspundem mai repede.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pentru întrebări despre calculatoarele de salariu și TVA de pe site, ne poți scrie la adresa "
+            },
+            {
+              "text": "ghandalkhan04@gmail.com",
+              "href": "mailto:ghandalkhan04@gmail.com"
+            },
+            {
+              "text": ". Spune-ne ce pagină ai folosit și ce sumă ai calculat, ca să îți răspundem mai repede."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

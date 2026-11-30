@@ -1,0 +1,804 @@
+{
+  "id": 107,
+  "kind": "calculator",
+  "status": "draft",
+  "slug": "calculator-pfa",
+  "path": "/calculator-pfa",
+  "title": "Calculator PFA 2026: CAS, CASS și impozit 10%",
+  "h1": "Calculator PFA 2026: CAS, CASS și impozit 10%",
+  "seoTitle": "Calculator PFA 2026: CAS, CASS și impozit 10%",
+  "seoDescription": "Calculator PFA 2026: afli CAS, CASS și impozitul de 10% pe sistem real sau pe normă de venit. Gratuit, fără cont.",
+  "categories": [],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Calculează exact cât păstrează un PFA (persoană fizică autorizată) în 2026: impozitul pe venit de 10%, CAS (pensie) și CASS (sănătate) pe plafoanele oficiale de 6 / 12 / 24 salarii minime, în sistem real sau pe normă de venit, și cum se compară același venit într-un SRL micro. Gratuit, nelimitat, fără cont, fără plafon de calcule.",
+  "fields": [
+    {
+      "label": "Sistem real — impozitat pe profitul real Impozitul este 10% din (venit brut − cheltuieli deductibile). Ții evidență contabilă (registrul de încasări și plăți) și îți poți dovedi cheltuielile.",
+      "hint": "",
+      "value": "true",
+      "type": "radio",
+      "options": []
+    },
+    {
+      "label": "Normă de venit — impozitat pe o normă anuală fixă Impozitul este 10% din norma anuală de venit stabilită pentru activitatea și județul tău — indiferent cât câștigi. Fără deducerea cheltuielilor: norma înlocuiește profitul.",
+      "hint": "",
+      "value": "false",
+      "type": "radio",
+      "options": []
+    },
+    {
+      "label": "Venit brut anual (lei)",
+      "hint": "",
+      "value": "100000",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Cheltuieli deductibile anuale (lei)",
+      "hint": "",
+      "value": "20000",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Norma de venit anuală (lei)",
+      "hint": "",
+      "value": "40000",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Baza 12 × SM = 48.600 lei → CAS 12.150 lei/an Baza minimă. Legală doar cât venitul impozabil rămâne sub 24 × SM.",
+      "hint": "",
+      "value": "true",
+      "type": "radio",
+      "options": []
+    },
+    {
+      "label": "Baza 24 × SM = 97.200 lei → CAS 24.300 lei/an Bază dublă, contribuție dublă la pensie — și un punctaj viitor mai mare. Obligatorie ca minim odată ce venitul impozabil ajunge la 24 × SM.",
+      "hint": "",
+      "value": "false",
+      "type": "radio",
+      "options": []
+    },
+    {
+      "label": "Venitul meu este sub plafonul CAS, dar vreau să plătesc CAS voluntar (baza 12 × SM = 48.600 lei → 12.150 lei/an), ca anul să conteze la pensie.",
+      "hint": "",
+      "value": "false",
+      "type": "checkbox",
+      "options": []
+    }
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Calculează exact cât păstrează un PFA (persoană fizică autorizată) în 2026: impozitul pe venit de 10%, CAS (pensie) și CASS (sănătate) pe plafoanele oficiale de 6 / 12 / 24 salarii minime, în sistem real sau pe normă de venit, și cum se compară același venit într-un SRL micro. Gratuit, nelimitat, fără cont, fără plafon de calcule."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Reguli verificate la 18 nov. 2026 · Codul fiscal (Legea 227/2015), art. 148, 170 și 180 · Toate plafoanele folosesc salariul minim la 1 ianuarie 2026: 4.050 lei. Deci 6 × SM = 24.300 lei, 12 × SM = 48.600 lei, 24 × SM = 97.200 lei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "1 · Venitul tău PFA, taxele tale",
+      "id": "1-venitul-tau-pfa-taxele-tale-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Gratuit pentru totdeauna — calcule nelimitate, fără înregistrare, fără limită orară, zilnică, săptămânală, lunară sau anuală."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Cum este impozitat PFA-ul tău?"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tot ce ai facturat și încasat în an, înainte de orice cheltuială sau taxă. Un PFA se planifică pe an — CAS și CASS sunt anuale, nu lunare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Costuri făcute pentru activitate și documentate: materiale, chirie, servicii, echipamente. Scad profitul impozabil leu cu leu. Cheltuielile personale nu se numără."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Norma pentru codul tău CAEN și județ, din listele oficiale de norme publicate pentru 2026. Impozitul, CAS și CASS se calculează toate din această cifră — nu din cât ai câștigat."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Contribuția la pensie (CAS) — baza ta la alegere"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "CAS este 25% dintr-o bază pe care o alegi tu. Legea stabilește minimul: dacă venitul impozabil ajunge la 12 × SM (48.600 lei), cea mai mică bază legală este 12 × SM. Dacă ajunge la 24 × SM (97.200 lei), cea mai mică bază legală este 24 × SM. Sub 12 × SM, CAS nu se datorează deloc — dar îl poți plăti voluntar, ca să-ți continue stagiul de cotizare la pensie."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Rezultatul tău — anul fiscal 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Istoricul sesiunii (doar vizita aceasta)",
+      "id": "istoricul-sesiunii-doar-vizita-aceasta-2",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Nimic calculat încă."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum folosești calculatorul: ghid complet pas cu pas",
+      "id": "cum-folosesti-calculatorul-ghid-complet-pas-cu-pas-3",
+      "blocks": [
+        {
+          "type": "ol",
+          "parts": [
+            [
+              {
+                "text": "1. Alege cum este impozitat PFA-ul tău."
+              },
+              {
+                "text": "Sistemul real impozitează profitul real (venit minus cheltuieli dovedite). Norma de venit impozitează o normă anuală fixă, stabilită pentru activitatea și județul tău, indiferent cât câștigi. Alegerea schimbă tot ce urmează: în sistem real apare câmpul de cheltuieli. Pe normă apare câmpul normei, iar cheltuielile reale nu mai contează la impozit."
+              }
+            ],
+            [
+              {
+                "text": "2. Introdu venitul brut anual."
+              },
+              {
+                "text": "Totalul facturat și încasat în an. Folosește butoanele rapide (30.000 / 60.000 / 100.000 / 200.000) sau scrie orice cifră. Un PFA se planifică mereu pe an: plafoanele CAS și CASS sunt anuale, deci o cifră lunară ar da un răspuns greșit."
+              }
+            ],
+            [
+              {
+                "text": "3. În sistem real, introdu cheltuielile deductibile."
+              },
+              {
+                "text": "Doar costuri făcute pentru activitate și susținute de documente. Venitul brut minus cheltuielile este venitul net impozabil, cifra din care se citesc impozitul de 10%, CAS și CASS. Dacă cheltuielile depășesc venitul, calculatorul arată un an pe pierdere: fără impozit, fără CAS, fără CASS."
+              }
+            ],
+            [
+              {
+                "text": "4. Pe normă de venit, introdu în schimb norma anuală."
+              },
+              {
+                "text": "Găsește norma în listele oficiale de norme 2026, pentru codul tău CAEN și județ. Norma devine venitul tău impozabil: impozitul este 10% din normă, iar plafoanele CAS/CASS se testează pe normă, chiar dacă ai câștigat mult mai mult sau mult mai puțin."
+              }
+            ],
+            [
+              {
+                "text": "5. Setează baza CAS (pensie)."
+              },
+              {
+                "text": "CAS este 25% dintr-o bază pe care o alegi, cu un minim legal care urmează venitul tău: sub 48.600 lei venit impozabil, CAS nu se datorează. O notă gri sub opțiuni spune acest lucru, iar o bifă te lasă să optezi voluntar. Între 48.600 și 97.200 lei, minimul este baza 12 × SM (12.150 lei/an). La 97.200 lei și peste, minimul urcă la baza 24 × SM (24.300 lei/an) și calculatorul blochează alegerea acolo. O bază mai mare costă mai mult acum și cumpără o pensie mai mare mai târziu."
+              }
+            ],
+            [
+              {
+                "text": "6. Apasă „Calculează taxele PFA”."
+              },
+              {
+                "text": "Sub butoane apare o linie de confirmare, apoi rezultatul. Nimic nu se trimite nicăieri, calculul rulează în browserul tău și îl poți rula de câte ori vrei: verificări nelimitate, gratuite, pentru totdeauna."
+              }
+            ],
+            [
+              {
+                "text": "7. Citește mai întâi cifra mare: cât îți rămâne în mână."
+              },
+              {
+                "text": "Cele două sisteme ajung la ea diferit. Sistem real: venit brut − cheltuieli deductibile − impozit − CAS − CASS. Normă de venit: impozitul, CAS și CASS se calculează pe normă, dar se plătesc din ce ai încasat, deci cifra este venitul brut real − impozit − CAS − CASS. Lângă ea, aceeași cifră pe lună (÷ 12), pentru că majoritatea oamenilor gândesc lunar, deși PFA se impozitează anual."
+              }
+            ],
+            [
+              {
+                "text": "8. Citește bara plafoanelor."
+              },
+              {
+                "text": "Bara verde arată unde se află venitul tău impozabil față de cele trei plafoane din 2026, 24.300 (începe CASS), 48.600 (începe CAS, baza CASS se dublează) și 97.200 lei (ambele baze la maxim). Dacă ești chiar sub o linie, o creștere mică a venitului poate porni o întreagă contribuție: rezultatul numește următorul plafon și distanța până la el."
+              }
+            ],
+            [
+              {
+                "text": "9. Citește tabelul de detaliere linie cu linie."
+              },
+              {
+                "text": "Venit brut, cheltuieli, venit impozabil, apoi fiecare sarcină cu baza scrisă explicit („CASS 10% × baza 48.600 lei”), apoi totalul și cât rămâne. Panoul albastru „de ce” de sub tabel repetă fiecare cifră într-o propoziție simplă."
+              }
+            ],
+            [
+              {
+                "text": "10. Compară cu SRL-ul micro pe același venit."
+              },
+              {
+                "text": "Ultimul tabel trece același venit și, în sistem real, aceleași cheltuieli printr-o microîntreprindere: impozit 1% pe venituri, profitul rămas plătit ca dividende cu impozit de 16%, plus CASS pe dividende după aceleași plafoane. Rândul mai verde păstrează mai mult. Este o comparație doar fiscală, o firmă înseamnă și costuri de contabilitate și reguli diferite, lucru pe care nota de sub tabel îl spune."
+              }
+            ],
+            [
+              {
+                "text": "11. Compară scenarii, copiază sau salvează."
+              },
+              {
+                "text": "Schimbă orice valoare și calculează din nou, fiecare calcul intră în istoricul sesiunii de sub instrument, ca să poți compara sistemul real cu o normă sau cele două baze CAS, în aceeași listă. „Copiază rezultatul” pune un rezumat text în clipboard. „Descarcă rezumatul” îl salvează ca fișier. Istoricul trăiește doar în această vizită și dispare când închizi pagina."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Cheia culorilor: fiecare culoare de pe pagină înseamnă un singur lucru"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Nicio altă culoare de fundal nu este folosită cu semnificație în acest instrument."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este un PFA?",
+      "id": "ce-este-un-pfa-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Un PFA (persoană fizică autorizată) este cea mai simplă formă de muncă independentă în România: o persoană, înregistrată pe unul sau mai multe coduri CAEN, care facturează pe numele propriu și răspunde pentru activitate cu patrimoniul propriu. Nu există salariu și nici angajator. PFA își plătește singur impozitul pe venit, pensia (CAS) și sănătatea (CASS), o dată pe an, prin Declarația Unică."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Calculator PFA: sistem real sau normă de venit?",
+      "id": "calculator-pfa-sistem-real-sau-norma-de-venit-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "În sistem real, impozitul urmează profitul real: cheltuielile documentate mari micșorează impozitul și bazele CAS și CASS. Pe normă de venit, impozitul urmează norma: dacă câștigi mult peste normă, norma costă mai puțin. Dacă câștigi sub ea, plătești tot pe norma întreagă. Nu orice activitate poate folosi norma. Codurile CAEN eligibile și valorile normelor se publică pe județ. Testează ambele sisteme în acest calculator PFA, cu cifrele tale reale, înainte să decizi: sistemul mai ieftin este cel cu cifra în mână mai mare, nu cel cu cota mai mică."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Plafoanele din 2026: 6, 12 și 24 de salarii minime",
+      "id": "plafoanele-din-2026-6-12-si-24-de-salarii-minime-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Contribuțiile PFA nu sunt procente din tot ce câștigi. Ele pornesc la plafoane fixe, toate construite din salariul minim la 1 ianuarie 2026 (4.050 lei). Tabelul de mai jos este întregul sistem pe o pagină. Bara plafoanelor din calculator arată unde te afli pe el."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Venit net impozabil"
+                }
+              ],
+              [
+                {
+                  "text": "CASS (sănătate): 10% din bază"
+                }
+              ],
+              [
+                {
+                  "text": "CAS (pensie): 25% din baza aleasă"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Sub 24.300 lei (6 × SM)"
+                }
+              ],
+              [
+                {
+                  "text": "Nu se datorează"
+                }
+              ],
+              [
+                {
+                  "text": "Nu se datorează (opt-in voluntar posibil)"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "24.300 – 48.599 lei"
+                }
+              ],
+              [
+                {
+                  "text": "Baza 24.300 → 2.430 lei"
+                }
+              ],
+              [
+                {
+                  "text": "Nu se datorează (opt-in voluntar posibil)"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "48.600 – 97.199 lei"
+                }
+              ],
+              [
+                {
+                  "text": "Baza 48.600 → 4.860 lei"
+                }
+              ],
+              [
+                {
+                  "text": "Se datorează, baza minimă 48.600 → 12.150 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "97.200 lei și peste (24 × SM)"
+                }
+              ],
+              [
+                {
+                  "text": "Baza 97.200 → 9.720 lei"
+                }
+              ],
+              [
+                {
+                  "text": "Se datorează, baza minimă 97.200 → 24.300 lei"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Impozitul pe venit este separat și mai simplu: 10% din venitul impozabil, de la primul leu, fără plafon. O consecință a treptelor de mai sus: trecerea peste 48.600 lei cu un singur leu pornește 12.150 lei de CAS și dublează CASS. Acesta este cel mai scump leu pe care îl poate câștiga un PFA și motivul pentru care bara plafoanelor contează."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "CAS explicat: contribuția la pensie pe care o alegi",
+      "id": "cas-explicat-contributia-la-pensie-pe-care-o-alegi-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "CAS este 25% dintr-o bază de contribuție (venit ales) pe care o declari singur, în limite legale: cel puțin 12 × SM odată ce venitul impozabil ajunge la 12 × SM și cel puțin 24 × SM odată ce ajunge la 24 × SM (Codul fiscal, art. 148). Sub plafonul de 12 × SM nu datorezi nimic, dar un an fără CAS este un an care nu contează la stagiul de pensie, de aceea calculatorul oferă opt-in-ul voluntar pe baza 12 × SM. Plata pe baza mai mare adaugă 12.150 lei pe an și crește punctajul de pensie al anului."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "CASS explicat: contribuția la sănătate cu trepte fixe",
+      "id": "cass-explicat-contributia-la-sanatate-cu-trepte-fixe-8",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "CASS este 10%, dar nu 10% din venitul tău. Este 10% dintr-o bază fixă care depinde doar de treapta în care cade venitul impozabil: 6 × SM (2.430 lei datorați), 12 × SM (4.860 lei) sau 24 × SM (9.720 lei), și nimic sub 6 × SM (Codul fiscal, art. 170). De aceea doi PFA care câștigă 50.000 și 95.000 lei plătesc exact același CASS, și de aceea un leu peste marginea unei trepte costă întreaga diferență dintre trepte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Impozitul de 10% și ce se scade din bază",
+      "id": "impozitul-de-10-si-ce-se-scade-din-baza-9",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Impozitul este 10% din venitul impozabil. Venitul impozabil este venitul net după cheltuielile documentate, minus pierderile reportate din anii trecuți, minus CAS și CASS datorate pe an. Nu plătești 10% pe brutul facturat și nici pe CASS separat. Păstrează documentele pentru fiecare cheltuială pe care o deduci: în sistem real, o cheltuială nedocumentată este o cheltuială pe care ANAF o poate elimina, cu impozitul recalculat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "De ce 4.050 de lei, nu 4.325",
+      "id": "de-ce-4-050-de-lei-nu-4-325-10",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Toate plafoanele PFA folosesc salariul minim în vigoare la 1 ianuarie 2026, adică 4.050 lei. Minimul a crescut la 4.325 lei abia la 1 iulie 2026, iar cifra din iulie nu mișcă plafoanele PFA pe 2026. De aceea 6 × SM înseamnă 24.300 lei, 12 × SM înseamnă 48.600 lei și 24 × SM înseamnă 97.200 lei pentru tot anul. Dacă salariul minim se schimbă din nou, plafoanele anului următor se mișcă odată cu cifra din ianuarie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cheltuielile deductibile și limitele lor",
+      "id": "cheltuielile-deductibile-si-limitele-lor-11",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "În sistem real deduci cheltuielile activității, cu documente justificative: chiria spațiului, utilitățile, materialele și celelalte costuri de care activitatea are nevoie. Cheltuielile personale nu se deduc, chiar dacă le plătești din același cont. Unele categorii au limite legale, așa că verifică fiecare categorie în Codul fiscal înainte să o treci în declarație. Pe normă de venit, cheltuielile nu schimbă impozitul: norma stabilește baza, iar cheltuielile tale reale contează doar pentru profitul tău."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Norma de venit: minimul, reducerile și zilele de activitate",
+      "id": "norma-de-venit-minimul-reducerile-si-zilele-de-activitate-12",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Norma este venitul pe care administrația fiscală îl atribuie activității tale pentru an, publicat de direcția județeană (DGRFP) pentru fiecare cod CAEN. Cea mai mică normă pe 2026 este 48.600 lei. Treapta CAS urmează norma publicată, după reducerile care ți se aplică. Norma se reduce proporțional cu zilele în care lucrezi: dacă începi sau închizi PFA la mijlocul anului, plătești doar pe partea de normă pentru zilele tale active. Dacă venitul tău brut din 2026 depășește 25.000 de euro, legea te trece la sistem real din 2027."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Calculator PFA: reducerile din lista DGRFP București pe 2026"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Bucureștiul publică o normă de 53.000 de lei pentru 2026. Reducerile taie din această normă: 40% pentru femeile peste 60 de ani și bărbații peste 65 de ani, 60% pentru persoanele peste 70 de ani și 50% pentru salariați, persoanele cu dizabilitate și primul an după o concediere. Celelalte județe publică norme și liste proprii, așa că verifică lista DGRFP pentru județul tău înainte să folosești o cifră din București."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pierderile din anii trecuți",
+      "id": "pierderile-din-anii-trecuti-13",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "O pierdere dintr-un an anterior nu dispare. O reportezi 5 ani și o scazi din veniturile anilor următori, în limita de 70% prevăzută de lege. Pierderile dinainte de 2024 urmează regula mai veche: 7 ani de reportare, deci o pierdere din 2019 se folosește ultima dată în 2026. Raportează pierderea în Declarația Unică, cu sumele din anii anteriori, și păstrează documentele care o dovedesc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "PFA sau SRL micro?",
+      "id": "pfa-sau-srl-micro-14",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Comparația din acest calculator este deliberat îngustă: același venit, aceleași cheltuieli, doar taxe. O microîntreprindere plătește 1% din venituri (nu din profit), iar asociatul scoate apoi profitul ca dividende cu 16%, plus CASS pe dividende după aceleași trepte 6/12/24. La venituri mici câștigă PFA: fără impozit pe dividende și, sub plafoane, fără CAS sau CASS. La venituri mari câștigă SRL, pentru că stiva fixă CAS + CASS + 10% a PFA crește, în timp ce stiva micro rămâne proporțională. Ce nu poate arăta tabelul: o firmă are nevoie de contabilitate, are condiții proprii de eligibilitate pentru regimul micro și separă răspunderea asociatului. Decide pe imaginea completă, nu pe o singură linie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Declarația Unică și termenul de plată",
+      "id": "declaratia-unica-si-termenul-de-plata-15",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tot ce este în acest calculator se declară și se plătește printr-un singur formular: Declarația Unică (formularul 212), depusă până la 25 mai al anului următor pentru veniturile anului încheiat. Impozitul, CAS și CASS din rezultatul tău sunt cele trei linii ale formularului. Poți plăti și sume estimate în timpul anului. Regularizarea finală se face pe aceeași declarație. Păstrează documentele din spatele cheltuielilor: în sistem real, o cheltuială nedocumentată este o cheltuială pe care ANAF o poate elimina, cu impozitul recalculat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Greșeli frecvente",
+      "id": "greseli-frecvente-16",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Planificarea lunară în loc de anuală. Plafoanele sunt anuale, deci o lună bună nu dovedește nimic. Uitarea faptului că CAS și CASS se calculează pe venitul impozabil (după cheltuieli), nu pe brut. Presupunerea că CASS este 10% din venit: este 10% dintr-o bază fixă pe trepte. Alegerea bazei CAS 12 × SM după depășirea a 97.200 lei venit impozabil: de acolo, minimul legal este 24 × SM. Compararea PFA cu SRL doar pe cota de impozit, fără impozitul pe dividende și CASS care așteaptă la ieșirea din SRL. Și clasica: cheltuirea întregului brut în timpul anului, apoi întâlnirea cu nota Declarației Unice în maiul următor."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Cifrele pentru 2026, din regulile oficiale:"
+            },
+            {
+              "text": "Cifrele de mai sus urmează Codul fiscal și salariul minim la 1 ianuarie 2026 (4.050 lei). Dacă Guvernul schimbă salariul minim sau Codul fiscal, toate cifrele din pagină se mișcă. Verifică portalul oficial de legislație al Guvernului sau un contabil înainte de depunere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-17",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Plătesc CAS și CASS în fiecare lună?",
+          "parts": [
+            [
+              {
+                "text": "Nu. Pentru un PFA sunt sume anuale, declarate în Declarația Unică și datorate până la 25 mai al anului următor. Îți poți împărți singur economisirea lunar. Rezultatul arată echivalentul pe lună exact pentru asta. Obligația legală este o singură cifră anuală pe contribuție."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Venitul meu este mic. Mai datorez ceva în afară de impozitul de 10%?",
+          "parts": [
+            [
+              {
+                "text": "Sub 24.300 lei venit impozabil: fără CASS și fără CAS, doar impozitul de 10%. Între 24.300 și 48.600 lei, se adaugă CASS de 2.430 lei. CAS începe abia la 48.600 lei. Tabelul plafoanelor de mai sus arată toate cele patru benzi."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Pot alege o bază CAS mai mare decât minimul?",
+          "parts": [
+            [
+              {
+                "text": "Da. Baza este alegerea ta (venit ales). Legea stabilește doar minimul. Acest calculator oferă cele două baze standard, 12 × SM și 24 × SM. În Declarația Unică poți declara o bază chiar mai mare. O bază mai mare înseamnă o sumă mai mare plătită acum și un calcul de pensie mai mare mai târziu."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Pe normă de venit, mai contează cheltuielile mele reale?",
+          "parts": [
+            [
+              {
+                "text": "Nu pentru impozit, CAS sau CASS. Toate trei se citesc din normă. Cheltuielile reale contează în continuare pentru profitul tău propriu, iar dacă venitul brut crește mult peste normă, verifică condițiile din Codul fiscal pentru rămânerea pe normă: dacă venitul tău brut din 2026 depășește 25.000 de euro, legea te trece la sistem real din anul următor."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Am și salariu. Îmi schimbă contribuțiile PFA?",
+          "parts": [
+            [
+              {
+                "text": "Plafoanele PFA din acest calculator se testează doar pe venitul PFA, cazul standard de planificare. Situațiile speciale, mai multe surse de venit, venituri din străinătate sau începerea sau închiderea PFA la mijlocul anului (plafoanele se proratează atunci), schimbă imaginea. Calculatorul nu semnalează niciuna dintre ele, deci pentru o situație mixtă confirmă cu un contabil înainte de depunere."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Când plătesc?",
+          "parts": [
+            [
+              {
+                "text": "Până la 25 mai al anului următor anului de venit, odată cu depunerea Declarației Unice. Mulți PFA plătesc estimări în timpul anului, ca să evite o singură notă mare. Tot ce plătești în avans se regularizează față de sumele finale calculate de declarație."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce cheltuieli poate deduce un PFA?",
+          "parts": [
+            [
+              {
+                "text": "PFA poate deduce cheltuielile legate de activitate, cu documente justificative: chiria spațiului, utilitățile, materialele și alte cheltuieli pentru activitate. Cheltuielile personale nu se deduc. Unele categorii au limite legale, așa că verifică fiecare categorie în Codul fiscal înainte de depunere."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce se întâmplă cu pierderile din anii trecuți?",
+          "parts": [
+            [
+              {
+                "text": "Pierderile din anii trecuți se pot reporta 5 ani și se scad din veniturile viitoare, în limita de 70% prevăzută de lege. Reportarea se face prin Declarația Unică, cu sumele din anii anteriori."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se impozitează un contract de mandat?",
+          "parts": [
+            [
+              {
+                "text": "Veniturile din contract de mandat sunt venituri asimilate salariilor. Firma reține CAS 25%, CASS 10% și impozit pe venit 10%, plătește CAM 2,25% și declară sumele în declarația 112. Contractul de mandat nu primește deducere personală, care se acordă numai la funcția de bază, pe contractul de muncă."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Surse oficiale: Codul fiscal, Legea 227/2015 (art. 148 CAS pentru activități independente; art. 170 CASS; art. 180 baza CAS aleasă), portalul oficial de legislație al Guvernului; salariul minim la 1 ianuarie 2026: 4.050 lei, conform hotărârii oficiale a Guvernului privind salariul minim brut garantat. Cifrele comparației cu dividende: impozit pe dividende 16% și aceleași trepte CASS, Codul fiscal. Estimări orientative, pentru o cifră obligatorie, verifică Declarația Unică sau un contabil."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Calculator PFA, calculator-salariunet.ro · Tool page targeting “calculator pfa” (one intent, one page). Related tools: Calculator Salariu Net · Calculator TVA · Verificare TVA · Calculator Dividende · Salariu Minim · Codul Fiscal · Blog (categories: Salariu, TVA)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Instrumente conexe",
+      "id": "instrumente-conexe-18",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026 — brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator TVA 2026 — adaugă sau scoate TVA 21% și 11%",
+                "href": "/calculator-tva/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator dividende 2026: impozit 16% și CASS",
+                "href": "/calculator-dividende/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator creștere copil 2026: 85% din venitul net",
+                "href": "/calculator-crestere-copil/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator drepturi de autor 2026: venit net",
+                "href": "/calculator-drepturi-de-autor/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-19",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015, art. 148, art. 170 și art. 180"
+              }
+            ],
+            [
+              {
+                "text": "Hotărârea Guvernului privind salariul minim brut garantat (4.050 lei la 1 ianuarie 2026)"
+              }
+            ],
+            [
+              {
+                "text": "Portalul oficial de legislație al Guvernului"
+              }
+            ],
+            [
+              {
+                "text": "Declarația Unică, formularul 212"
+              }
+            ],
+            [
+              {
+                "text": "ANAF"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

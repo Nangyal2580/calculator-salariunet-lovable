@@ -1,0 +1,808 @@
+{
+  "id": 108,
+  "kind": "calculator",
+  "status": "draft",
+  "slug": "calculator-somaj-tehnic",
+  "path": "/calculator-somaj-tehnic",
+  "title": "Calculator șomaj tehnic 2026: indemnizație 75%",
+  "h1": "Calculator șomaj tehnic 2026: 75% din salariu",
+  "seoTitle": "Calculator șomaj tehnic 2026: 75% din salariul de bază",
+  "seoDescription": "Calculator șomaj tehnic 2026: afli indemnizația de 75% din salariul de bază, netul și ce plătește angajatorul. Gratuit, fără cont.",
+  "categories": [],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Când activitatea este suspendată temporar (șomaj tehnic), ești plătit pentru zilele lucrate plus o indemnizație de cel puțin 75% din salariul de bază pentru zilele suspendate. Introdu salariul de bază și zilele suspendate și vezi, într-un singur rezultat, indemnizația, brutul lunii, CAS, CASS, impozitul, netul, exact cât pierzi față de o lună întreagă și costul total al angajatorului.",
+  "fields": [
+    {
+      "label": "Salariul de bază brut (lei / lună)",
+      "hint": "Salariul de bază din contract, fără sporuri. Cei 75% se calculează la această sumă — nu la totalul lunii trecute.",
+      "value": "5000",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Zile de suspendare (șomaj tehnic): 10",
+      "hint": "Trage cursorul sau scrie numărul. 0 = lună normală. Toate zilele lucrătoare = lună întreagă suspendată.",
+      "value": "10",
+      "type": "range",
+      "options": []
+    },
+    {
+      "label": "Funcția de bază Activ: primești deducerea personală și suma neimpozabilă când se aplică. Inactiv: niciuna nu se aplică, de exemplu la un al doilea loc de muncă.",
+      "hint": "",
+      "value": "true",
+      "type": "checkbox",
+      "options": []
+    },
+    {
+      "label": "Sub 26 de ani Adaugă 15% din salariul minim (649 lei în iulie-decembrie 2026) la deducere.",
+      "hint": "",
+      "value": "false",
+      "type": "checkbox",
+      "options": []
+    },
+    {
+      "label": "Handicap grav / accentuat Impozitul pe venit devine 0 lei. CAS și CASS se aplică în continuare.",
+      "hint": "",
+      "value": "false",
+      "type": "checkbox",
+      "options": []
+    },
+    {
+      "label": "Pas (zile suspendate)",
+      "hint": "",
+      "value": "5",
+      "type": "number",
+      "options": []
+    }
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Când activitatea este suspendată temporar ("
+            },
+            {
+              "text": "șomaj tehnic"
+            },
+            {
+              "text": "), ești plătit pentru zilele lucrate plus o indemnizație de cel puțin 75% din salariul de bază pentru zilele suspendate. Introdu salariul de bază și zilele suspendate și vezi, într-un singur rezultat, indemnizația, brutul lunii, CAS, CASS, impozitul, netul, exact cât pierzi față de o lună întreagă și costul total al angajatorului."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Unde se duce brutul lunii"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Din ce este formată luna"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Linie"
+                }
+              ],
+              [
+                {
+                  "text": "Cum se calculează"
+                }
+              ],
+              [
+                {
+                  "text": "Lei"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": []
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Calculator șomaj tehnic: legenda culorilor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Dacă se suspendă mai multe zile?",
+      "id": "daca-se-suspenda-mai-multe-zile-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Construiește un tabel pentru salariul și luna curentă: netul pentru fiecare durată a suspendării, ca angajatul și angajatorul să agreeze costul real înainte de semnare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ultimele tale calcule",
+      "id": "ultimele-tale-calcule-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Păstrate doar cât pagina este deschisă — nimic nu se stochează sau trimite. Atinge o linie pentru a reîncărca acel calcul."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Niciun calcul în această vizită — modifică orice căsuță și istoricul pornește aici."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum folosești calculatorul: ghid complet, pas cu pas",
+      "id": "cum-folosesti-calculatorul-ghid-complet-pas-cu-pas-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tot ce conține instrumentul, ce face fiecare funcție, ce rezultat să aștepți și cum îl citești. Urmează pașii în ordine prima dată. Apoi ai nevoie doar de pașii 1–4."
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "parts": [
+            [
+              {
+                "text": "Pasul 1: Introdu salariul de bază brut."
+              },
+              {
+                "text": "Folosește salariul de bază din contract, suma fixă, fără sporuri sau tichete. Indemnizația de 75% se calculează legal la salariul de bază, deci totalul lunii trecute ar umfla-o. Rezultatul se actualizează imediat ce scrii. Butoanele rapide completează 4.325 (minim), 5.000, 7.500 sau 10.000 lei."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 2: Alege luna."
+              },
+              {
+                "text": "Luna setează două lucruri: zilele lucrătoare din luna respectivă a anului 2026 și perioada salarială. Zilele lucrătoare se numără fără sărbătorile legale. De exemplu, noiembrie 2026 are 20 de zile lucrătoare. Perioada salarială este ian–iun sau iul–dec. Ea schimbă minimul și suma neimpozabilă. Căsuța de zile lucrătoare și perioada se schimbă împreună."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 3: Corectează zilele lucrătoare dacă e nevoie."
+              },
+              {
+                "text": "Dacă pontajul firmei numără altfel, punți, concediu colectiv, scrie numărul real. Fiecare sumă zilnică din rezultat este baza lunară împărțită la acest număr, deci trebuie să coincidă cu divizorul fluturașului."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 4: Setează zilele de suspendare."
+              },
+              {
+                "text": "Trage cursorul sau scrie numărul de zile lucrătoare suspendate. 0 dă o lună normală (verifică instrumentul pe un fluturaș obișnuit). Maximul dă o lună suspendată integral, unde tot venitul este indemnizația de 75%. Linia „zile lucrate” scade pe măsură ce indemnizația crește. Zilele suspendate nu pot depăși zilele lucrătoare, instrumentul te oprește și îți spune."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 5: Adaugă diferența angajatorului, dacă există."
+              },
+              {
+                "text": "Legea stabilește un minim de 75%. Angajatorul poate plăti peste 75%, chiar 100%. Dacă al tău o face, introdu suma brută suplimentară pe lună, sau apasă „Completează la 100%” și instrumentul calculează diferența exactă (25% din salariul zilelor suspendate). Diferența apare ca segment galben separat și linie separată în tabel, impozitată împreună cu restul lunii."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 6: Setează opțiunile personale."
+              },
+              {
+                "text": "Persoanele în întreținere și copiii la școală cresc deducerea personală. Sub 26 de ani adaugă 15% din minim. Handicapul reduce impozitul la zero. Dezactivarea „funcției de bază” elimină deducerea și suma neimpozabilă (al doilea loc de muncă). Important: într-o lună suspendată, deducerea se calculează la brutul redus al lunii, deci poate fi mai mare decât într-o lună întreagă, detalierea arată procentul, ca să vezi de ce."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 7: Citește rezultatul principal."
+              },
+              {
+                "text": "Cifra mare este suma care ajunge în contul angajatului în luna respectivă. Alături, netul unei luni întregi la același salariu, diferența dintre ele este costul real al suspendării pentru angajat, arătat și cu roșu în căsuțele de rezumat. Dedesubt, o frază împarte luna: câte zile lucrate, câte suspendate și tariful zilnic folosit."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 8: Citește cele două bare colorate."
+              },
+              {
+                "text": "Prima bară împarte brutul lunii în net (verde închis), CAS (turcoaz stins), CASS (verde pal) și impozit (portocaliu). A doua împarte brutul în salariu zile lucrate (verde deschis), indemnizație 75% (albastru) și diferență (galben). Fiecare culoare este definită în legenda de sub tabel, dacă o culoare apare fără definiție, este o eroare, nu o funcție."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 9: Citește tabelul linie cu linie."
+              },
+              {
+                "text": "Fiecare linie își arată formula („75% × 250 lei/zi × 10 zile”), ca să o poți verifica pe fluturaș cu un calculator de buzunar. Ordinea este cea a fluturașului: salariu lucrat, indemnizație, diferență, brutul lunii, suma neimpozabilă când se aplică, CAS, CASS, deducere, bază impozabilă, impozit, net, apoi CAM-ul angajatorului și costul total, iar la final cele două linii de comparație cu o lună întreagă."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 10: Folosește butoanele."
+              },
+              {
+                "text": "Calculează"
+              },
+              {
+                "text": " reîmprospătează după editări manuale. "
+              },
+              {
+                "text": "Copiază rezultatul"
+              },
+              {
+                "text": " pune un rezumat text în clipboard. "
+              },
+              {
+                "text": "Distribuie"
+              },
+              {
+                "text": " copiază o legătură care redeschide exact acest calcul. "
+              },
+              {
+                "text": "Descarcă fluturașul"
+              },
+              {
+                "text": " salvează un fluturaș tipăribil pentru luna suspendată. "
+              },
+              {
+                "text": "Resetează"
+              },
+              {
+                "text": " revine la exemplul de referință 5.000 lei / noiembrie / 10 zile. Fiecare buton se explică la trecerea cu mouse-ul sau la focus, înainte să funcționeze, și confirmă dedesubt după."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 11: Construiește tabelul „ce-ar fi dacă” înainte de orice acord."
+              },
+              {
+                "text": "În cardul de scenarii, alege un pas (5 zile este lizibil) și generează tabelul: pentru fiecare durată arată brut lucrat, indemnizație, brut total, net și pierderea față de o lună întreagă. Descarcă-l CSV pentru o notă internă. Pierderea crește la început mai repede decât zilele, primele zile suspendate sunt parțial amortizate de o deducere personală mai mare, apoi se stabilizează la un cost constant pe zi, pe care panoul „De ce” îl exprimă în lei pe zi suspendată."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 12: Știi ce nu decide instrumentul."
+              },
+              {
+                "text": "Instrumentul calculează bani, nu eligibilitate: dacă o suspendare este legală și cum trebuie documentată sunt întrebări juridice. Indemnizația însă este confirmată: 75% din salariul de bază, plătită în mod normal de angajator, statul plătește doar în stare de urgență/alertă prin AJOFM, și nu se aplică niciun plafon legal. Pentru o sumă obligatorie, verifică fluturașul real sau un contabil."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este șomajul tehnic?",
+      "id": "ce-este-somajul-tehnic-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Șomajul tehnic este suspendarea temporară a contractului de muncă din inițiativa angajatorului, Codul Muncii (Legea 53/2003), art. 52, când activitatea este întreruptă sau redusă din motive economice, tehnologice sau structurale ori în situațiile speciale prevăzute de lege. Contractul nu încetează: angajatul își păstrează locul de muncă, vechimea și dreptul de revenire, iar pentru fiecare zi lucrătoare suspendată primește o indemnizație de cel puțin 75% din salariul de bază al zilei respective. Diferă de concediul fără plată (fără indemnizație), de concediul de odihnă (plătit integral) și de "
+            },
+            {
+              "text": "indemnizația de șomaj după concediere",
+              "href": "/calculator-somaj/"
+            },
+            {
+              "text": ". Aceasta este plătită de agenția de ocupare doar după încetarea contractului."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Calculator șomaj tehnic: cum se calculează indemnizația de 75%",
+      "id": "calculator-somaj-tehnic-cum-se-calculeaza-indemnizatia-de-75-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Trei pași, toți vizibili în instrument. "
+            },
+            {
+              "text": "Tariful zilnic"
+            },
+            {
+              "text": " = salariul de bază brut ÷ zilele lucrătoare ale lunii. "
+            },
+            {
+              "text": "Indemnizația"
+            },
+            {
+              "text": " = 75% × tariful zilnic × zilele suspendate. "
+            },
+            {
+              "text": "Brutul lunii"
+            },
+            {
+              "text": " = salariul zilelor lucrate (tarif zilnic × zile lucrate) + indemnizația + eventuala diferență a angajatorului. Contribuțiile și impozitul se calculează apoi pe brutul lunii ca o singură sumă, ca pe un fluturaș normal: CAS 25%, CASS 10%, deducere personală, impozit 10% și CAM 2,25% al angajatorului peste. Exemplu (implicit în instrument): bază 5.000 lei, noiembrie 2026 (20 zile lucrătoare), 10 zile suspendate → tarif zilnic 250 lei, salariu lucrat 2.500 lei, indemnizație 1.875 lei, brutul lunii 4.375 lei, net 2.726 lei, o pierdere de 255 lei față de netul de 2.981 lei al unei luni întregi la același salariu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cine plătește indemnizația",
+      "id": "cine-plateste-indemnizatia-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Angajatul este plătit întotdeauna de angajator, odată cu restul salariului, iar indemnizația apare pe același fluturaș. Finanțarea este confirmată: indemnizația este 75% din salariul de bază, plătită în mod normal de angajator; statul plătește doar în stare de urgență/alertă prin AJOFM (ca în schema de urgență OUG 30/2020). Nu se aplică niciun plafon legal, nu s-a găsit niciun plafon maxim în lege. Calculul este 75% din bază, impozitat la fel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Contribuții și impozit pe indemnizație",
+      "id": "contributii-si-impozit-pe-indemnizatie-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Indemnizația este venit de natură salarială: nu este scutită. CAS 25% și CASS 10% se calculează pe brutul total al lunii. Brutul total este salariul lucrat plus indemnizația plus diferența. Deducerea personală se calculează pe același brut redus, de aceea o lună suspendată poate avea un procent de deducere mai mare decât o lună întreagă, iar impozitul de 10% se aplică la rest. Angajatorul datorează și CAM 2,25% pe brutul lunii, deci economia angajatorului dintr-o suspendare este mai mică decât economia brută. Toate liniile sunt arătate separat în detaliere. Niciuna nu este ascunsă în alta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Exemple calculate: verifică instrumentul pe ele",
+      "id": "exemple-calculate-verifica-instrumentul-pe-ele-8",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Caz"
+                }
+              ],
+              [
+                {
+                  "text": "Brut lucrat"
+                }
+              ],
+              [
+                {
+                  "text": "Indemnizație"
+                }
+              ],
+              [
+                {
+                  "text": "Brut lună"
+                }
+              ],
+              [
+                {
+                  "text": "Net"
+                }
+              ],
+              [
+                {
+                  "text": "Pierdere vs lună întreagă"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "5,000 lei, Nov 2026, 10 of 20 days suspended"
+                }
+              ],
+              [
+                {
+                  "text": "2,500"
+                }
+              ],
+              [
+                {
+                  "text": "1,875"
+                }
+              ],
+              [
+                {
+                  "text": "4,375"
+                }
+              ],
+              [
+                {
+                  "text": "2,726"
+                }
+              ],
+              [
+                {
+                  "text": "−255"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "4,325 lei (minimum), Dec 2026, whole month suspended (21 of 21)"
+                }
+              ],
+              [
+                {
+                  "text": "0"
+                }
+              ],
+              [
+                {
+                  "text": "3,244"
+                }
+              ],
+              [
+                {
+                  "text": "3,244"
+                }
+              ],
+              [
+                {
+                  "text": "1,985"
+                }
+              ],
+              [
+                {
+                  "text": "−714"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "7,500 lei, Mar 2026, 5 of 22 days suspended"
+                }
+              ],
+              [
+                {
+                  "text": "5,795"
+                }
+              ],
+              [
+                {
+                  "text": "1,278"
+                }
+              ],
+              [
+                {
+                  "text": "7,073"
+                }
+              ],
+              [
+                {
+                  "text": "4,138"
+                }
+              ],
+              [
+                {
+                  "text": "−249"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Toate trei folosesc motorul instrumentului, cu funcția de bază și fără persoane în întreținere. Setează instrumentul pe datele oricărui rând pentru a-i reproduce netul exact."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce pierde angajatul și ce economisește angajatorul",
+      "id": "ce-pierde-angajatul-si-ce-economiseste-angajatorul-9",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "O zi suspendată costă angajatul 25% din brutul acelei zile, dar pierderea netă este mai mică decât 25% din netul unei zile normale, pentru că contribuțiile scad odată cu brutul, iar procentul deducerii personale crește pe măsură ce brutul coboară spre minim. În exemplul de referință, 10 zile suspendate din 20 înjumătățesc luna, dar netul scade cu doar 255 lei (8,6%), de la 2.981 la 2.726 lei. Costul total al angajatorului scade de la 5.113 la 4.469 lei, o economie de 644 lei, angajatorul suportând în mod normal indemnizația. Statul plătește doar în stare de urgență sau alertă prin AJOFM. Tabelul de scenarii arată ambele cifre pentru fiecare durată."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Indemnizația poate fi suplimentată",
+      "id": "indemnizatia-poate-fi-suplimentata-10",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "75% este un minim, nu un plafon. Angajatorul poate plăti peste acest minim, prin decizia proprie sau prin contractul colectiv ori contractul individual, chiar până la 100% din salariul de bază al zilelor suspendate. Diferența este venit de natură salarială: se adaugă la brutul lunii și se impozitează cu CAS, CASS și impozit ca restul. Introdu-o în acest calculator șomaj tehnic ca diferență a angajatorului sau apasă Completează la 100%, iar instrumentul calculează diferența exactă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce obligații are angajatorul",
+      "id": "ce-obligatii-are-angajatorul-11",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Suspendarea nu este o înțelegere verbală. Angajatorul emite o decizie scrisă de suspendare, precizează motivele și durata, informează salariații, ține evidența perioadei suspendate și plătește indemnizația odată cu salariul, pe același fluturaș. O suspendare fără decizie scrisă sau fără un motiv real economic, tehnologic sau structural poate fi contestată. Partea angajatului este simplă: păstrează decizia și fluturașul și verifică dacă indemnizația de pe fluturaș corespunde celor 75% din salariul de bază al zilelor suspendate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Greșeli frecvente",
+      "id": "greseli-frecvente-12",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Calcularea celor 75% pe baza greșită."
+            },
+            {
+              "text": " Indemnizația este 75% din salariul de "
+            },
+            {
+              "text": "bază"
+            },
+            {
+              "text": ", nu din brutul lunii trecute cu sporuri. "
+            },
+            {
+              "text": "Numărarea zilelor calendaristice."
+            },
+            {
+              "text": " Contează doar zilele lucrătoare. "
+            },
+            {
+              "text": "Așteptarea ca indemnizația să fie neimpozabilă."
+            },
+            {
+              "text": " Poartă CAS, CASS și impozit ca salariul. "
+            },
+            {
+              "text": "Confuzia cu concediul fără plată sau cu șomajul."
+            },
+            {
+              "text": " În șomaj tehnic contractul continuă. "
+            },
+            {
+              "text": "Presupunerea că plătește statul."
+            },
+            {
+              "text": " În mod normal angajatorul plătește indemnizația de 75%. Statul plătește doar în stare de urgență/alertă prin AJOFM și nu se aplică niciun plafon legal, vezi nota confirmată din partea de sus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce nu acoperă acest calculator",
+      "id": "ce-nu-acopera-acest-calculator-13",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Sporurile care continuă în suspendare, tichetele de masă pentru zilele lucrate, suspendarea parțială doar a unor angajați sau a unor ore pe zi, suspendările care încep sau se termină la mijlocul săptămânii cu alt număr de zile lucrătoare și orice schemă sectorială cu procent sau plafon propriu. Nu judecă nici dacă o suspendare este legală sau corect documentată, aceasta este o întrebare juridică."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-14",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Cât primesc pentru o lună suspendată integral la salariul minim?",
+          "parts": [
+            [
+              {
+                "text": "La baza de 4.325 lei (iulie-decembrie 2026), indemnizația este 75% × 4.325 = 3.244 lei brut, iar după CAS 811, CASS 324 și impozit 124 lei primești 1.985 lei net, cu 714 lei mai puțin decât netul de 2.699 lei al unei luni lucrate. Setează instrumentul pe decembrie 2026, cu toate cele 21 de zile suspendate, ca să vezi fiecare linie."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Indemnizația de șomaj tehnic se impozitează?",
+          "parts": [
+            [
+              {
+                "text": "Da. Este venit de natură salarială: CAS 25%, CASS 10% și impozit 10% după deducerea personală, calculate pe brutul total al lunii împreună cu salariul zilelor lucrate. Angajatorul plătește și CAM 2,25%."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Poate angajatorul plăti peste 75%?",
+          "parts": [
+            [
+              {
+                "text": "Da, 75% este minimul legal, nu un plafon. Orice sumă peste minim se introduce ca diferență a angajatorului. Butonul „Completează la 100%” calculează diferența exactă până la salariul întreg al zilelor suspendate. Diferența se impozitează împreună cu restul lunii."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cine finanțează indemnizația în 2026: angajatorul sau statul?",
+          "parts": [
+            [
+              {
+                "text": "Angajatorul, în mod normal. Indemnizația este 75% din salariul de bază, plătită de angajator. Statul plătește doar în stare de urgență/alertă prin AJOFM. Nu se aplică niciun plafon legal, nu s-a găsit niciun plafon maxim în lege."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Șomajul tehnic îmi afectează vechimea și pensia?",
+          "parts": [
+            [
+              {
+                "text": "Contractul este suspendat, nu încetat, iar CAS se plătește pe brutul lunii (salariu lucrat + indemnizație), deci luna contează ca lună de contribuție, la brutul redus. Instrumentul arată suma exactă a CAS pentru luna suspendată."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce înseamnă șomaj tehnic?",
+          "parts": [
+            [
+              {
+                "text": "Șomajul tehnic este suspendarea temporară a contractului de muncă, când firma nu poate asigura lucru din motive economice. Salariatul primește o indemnizație de 75% din salariul de bază, plătită de angajator."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce obligații are angajatorul în perioada șomajului tehnic?",
+          "parts": [
+            [
+              {
+                "text": "Angajatorul trebuie să emită decizia de suspendare, să plătească indemnizația și să țină evidența perioadei. El trebuie să informeze salariații despre motivele și durata suspendării."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cât durează șomajul tehnic?",
+          "parts": [
+            [
+              {
+                "text": "Durata șomajului tehnic o stabilește angajatorul prin decizia de suspendare, în funcție de motivele economice. Ea se poate prelungi sau se poate încheia mai devreme, prin decizie nouă."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-15",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Toate cifrele sunt calculate din surse oficiale guvernamentale: Codul Muncii, Legea 53/2003, art. 52–53 (suspendarea temporară; indemnizație de cel puțin 75% din salariul de bază) · OUG 30/2020 (schema pentru stare de urgență/alertă în care statul a plătit prin AJOFM; în mod normal angajatorul plătește indemnizația de 75%, fără plafon legal) · Codul Fiscal, Legea 227/2015 (CAS 25%, CASS 10%, impozit 10%, deducere personală) · HG 146/2026 (salariu minim 4.325 lei de la 1 iulie 2026) · OUG 89/2025 (suma neimpozabilă 200/300 lei, expiră 31 dec 2026). Caz de referință al motorului salarial, calculat din regulile oficiale: 5.000 lei brut → 2.981 lei net (iulie-decembrie 2026)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Calculator Șomaj Tehnic"
+            },
+            {
+              "text": ", calculator-salariunet.ro · "
+            },
+            {
+              "text": "Pagină de instrument pentru „calculator șomaj tehnic” (/calculator-somaj-tehnic). Instrumente conexe: Calculator Salariu Net · Calculator TVA · Verificare TVA · Calculator Concediu Odihnă · Calculator Ore Suplimentare · Blog (categorii: Salariu, TVA)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Estimări orientative, pentru o sumă obligatorie, verifică fluturașul sau un contabil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Instrumente conexe",
+      "id": "instrumente-conexe-16",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026 — brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator concediu de odihnă 2026: zile și bani",
+                "href": "/calculator-concediu-odihna/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator ore suplimentare 2026: spor 75% și plată",
+                "href": "/calculator-ore-suplimentare/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator diurnă 2026: plafon neimpozabil 57,50 lei",
+                "href": "/calculator-diurna/"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

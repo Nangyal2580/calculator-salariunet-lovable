@@ -1,0 +1,565 @@
+{
+  "id": 122,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "verificare-vies",
+  "path": "/verificare-vies",
+  "title": "Verificare VIES 2026: cod TVA UE în 5 pași",
+  "h1": "Verificare VIES 2026: cod TVA UE în 5 pași",
+  "seoTitle": "Verificare VIES 2026: cod TVA UE în 5 pași",
+  "seoDescription": "Verificare VIES: cum verifici dacă un cod TVA din UE este valid, ce înseamnă rezultatul și când e obligatorie verificarea la livrări intracomunitare.",
+  "categories": [
+    "TVA"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "VIES este sistemul european care verifică dacă un cod TVA din Uniunea Europeană este valid. Verificarea este obligatorie înainte de livrări intracomunitare. Pagina arată pașii, formatele de cod și ce înseamnă fiecare rezultat.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "VIES este sistemul european care verifică dacă un cod TVA din Uniunea Europeană este valid. Verificarea este obligatorie înainte de livrări intracomunitare. Pagina arată pașii, formatele de cod și ce înseamnă fiecare rezultat."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "O verificare VIES durează sub un minut. Ea te ferește de facturi greșite și de pierderea scutirii de TVA la livrările intracomunitare. Faci verificarea înainte de prima livrare și o repeți periodic, pentru fiecare partener nou."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este VIES?",
+      "id": "ce-este-vies-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "VIES vine de la VAT Information Exchange System, sistemul de schimb de informații despre TVA al Comisiei Europene. El verifică dacă un cod TVA este valid și înregistrat în țara lui, în scopuri de TVA."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Sistemul adună datele din registrele naționale de TVA ale statelor membre. Fiecare stat își actualizează propriul registru. VIES arată rezultatul din registrul național, la momentul verificării."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "VIES acoperă statele membre ale Uniunii Europene. Regatul Unit nu mai apare în VIES după Brexit. Pentru un partener din afara UE, verificarea VIES nu se aplică."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "VIES nu este un registru de firme. El nu arată cifra de afaceri, datoriile sau administratorii. El arată numai dacă un cod TVA este valid și, la codurile valide, numele și adresa firmei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum faci o verificare VIES, pas cu pas",
+      "id": "cum-faci-o-verificare-vies-pas-cu-pas-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pasul 1: deschizi validatorul oficial VIES al Comisiei Europene. Folosești numai validatorul oficial. Site-urile care copiază rezultatul VIES pot arăta date vechi."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pasul 2: alegi țara partenerului din listă. Țara este cea din codul TVA, nu țara unde se livrează marfa. Pentru un cod românesc, alegi România."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Verificare VIES: pasul 3, codul fără prefix"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pasul 3: scrii codul TVA fără prefixul de țară. Pentru un cod românesc RO12345678, scrii numai cifrele, 12345678. Prefixul RO se alege prin țară, nu se tastează în câmpul de cod."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pasul 4: trimiți cererea și citești rezultatul. Rezultatul valid arată numele și adresa firmei. Rezultatul invalid arată că numărul nu există în registru sau nu este înregistrat pentru TVA."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pasul 5: salvezi dovada. Notezi numărul de consultare afișat de sistem, data și rezultatul. Dovada arată că ai verificat codul înainte de livrare. Ea contează la un control ANAF."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce înseamnă cod valid / invalid în VIES?",
+      "id": "ce-inseamna-cod-valid-invalid-in-vies-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Codul valid înseamnă că firma este înregistrată în scopuri de TVA în țara ei. Numele și adresa afișate trebuie să se potrivească cu datele din contract și din factură. Dacă numele diferă, ceri partenerului datele corecte înainte de livrare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Codul invalid înseamnă că numărul nu există în registru sau nu este înregistrat pentru TVA. Cauzele frecvente sunt o cifră greșită la tastare, un cod radiat sau o firmă care nu este plătitoare de TVA."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Un cod invalid nu înseamnă automat că partenerul este o firmă falsă. Verifici mai întâi tastarea, apoi întrebi partenerul dacă codul este corect. Dacă partenerul confirmă codul și VIES îl arată tot invalid, nu facturezi fără TVA."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Un rezultat valid nu garantează că partenerul plătește la timp. VIES verifică numai înregistrarea TVA. Bonitatea partenerului se verifică separat, prin alte surse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Formatul codului TVA în România și în UE",
+      "id": "formatul-codului-tva-in-romania-si-in-ue-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Fiecare stat membru are propriul format de cod TVA. Prefixul de țară are două litere, iar codul are cifre sau litere, după regulile statului. Tabelul arată formatele din statele cu care firmele românești lucrează cel mai des."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": " wp:table "
+            },
+            {
+              "text": "Țara"
+            },
+            {
+              "text": "Prefix"
+            },
+            {
+              "text": "Formatul codului (verificare VIES)"
+            },
+            {
+              "text": "România"
+            },
+            {
+              "text": "RO"
+            },
+            {
+              "text": "CUI-ul firmei, 2 până la 10 cifre"
+            },
+            {
+              "text": "Germania"
+            },
+            {
+              "text": "DE"
+            },
+            {
+              "text": "9 cifre"
+            },
+            {
+              "text": "Franța"
+            },
+            {
+              "text": "FR"
+            },
+            {
+              "text": "2 caractere de control, apoi 9 cifre"
+            },
+            {
+              "text": "Italia"
+            },
+            {
+              "text": "IT"
+            },
+            {
+              "text": "11 cifre"
+            },
+            {
+              "text": " /wp:table "
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Țara"
+                }
+              ],
+              [
+                {
+                  "text": "Prefix"
+                }
+              ],
+              [
+                {
+                  "text": "Formatul codului (verificare VIES)"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "România"
+                }
+              ],
+              [
+                {
+                  "text": "RO"
+                }
+              ],
+              [
+                {
+                  "text": "CUI-ul firmei, 2 până la 10 cifre"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Germania"
+                }
+              ],
+              [
+                {
+                  "text": "DE"
+                }
+              ],
+              [
+                {
+                  "text": "9 cifre"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Franța"
+                }
+              ],
+              [
+                {
+                  "text": "FR"
+                }
+              ],
+              [
+                {
+                  "text": "2 caractere de control, apoi 9 cifre"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Italia"
+                }
+              ],
+              [
+                {
+                  "text": "IT"
+                }
+              ],
+              [
+                {
+                  "text": "11 cifre"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Codul românesc începe cu RO urmat de CUI-ul firmei. În VIES scrii codul fără prefixul RO, iar țara o alegi separat din listă. Un CUI de 8 cifre dă un cod de forma RO12345678."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Formatele diferă de la stat la stat. Un cod german are 9 cifre, un cod italian are 11 cifre. Nu presupune formatul după codul românesc. Verifici formatul statului partener înainte de a tasta codul. Codul TVA din Germania începe cu DE și are 9 cifre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Verificarea VIES și taxarea inversă intracomunitară",
+      "id": "verificarea-vies-si-taxarea-inversa-intracomunitara-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La livrări intracomunitare, verificarea VIES stă la baza taxării inverse. Dacă codul clientului este valid, factura se emite fără TVA, iar clientul aplică taxarea inversă în țara lui. Vânzătorul declară livrarea în D390."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă codul clientului este invalid, scutirea de TVA nu se aplică. Facturezi cu TVA românească, 21% sau 11%, după caz. Clientul nu deduce TVA românească prin taxare inversă."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Regula se aplică și la achizițiile intracomunitare. Cumperi fără TVA de la un furnizor din UE numai dacă codul tău este valid în VIES. Furnizorul verifică codul tău înainte de livrare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Taxarea inversă intracomunitară este un regim separat de taxarea inversă internă. Regimul intern se aplică la bunuri și servicii din țară, potrivit art. 331 din Codul fiscal. Cel intracomunitar se aplică la livrări între state membre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Când trebuie să verifici codul TVA al partenerului",
+      "id": "cand-trebuie-sa-verifici-codul-tva-al-partenerului-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verifici codul înainte de prima livrare intracomunitară către un partener nou. Verificarea face parte din pregătirea primei facturi. Ea se face înainte de emiterea facturii, nu după."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verifici codul periodic după aceea, pentru partenerii cu care lucrezi des. O verificare la câteva luni prinde codurile radiate între timp. O firmă care iese din evidența plătitorilor de TVA își pierde codul valid."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verifici codul din nou când partenerul își schimbă datele: sediu nou, nume nou sau fuziune. O schimbare de date în registrul național schimbă rezultatul VIES."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pentru firmele din România, verificarea este alta. Folosești "
+            },
+            {
+              "text": "verificarea TVA după CUI",
+              "href": "/verificare-tva/"
+            },
+            {
+              "text": ", care arată dacă firma este plătitoare de TVA, dacă aplică TVA la încasare și dacă este inactivă la ANAF. VIES rămâne pentru codurile din celelalte state ale UE."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-7",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce este VIES?",
+          "parts": [
+            [
+              {
+                "text": "VIES este sistemul de schimb de informații despre TVA al Comisiei Europene. El verifică dacă un cod TVA din Uniunea Europeană este valid și înregistrat."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum faci o verificare VIES, pas cu pas?",
+          "parts": [
+            [
+              {
+                "text": "Intri în validatorul oficial, alegi țara partenerului și scrii codul TVA fără prefixul de țară. Sistemul răspunde dacă codul este valid sau invalid, cu numele și adresa firmei. Salvezi numărul de consultare ca dovadă."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce înseamnă cod valid în VIES?",
+          "parts": [
+            [
+              {
+                "text": "Codul valid înseamnă că firma este înregistrată în scopuri de TVA în țara ei. Codul invalid înseamnă că numărul nu există în registru sau nu este înregistrat pentru TVA."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Care este formatul codului TVA în România?",
+          "parts": [
+            [
+              {
+                "text": "Codul românesc începe cu RO urmat de CUI-ul firmei. În VIES scrii codul fără prefixul RO, iar țara o alegi separat din listă."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce legătură are VIES cu taxarea inversă?",
+          "parts": [
+            [
+              {
+                "text": "La livrări intracomunitare, verificarea VIES stă la baza taxării inverse. Dacă codul clientului este valid, factura se emite fără TVA, iar clientul aplică taxarea inversă în țara lui."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Când trebuie să verifici codul TVA al partenerului?",
+          "parts": [
+            [
+              {
+                "text": "Verifici codul înainte de prima livrare intracomunitară și periodic după aceea. Verificarea protejează firma, pentru că un cod invalid anulează scutirea de TVA."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-8",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Verificare TVA online: verifică o firmă după CUI",
+                "href": "/verificare-tva/"
+              }
+            ],
+            [
+              {
+                "text": "TVA deductibil: ce este, când se deduce și cum se calculează",
+                "href": "/tva-deductibila/"
+              }
+            ],
+            [
+              {
+                "text": "Taxare inversă TVA 2026: când se aplică și cum se declară",
+                "href": "/taxare-inversa/"
+              }
+            ],
+            [
+              {
+                "text": "Plafon TVA 2026: 395.000 de lei, când devii plătitor de TVA",
+                "href": "/plafon-inregistrare-tva/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-9",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Comisia Europeană, VIES"
+              }
+            ],
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, anaf.ro"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

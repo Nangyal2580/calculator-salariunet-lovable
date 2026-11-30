@@ -1,0 +1,474 @@
+{
+  "id": 130,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "prorata-tva",
+  "path": "/prorata-tva",
+  "title": "Prorata TVA 2026: calcul, provizorie și definitivă",
+  "h1": "Prorata TVA 2026: calcul, provizorie și definitivă",
+  "seoTitle": "Prorata TVA 2026: calcul, provizorie și definitivă",
+  "seoDescription": "Prorata TVA 2026: afli ce este prorata, cum se calculează, ce este prorata provizorie și cum se fac ajustările de final de an.",
+  "categories": [
+    "TVA"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-25",
+  "author": "bilal",
+  "excerpt": "Prorata TVA arată ce parte din TVA deductibilă deduce o firmă care face și operațiuni taxabile, și operațiuni scutite. Ea se calculează din raportul operațiunilor taxabile în totalul operațiunilor. Prorata TVA se exprimă ca procent și se aplică la TVA din achizițiile comune.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Prorata TVA arată ce parte din TVA deductibilă deduce o firmă care face și operațiuni taxabile, și operațiuni scutite. Ea se calculează din raportul operațiunilor taxabile în totalul operațiunilor. Prorata TVA se exprimă ca procent și se aplică la TVA din achizițiile comune."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "O firmă care vinde numai cu TVA deduce TVA integral și nu are prorată. Prorata apare când în activitate intră și operațiuni scutite fără drept de deducere. Pagina arată formula, prorata provizorie și ajustările de final de an. Pentru sumele brute și nete, folosești "
+            },
+            {
+              "text": "calculatorul TVA",
+              "href": "/calculator-tva/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Prorata TVA: ce este și când apare",
+      "id": "prorata-tva-ce-este-si-cand-apare-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Persoana impozabilă mixtă face operațiuni cu drept de deducere și operațiuni scutite fără drept de deducere. Pentru achizițiile folosite la ambele tipuri de operațiuni, deducerea se face pe prorată. Achizițiile folosite exclusiv pentru operațiuni taxabile se deduc integral, iar cele pentru operațiuni scutite nu se deduc."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemple uzuale de persoană mixtă: o clinică cu servicii medicale scutite și cu vânzări taxabile de produse, un dezvoltator cu chirii scutite și cu vânzări taxabile, o firmă cu activitate scutită și cu prestări taxabile. În fiecare caz, prorata măsoară partea taxabilă din activitate."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Prorata TVA: formula de calcul"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Formula este: veniturile din operațiuni cu drept de deducere, împărțite la veniturile totale ale firmei, ori 100. Rezultatul se rotunjește în sus, la procentul întreg următor."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Element (prorata TVA)"
+                }
+              ],
+              [
+                {
+                  "text": "Ce cuprinde"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Numărător"
+                }
+              ],
+              [
+                {
+                  "text": "Venituri din operațiuni taxabile și din operațiuni scutite cu drept de deducere"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Numitor"
+                }
+              ],
+              [
+                {
+                  "text": "Veniturile totale: numărătorul plus veniturile din operațiuni scutite fără drept de deducere"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Prorata"
+                }
+              ],
+              [
+                {
+                  "text": "Numărător împărțit la numitor, ori 100, rotunjit în sus"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Din numitor ies vânzările de bunuri de capital și operațiunile accesorii imobiliare sau financiare. Subvențiile legate de prețul bunurilor intră în calcul, iar subvențiile fără legătură cu prețul nu intră."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Când apare prorata",
+      "id": "cand-apare-prorata-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Prorata apare în anul în care firma începe operațiuni scutite fără drept de deducere, alături de operațiunile taxabile. Ea apare și când o firmă taxabilă adaugă o activitate scutită, de exemplu închirierea unui spațiu în regim de scutire. Prorata nu apare pentru operațiunile scutite cu drept de deducere, de exemplu exporturile și livrările intracomunitare: ele intră la numărător, nu la numitor."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Firma verifică anual dacă mai are operațiuni scutite. Dacă activitatea scutită dispare, prorata dispare și ea, iar deducerea revine integrală din anul următor."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "O firmă nouă, fără an anterior, stabilește prorata provizorie din datele ei de început: veniturile estimate pentru anul în curs, pe fiecare tip de operațiune. Estimarea se face cu prudență, pe baza contractelor semnate și a activității planificate. La final de an, prorata definitivă corectează estimarea, iar ajustarea se face în ultimul decont al anului."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Formula de calcul",
+      "id": "formula-de-calcul-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplul de mai jos arată calculul pe cifre rotunde. Firma are venituri taxabile de 800.000 de lei și venituri scutite fără drept de deducere de 200.000 de lei."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Element"
+                }
+              ],
+              [
+                {
+                  "text": "Sumă (lei)"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Venituri taxabile"
+                }
+              ],
+              [
+                {
+                  "text": "800.000"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Venituri scutite fără drept de deducere"
+                }
+              ],
+              [
+                {
+                  "text": "200.000"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Venituri totale"
+                }
+              ],
+              [
+                {
+                  "text": "1.000.000"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Prorata: 800.000 împărțit la 1.000.000, ori 100"
+                }
+              ],
+              [
+                {
+                  "text": "80%"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "TVA deductibilă din achizițiile comune este de 100.000 de lei. Cu prorata de 80%, firma deduce 80.000 de lei. Restul de 20.000 de lei rămâne în costul firmei și nu se deduce."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Al doilea exemplu arată rotunjirea. Venituri taxabile 500.000 de lei și venituri scutite 300.000 de lei înseamnă total 800.000 de lei. Raportul este 62,5%, iar prorata se rotunjește în sus, la 63%. La TVA deductibilă de 40.000 de lei, firma deduce 63%, adică 25.200 de lei. Restul de 14.800 de lei rămâne în cost."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Prorata provizorie și definitivă",
+      "id": "prorata-provizorie-si-definitiva-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Prorata provizorie este procentul folosit în timpul anului, calculat din datele anului anterior. Ea se aplică la deducerile lunare, până la stabilirea proratei definitive. O firmă nouă, fără an anterior, folosește o prorată provizorie estimată, din datele ei de început."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Prorata definitivă se stabilește la final de an, din datele reale ale anului încheiat. Ea înlocuiește prorata provizorie și stă la baza ajustărilor finale. Dacă prorata definitivă diferă de cea provizorie, deducerile din an se corectează."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Când activitatea se schimbă mult față de anul anterior, prorata provizorie din anul trecut nu mai seamănă cu anul curent. Firma își ajustează estimarea pe baza datelor previzibile pentru anul în curs, nu pe baza unui an care nu mai reflectă activitatea. Ajustarea finală se face oricum la final de an, pe datele reale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ajustările de final de an",
+      "id": "ajustarile-de-final-de-an-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Ajustările de final de an corectează deducerile din an, după prorata definitivă. Ajustarea se face în decontul ultimei perioade fiscale a anului. Dacă prorata definitivă este mai mică decât cea provizorie, firma plătește diferența de TVA. Dacă este mai mare, firma recuperează diferența."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pentru autoturisme, limita de 50% se aplică alături de prorată: pagina despre "
+            },
+            {
+              "text": "TVA deductibilă",
+              "href": "/tva-deductibila/"
+            },
+            {
+              "text": " arată regula de 50%."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pentru bunurile de capital, ajustarea se urmărește pe mai mulți ani: 5 ani la bunurile mobile și 20 de ani la bunurile imobile. În fiecare an, prorata anului respectiv stabilește ce parte din TVA aferentă bunului se deduce. O schimbare a proratei într-un an ulterior corectează deducerea pentru acel an."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-6",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce este prorata TVA?",
+          "parts": [
+            [
+              {
+                "text": "Prorata este procentul din TVA deductibilă pe care firma îl deduce când face și operațiuni taxabile, și operațiuni scutite. Ea măsoară partea taxabilă din activitate."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Când apare prorata?",
+          "parts": [
+            [
+              {
+                "text": "Prorata apare când o firmă are atât operațiuni cu drept de deducere, cât și operațiuni scutite fără drept de deducere. Fără operațiuni scutite, firma deduce TVA integral."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se calculează prorata?",
+          "parts": [
+            [
+              {
+                "text": "Prorata se calculează ca raport între veniturile cu drept de deducere și veniturile totale ale firmei, ori 100. Rezultatul se rotunjește în sus, la procentul întreg următor. Din numitor ies vânzările de bunuri de capital și operațiunile accesorii."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce este prorata provizorie?",
+          "parts": [
+            [
+              {
+                "text": "Prorata provizorie este procentul folosit în timpul anului, calculat din datele anului anterior. Ea se aplică la deducerile lunare până la stabilirea proratei definitive."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce este prorata definitivă?",
+          "parts": [
+            [
+              {
+                "text": "Prorata definitivă se stabilește la final de an, din datele reale ale anului încheiat. Ea înlocuiește prorata provizorie și stă la baza ajustărilor finale."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce sunt ajustările de final de an la prorata?",
+          "parts": [
+            [
+              {
+                "text": "Ajustările de final de an corectează deducerile din an, după prorata definitivă. Dacă prorata definitivă diferă de cea provizorie, firma plătește diferența sau o recuperează."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-7",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "TVA deductibil: ce este, când se deduce și cum se calculează",
+                "href": "/tva-deductibila/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator TVA 2026: adaugă sau scoate TVA 21% și 11%",
+                "href": "/calculator-tva/"
+              }
+            ],
+            [
+              {
+                "text": "Decont TVA și e-TVA 2026: D300 și decontul precompletat",
+                "href": "/decont-tva/"
+              }
+            ],
+            [
+              {
+                "text": "Taxare inversă TVA 2026: când se aplică și cum se declară",
+                "href": "/taxare-inversa/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-8",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, anaf.ro"
+              }
+            ],
+            [
+              {
+                "text": "Ministerul Finanțelor, mfinante.gov.ro"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

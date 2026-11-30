@@ -1,0 +1,486 @@
+{
+  "id": 118,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "ce-este-tva",
+  "path": "/ce-este-tva",
+  "title": "Ce este TVA: definiție, cotele 21% și 11% în 2026",
+  "h1": "Ce este TVA: definiție, cotele 21% și 11% în 2026",
+  "seoTitle": "Ce este TVA? Definiție, cote 21% și 11% și calcul | 2026",
+  "seoDescription": "Ce este TVA: taxa pe valoarea adăugată, explicată simplu. Cotele 21% și 11% în 2026, cine o suportă și cum se calculează.",
+  "categories": [
+    "TVA"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Ce este TVA? Este taxa pe valoarea adăugată, plătită de consumatorul final și colectată de firme la fiecare vânzare. În 2026, cotele în vigoare sunt 21% și 11%. Pagina explică cine suportă taxa și cine o plătește la stat.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Ce este TVA? Este taxa pe valoarea adăugată, plătită de consumatorul final și colectată de firme la fiecare vânzare. În 2026, cotele în vigoare sunt 21% și 11%. Pagina explică cine suportă taxa și cine o plătește la stat."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "TVA apare pe aproape fiecare bon și fiecare factură. Ea nu este un cost al firmei, ci o taxă care trece prin firmă către stat. Înțelegi taxa când vezi cele trei lucruri: cine o suportă, cine o colectează și cum se scade TVA deductibilă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce înseamnă TVA?",
+      "id": "ce-inseamna-tva-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "TVA înseamnă taxa pe valoarea adăugată. În engleză, TVA din România (RO) se numește VAT. Fiecare firmă din lanțul de producție și vânzare adaugă valoare unui bun sau unui serviciu, iar taxa se aplică pe valoarea adăugată la fiecare pas. Clientul final plătește taxa pe întregul preț, iar firmele din lanț își recuperează taxa plătită la achiziții."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Numele spune exact cum funcționează taxa. Nu se impozitează prețul întreg la fiecare pas, ci valoarea adăugată la pasul respectiv. Firmele plătesc TVA la stat numai pe diferența dintre TVA colectată de la clienți și TVA deductibilă de la furnizori."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este TVA, pe scurt",
+      "id": "ce-este-tva-pe-scurt-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "TVA este o taxă indirectă. Statul nu o ia direct de la consumator, ci prin firmele care vând bunuri și servicii. Firma adaugă TVA la preț, încasează suma cu TVA de la client și virează la stat diferența dintre TVA colectată și TVA deductibilă."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Un exemplu scurt arată mecanismul. Un magazin cumpără un produs cu 100 de lei plus TVA 21 de lei. Magazinul vinde produsul cu 200 de lei plus TVA 42 de lei. Magazinul a colectat 42 de lei și a dedus 21 de lei. El virează la stat 21 de lei, adică TVA pe valoarea adăugată de el, de 100 de lei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cine suportă TVA-ul și cine îl plătește la stat",
+      "id": "cine-suporta-tva-ul-si-cine-il-plateste-la-stat-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Consumatorul final suportă TVA-ul. El plătește prețul cu TVA inclus și nu își recuperează taxa. Firmele plătitoare de TVA nu suportă taxa pe achizițiile lor, pentru că o deduc. Firmele neplătitoare de TVA suportă taxa, pentru că nu o pot deduce."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Firma plătitoare colectează TVA la vânzare și deduce TVA la achiziție. La sfârșitul perioadei fiscale, firma virează la stat diferența dintre TVA colectată și TVA deductibilă. Dacă TVA deductibilă este mai mare, diferența se reportează sau se cere la rambursare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Lanțul arată de ce taxa ajunge la stat o singură dată, pe valoarea totală. Producătorul plătește TVA pe valoarea lui adăugată. Distribuitorul plătește TVA pe valoarea lui adăugată. Magazinul plătește TVA pe valoarea lui adăugată. Clientul final plătește prețul cu TVA pe toată valoarea, iar statul încasează suma totală prin cele trei firme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cotele de TVA în 2026: 21% și 11%",
+      "id": "cotele-de-tva-in-2026-21-si-11-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "În 2026 sunt două cote de TVA: 21% cota standard și 11% cota redusă. Cota standard se aplică la bunurile și serviciile care nu intră la cota redusă. Cota redusă se aplică la bunurile și serviciile trecute în lege. Ambele cote se aplică de la 1 august 2025, prin Legea 141/2025."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Ce este TVA la cota standard de 21%"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Cota de 21% este cota aplicată la vânzarea obișnuită de bunuri și servicii. Ea se aplică la electronice, îmbrăcăminte, servicii de consultanță, chirii comerciale și la orice nu intră la cota redusă. Înainte de 1 august 2025, cota standard era 19%. Trecerea la 21% a mărit prețul cu TVA al produselor la cota standard."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La un preț fără TVA de 1.000 de lei, TVA la 21% este 210 lei, iar totalul cu TVA este 1.210 lei. La un preț cu TVA de 1.210 lei, baza fără TVA este 1.000 de lei, iar TVA este 210 lei. Pentru calcule rapide, folosește "
+            },
+            {
+              "text": "calculatorul TVA 2026",
+              "href": "/calculator-tva/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Cota redusă de 11%"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Cota redusă de 11% se aplică la alimente, medicamente de uz uman, cărți, ziare, reviste, cazare hotelieră, servicii de restaurant și catering, apă potabilă și canalizare. Lista exactă este cea din Codul fiscal, articolul 291. Verifică încadrarea produsului tău în lege înainte să aplici cota redusă. Mâncarea are TVA de 11%, la fel ca serviciile HORECA: restaurantele, cazarea și cateringul. În turism, cazarea și serviciile de restaurant au TVA de 11%."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Cota de 11% are și termene de valabilitate pe anumite bunuri. Lemnul de foc are cota de 11% până la 31 decembrie 2029. Îngrășămintele și pesticidele au cota de 11% până la 31 decembrie 2031. Turtele proteice și siropurile au cota de 11% din 18 octombrie 2026, prin Legea 199/2026."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Nu toate alimentele intră la cota redusă. Alcoolul, băuturile din codul NC 2202 și produsele cu zahăr adăugat nu intră la 11%. Ele se taxează la cota standard de 21%. Dulciurile cu zahăr adăugat de cel puțin 10 g la 100 g nu intră la cota de 11%. O încadrare greșită la 11% în loc de 21% înseamnă TVA neplătită și corecții la decont."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Istoricul cotelor de TVA în România"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Cotele s-au schimbat la 1 august 2025. Înainte de această dată, cota standard era 19% și cota redusă era 9%. De la 1 august 2025, cotele sunt 21% și 11%. Între 1 iulie 2010 și 31 decembrie 2015, cota standard a fost 24 la sută. Cota de 9% pentru locuințe, adică pentru un imobil de locuit, a continuat tranzitoriu și s-a încheiat la 30 septembrie 2026."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Perioada (ce este TVA)"
+                }
+              ],
+              [
+                {
+                  "text": "Cota standard"
+                }
+              ],
+              [
+                {
+                  "text": "Cota redusă"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Până la 31 iulie 2025"
+                }
+              ],
+              [
+                {
+                  "text": "19%"
+                }
+              ],
+              [
+                {
+                  "text": "9%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "De la 1 august 2025"
+                }
+              ],
+              [
+                {
+                  "text": "21%"
+                }
+              ],
+              [
+                {
+                  "text": "11%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Cota de 9% la locuințe"
+                }
+              ],
+              [
+                {
+                  "text": "Nu se aplică"
+                }
+              ],
+              [
+                {
+                  "text": "Încheiată la 30 septembrie 2026"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "România nu are cotă de TVA 0%. Cota zero nu există în lege. Operațiunile fără TVA sunt fie scutite, fie cu taxare inversă, fie în afara sferei TVA. Fiecare caz are articolul lui în lege și regula lui de facturare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum se calculează TVA-ul?",
+      "id": "cum-se-calculeaza-tva-ul-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "TVA se adaugă la prețul fără TVA sau se scoate din prețul cu TVA, după cotă. Rotunjirea se face la leu sau la ban, la fel pe tot decontul. Pentru orice sumă, folosește "
+            },
+            {
+              "text": "calculatorul TVA 2026",
+              "href": "/calculator-tva/"
+            },
+            {
+              "text": ", care arată baza, TVA și totalul."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Termenul de plată a TVA",
+      "id": "termenul-de-plata-a-tva-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "TVA se plătește la stat potrivit perioadei fiscale a firmei, lunar sau trimestrial. Plata urmează depunerea decontului de TVA, formularul D300. Firmele cu perioadă lunară depun și plătesc în fiecare lună. Firmele cu perioadă trimestrială depun și plătesc la fiecare trimestru."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Firmele care aplică sistemul TVA la încasare plătesc TVA abia când încasează facturile, nu când le emit. Regula schimbă momentul plății, nu suma. Pentru detalii despre sistem, vezi "
+            },
+            {
+              "text": "TVA la încasare și plafonul de 5.000.000 de lei",
+              "href": "/tva-la-incasare/"
+            },
+            {
+              "text": ". Pentru decont și termene, vezi "
+            },
+            {
+              "text": "decontul de TVA și e-TVA",
+              "href": "/decont-tva/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente despre TVA",
+      "id": "intrebari-frecvente-despre-tva-7",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce înseamnă TVA?",
+          "parts": [
+            [
+              {
+                "text": "Ce este TVA: taxa pe valoarea adăugată. Ea se adaugă la prețul bunurilor și serviciilor și se plătește la stat de firmele plătitoare."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cine suportă TVA-ul?",
+          "parts": [
+            [
+              {
+                "text": "Consumatorul final suportă TVA-ul, pentru că el plătește prețul cu TVA inclus. Firmele colectează taxa și o virează la stat, după ce scad TVA deductibilă."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Care sunt cotele de TVA în 2026?",
+          "parts": [
+            [
+              {
+                "text": "Cotele în vigoare sunt 21% cota standard și 11% cota redusă. Cota de 9% pentru locuințe s-a încheiat la 30 septembrie 2026."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce produse și servicii au TVA de 11%?",
+          "parts": [
+            [
+              {
+                "text": "Cota de 11% se aplică la alimente, medicamente, cărți și cazare, printre altele. Lista exactă este cea din Codul fiscal, cu excepțiile trecute în lege."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se calculează TVA-ul?",
+          "parts": [
+            [
+              {
+                "text": "TVA se adaugă la prețul fără TVA sau se scoate din prețul cu TVA, după cotă. Calculezi baza, TVA și totalul cu calculatorul TVA 2026."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Când se plătește TVA la stat?",
+          "parts": [
+            [
+              {
+                "text": "TVA se plătește la stat potrivit perioadei fiscale a firmei, lunar sau trimestrial. Termenul de plată urmează depunerea decontului de TVA."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-8",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator TVA 2026: adaugă sau scoate TVA 21% și 11%",
+                "href": "/calculator-tva/"
+              }
+            ],
+            [
+              {
+                "text": "TVA la încasare 2026: cine aplică și cum funcționează",
+                "href": "/tva-la-incasare/"
+              }
+            ],
+            [
+              {
+                "text": "Plafon TVA 2026: 395.000 de lei, când devii plătitor de TVA",
+                "href": "/plafon-inregistrare-tva/"
+              }
+            ],
+            [
+              {
+                "text": "Codul fiscal 2026: salarii și TVA, articolele care contează",
+                "href": "/codul-fiscal/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-9",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015"
+              }
+            ],
+            [
+              {
+                "text": "Legea nr. 141/2025"
+              }
+            ],
+            [
+              {
+                "text": "Legea nr. 199/2026"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, anaf.ro"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

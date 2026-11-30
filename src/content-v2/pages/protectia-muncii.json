@@ -1,0 +1,375 @@
+{
+  "id": 530,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "protectia-muncii",
+  "path": "/protectia-muncii",
+  "title": "Protecția muncii 2026: Legea 319/2006, pe scurt",
+  "h1": "Protecția muncii 2026: Legea 319/2006, pe scurt",
+  "seoTitle": "Protecția muncii 2026: Legea 319/2006, pe scurt",
+  "seoDescription": "Protecția muncii: ce spune Legea 319/2006, ce trebuie să facă angajatorul și lucrătorul, instruirea, raportarea accidentelor și sancțiunile.",
+  "categories": [
+    "Salariu"
+  ],
+  "date": "2026-11-26",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Protecția muncii înseamnă măsurile prin care angajatorul ferește lucrătorii de accidente și de boli profesionale. Legea care le stabilește este Legea nr. 319/2006, legea securității și sănătății în muncă.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Protecția muncii înseamnă măsurile prin care angajatorul ferește lucrătorii de accidente și de boli profesionale. Legea care le stabilește este Legea nr. 319/2006, legea securității și sănătății în muncă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este protecția muncii",
+      "id": "ce-este-protectia-muncii-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Legea 319 din 2006 stabilește reguli pentru prevenirea riscurilor profesionale, pentru protecția sănătății și pentru securitatea lucrătorilor. Scopul legii este să prevină accidentele de muncă și bolile profesionale."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Legea se aplică în toate sectoarele de activitate, public și privat. Ea se aplică angajatorilor, lucrătorilor și reprezentanților lucrătorilor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cine este lucrător și cine este angajator",
+      "id": "cine-este-lucrator-si-cine-este-angajator-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Lucrător este persoana angajată de un angajator, potrivit legii. În lege intră și studenții, elevii în stagiu de practică și ucenicii. Angajator este persoana fizică sau juridică ce are lucrători în raporturi de muncă și răspunde de întreprindere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce trebuie să facă angajatorul",
+      "id": "ce-trebuie-sa-faca-angajatorul-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Angajatorul asigură securitatea și sănătatea lucrătorilor în toate aspectele legate de muncă. Răspunderea lui rămâne chiar dacă apelează la servicii externe de prevenire și protecție."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Evaluarea riscurilor la fiecare loc de muncă, la alegerea echipamentelor și a substanțelor folosite."
+              }
+            ],
+            [
+              {
+                "text": "Informarea și instruirea lucrătorilor, înainte să înceapă munca și la fiecare schimbare de risc."
+              }
+            ],
+            [
+              {
+                "text": "Echipamentul individual de protecție, gratuit, acolo unde protecția colectivă nu ajunge."
+              }
+            ],
+            [
+              {
+                "text": "Primul ajutor, stingerea incendiilor și evacuarea, cu oameni desemnați și instruiți."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pentru firmele mici, legea dă o variantă simplă. În microîntreprinderi și în întreprinderi mici fără riscuri deosebite, angajatorul își poate asuma atribuțiile de protecție și prevenire, dacă are capacitatea necesară în domeniu."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Lucrătorul desemnat și serviciile externe"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Angajatorul desemnează unul sau mai mulți lucrători pentru protecția și prevenirea riscurilor. Dacă firma nu are personal competent, apelează la servicii externe, firme abilitate să presteze servicii de protecție și prevenire. În firmele mari funcționează și comisia de securitate și sănătate în muncă, care discută măsurile de protecție împreună cu angajatorul."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce trebuie să facă lucrătorul",
+      "id": "ce-trebuie-sa-faca-lucratorul-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Lucrătorul își desfășoară activitatea potrivit pregătirii și instruirii primite și instrucțiunilor angajatorului. Muncește așa încât să nu se expună la pericol nici pe el, nici pe colegi."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Folosești corect echipamentele de muncă și echipamentul individual de protecție."
+              }
+            ],
+            [
+              {
+                "text": "Participi la instruirea de securitate și sănătate în muncă și aplici ce ai învățat."
+              }
+            ],
+            [
+              {
+                "text": "Orice eveniment se comunică de îndată angajatorului, de conducătorul locului de muncă sau de oricine știe de el."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Instruirea lucrătorilor",
+      "id": "instruirea-lucratorilor-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Angajatorul asigură fiecărui lucrător o instruire suficientă și adecvată în securitate și sănătate în muncă. Instruirea este parte din programul de muncă și nu costă lucrătorul."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Accidentul de muncă și raportarea lui",
+      "id": "accidentul-de-munca-si-raportarea-lui-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Accident de muncă este vătămarea violentă a organismului sau intoxicația acută profesională, în timpul procesului de muncă, care dă incapacitate temporară de muncă de cel puțin 3 zile calendaristice, invaliditate sau deces."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Orice eveniment se comunică de îndată angajatorului. Angajatorul comunică evenimentele, de îndată, inspectoratelor teritoriale de muncă."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Boala profesională este afecțiunea care apare din exercitarea meseriei, din agenți nocivi sau din suprasolicitarea organismului."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sancțiuni",
+      "id": "sanctiuni-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Faptele angajatorilor care încalcă legea sunt contravenții. Legea prevede amenzi pentru ele."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-8",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce este protecția muncii?",
+          "parts": [
+            [
+              {
+                "text": "Protecția muncii este ansamblul de măsuri prin care angajatorul previne accidentele de muncă și bolile profesionale. Legea care o reglementează este Legea nr. 319/2006, legea securității și sănătății în muncă."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cui se aplică Legea 319/2006?",
+          "parts": [
+            [
+              {
+                "text": "Legea se aplică în toate sectoarele de activitate, public și privat. Ea se aplică angajatorilor, lucrătorilor și reprezentanților lucrătorilor."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce trebuie să facă angajatorul pentru protecția muncii?",
+          "parts": [
+            [
+              {
+                "text": "Angajatorul evaluează riscurile, informează și instruiește lucrătorii, dă echipament individual de protecție și organizează primul ajutor și evacuarea. Răspunderea lui rămâne chiar dacă apelează la servicii externe."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Plătește lucrătorul pentru echipamentul de protecție?",
+          "parts": [
+            [
+              {
+                "text": "Nu. Măsurile de securitate și sănătate în muncă nu aduc obligații financiare pentru lucrători."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce faci dacă se produce un accident de muncă?",
+          "parts": [
+            [
+              {
+                "text": "Anunți de îndată conducătorul locului de muncă sau angajatorul. Angajatorul comunică evenimentul, de îndată, inspectoratului teritorial de muncă."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce este un accident de muncă?",
+          "parts": [
+            [
+              {
+                "text": "Accident de muncă este vătămarea violentă a organismului sau intoxicația acută profesională, în timpul muncii, care dă incapacitate de cel puțin 3 zile calendaristice, invaliditate sau deces."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Are nevoie o firmă mică de responsabil SSM?",
+          "parts": [
+            [
+              {
+                "text": "În microîntreprinderi și în întreprinderi mici fără riscuri deosebite, angajatorul își poate asuma atribuțiile de protecție și prevenire, dacă are capacitatea necesară. Dacă nu are personal competent, apelează la servicii externe."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-9",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "REGES-Online 2026: registrul salariaților",
+                "href": "/reges-online/"
+              }
+            ],
+            [
+              {
+                "text": "Concediu medical 2026: calcul indemnizație și procente",
+                "href": "/concediu-medical/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator vechime în muncă 2026",
+                "href": "/calculator-vechime/"
+              }
+            ],
+            [
+              {
+                "text": "Salariu part-time 2026: cum se calculează taxele și netul",
+                "href": "/part-time/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-10",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Legea nr. 319/2006 a securității și sănătății în muncă"
+              }
+            ],
+            [
+              {
+                "text": "HG nr. 1425/2006, normele metodologice de aplicare"
+              }
+            ],
+            [
+              {
+                "text": "Ministerul Muncii, mmuncii.ro"
+              }
+            ],
+            [
+              {
+                "text": "Inspecția Muncii, inspectiamuncii.ro"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

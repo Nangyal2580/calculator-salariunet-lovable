@@ -1,0 +1,708 @@
+{
+  "id": 137,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "declaratia-unica",
+  "path": "/declaratia-unica",
+  "title": "Declarația Unică 2026: cine depune și când",
+  "h1": "Declarația Unică 2026: cine depune și când",
+  "seoTitle": "Declarația Unică 2026: cine depune și când",
+  "seoDescription": "Declarația Unică 2026: afli cine depune, ce venituri se declară, cum se completează online și care este termenul de depunere.",
+  "categories": [
+    "Salariu"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Formularul 212 (D212) adună într-un singur document veniturile unei persoane fizice din afara salariului: activități independente, chirii, dividende, drepturi de autor și alte venituri. Pe baza lui, ANAF stabilește impozitul și contribuțiile datorate.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Formularul 212 (D212) adună într-un singur document veniturile unei persoane fizice din afara salariului: activități independente, chirii, dividende, drepturi de autor și alte venituri. Pe baza lui, ANAF stabilește impozitul și contribuțiile datorate."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pagina arată cine depune formularul, ce venituri se declară, capitolele formularului și termenul de depunere. Dacă ai venituri din mai multe surse, citește capitolele în ordine: fiecare categorie are reguli proprii de calcul."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cine depune Declarația Unică",
+      "id": "cine-depune-declaratia-unica-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Depun formularul persoanele fizice cu venituri din activități independente, din chirii, din dividende, din drepturi de autor, din transferul titlurilor de valoare și din alte surse prevăzute de Codul fiscal. Depun și persoanele care estimează venituri din aceste categorii în anul în curs."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Nu depui formularul dacă ai venit din salariu de la un singur angajator. Salariul se impozitează la sursă, prin angajator, și nu intră în formularul 212. Dacă nu ai niciun venit în afara salariului, nu depui formularul."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce venituri se declară",
+      "id": "ce-venituri-se-declara-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Veniturile din activități independente se declară la valoarea netă: venit brut minus cheltuieli deductibile. PFA, adică persoana fizică autorizată, declară venitul net din evidența contabilă la ANAF, în Declarația 212. PFA la normă declară norma de venit publicată de direcția fiscală. Pentru calculul taxelor, folosește "
+            },
+            {
+              "text": "calculatorul PFA",
+              "href": "/calculator-pfa/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Veniturile din chirii se declară la valoarea netă: venitul brut minus o cotă forfetară de cheltuieli de 20%. Contractul de închiriere se înregistrează separat la ANAF, cu formularul 168 (C168), în 30 de zile de la semnare. Veniturile din dividende se declară la valoarea brută, iar impozitul de 16% se reține la sursă de plătitor. Veniturile din criptomonede (crypto) se declară tot aici, la categoria alte venituri. TVA nu se declară în formularul 212: veniturile din chirii și din închirieri se declară la valoarea netă, fără TVA. Pentru dividende, folosește "
+            },
+            {
+              "text": "calculatorul de dividende",
+              "href": "/calculator-dividende/"
+            },
+            {
+              "text": ". Veniturile din drepturi de autor se declară la valoarea netă, după cota forfetară de cheltuieli din lege."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Veniturile din transferul titlurilor de valoare și din alte surse se declară după regulile fiecărei categorii. Dacă o categorie nu apare în formular, verifică lista din instrucțiunile de completare ale ANAF."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "CAS se datorează la nivelul a 12 salarii minime brute, adică 48.600 de lei, sau la nivelul a 24 de salarii minime brute, adică 97.200 de lei. CAS este 25% din nivelul ales: 12.150 de lei sau 24.300 de lei. CASS se datorează pe tranșe, după venitul total: 2.430 de lei până la 24.300 de lei venit, 4.860 de lei până la 48.600 de lei și 9.720 de lei până la 97.200 de lei. Peste 97.200 de lei, CASS rămâne 9.720 de lei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Capitolele formularului",
+      "id": "capitolele-formularului-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Formularul are două capitole de venituri și capitole de contribuții. Capitolul venituri realizate arată ce ai încasat în anul anterior. Capitolul venituri estimate arată ce aștepți în anul în curs. Pe baza estimărilor se stabilesc plățile anticipate."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": " wp:table "
+            },
+            {
+              "text": "Capitol din Declarația Unică"
+            },
+            {
+              "text": "Ce conține"
+            },
+            {
+              "text": "La ce folosește"
+            },
+            {
+              "text": "Venituri realizate"
+            },
+            {
+              "text": "Ce ai încasat în anul anterior"
+            },
+            {
+              "text": "Baza pentru impozit și contribuții"
+            },
+            {
+              "text": "Venituri estimate"
+            },
+            {
+              "text": "Ce aștepți în anul în curs"
+            },
+            {
+              "text": "Baza pentru plăți anticipate"
+            },
+            {
+              "text": "CAS"
+            },
+            {
+              "text": "Contribuția de pensii, 25%"
+            },
+            {
+              "text": "Pe plafoanele de 48.600 sau 97.200 lei"
+            },
+            {
+              "text": "CASS"
+            },
+            {
+              "text": "Contribuția de sănătate, 10%"
+            },
+            {
+              "text": "Pe tranșele de 2.430, 4.860 sau 9.720 lei"
+            },
+            {
+              "text": " /wp:table "
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Capitol din Declarația Unică"
+                }
+              ],
+              [
+                {
+                  "text": "Ce conține"
+                }
+              ],
+              [
+                {
+                  "text": "La ce folosește"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Venituri realizate"
+                }
+              ],
+              [
+                {
+                  "text": "Ce ai încasat în anul anterior"
+                }
+              ],
+              [
+                {
+                  "text": "Baza pentru impozit și contribuții"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Venituri estimate"
+                }
+              ],
+              [
+                {
+                  "text": "Ce aștepți în anul în curs"
+                }
+              ],
+              [
+                {
+                  "text": "Baza pentru plăți anticipate"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "CAS"
+                }
+              ],
+              [
+                {
+                  "text": "Contribuția de pensii, 25%"
+                }
+              ],
+              [
+                {
+                  "text": "Pe plafoanele de 48.600 sau 97.200 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "CASS"
+                }
+              ],
+              [
+                {
+                  "text": "Contribuția de sănătate, 10%"
+                }
+              ],
+              [
+                {
+                  "text": "Pe tranșele de 2.430, 4.860 sau 9.720 lei"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Declarația Unică: capitolul venituri realizate"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Capitolul venituri realizate se completează pe categorii de venit. Treci fiecare categorie separat, cu venitul brut și cheltuielile deductibile. Venitul net pe fiecare categorie intră în venitul total al anului."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verifică sumele cu documentele tale: contracte, facturi, extrase și decizii de impunere. O sumă trecută greșit într-o categorie schimbă impozitul și contribuțiile pentru tot anul."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum se completează online",
+      "id": "cum-se-completeaza-online-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Completezi formularul în SPV, Spațiul Privat Virtual al ANAF. Intri cu certificat digital sau cu utilizator și parolă, alegi formularul 212 și completezi capitolele în ordine. Formularul 212 se mai scrie D212. Formularul 212 se descarcă în format PDF de pe site-ul ANAF. Declarația 212 se depune în fiecare an, pentru anul anterior, după modelul de pe site-ul ANAF, până la termenul de depunere din lege. Sistemul preia o parte din date în formularul precompletat: verifică fiecare sumă înainte de trimitere."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Formularul precompletat arată veniturile pe care ANAF le cunoaște din declarațiile plătitorilor. Dacă o sumă lipsește sau este greșită, o corectezi în formular. Trimiterea se confirmă cu recipisa din SPV. Păstrează recipisa: ea dovedește depunerea la termen."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Descarci formularul în format PDF de pe site-ul ANAF, din secțiunea de formulare. Versiunea PDF servește la completarea offline, dar depunerea se face online, prin SPV. Certificat digital ANAF și formularul 150\nCertificatul digital calificat este semnătura ta electronică pentru SPV. Logarea (login) în SPV se face cu certificatul digital sau cu utilizator și parolă. Cu certificatul te autentifici în SPV și semnezi declarațiile. Obținerea certificatului digital calificat se face la un furnizor acreditat. După ce îl ai, îl înregistrezi pe portalul ANAF, în modulul Declarații electronice, la Înregistrare certificate calificate. Tot acolo se face și înrolarea în SPV.\nFormularul 150, numit de mulți Declarația 150, se mai scrie D150. Formularul 150 se completează și se transmite pe site-ul ANAF, prin modulul de înregistrare a certificatelor calificate. Dacă îl semnezi electronic cu certificatul calificat, se transmite online. Dacă nu îl semnezi electronic, îl depui la sediul oricărui organ fiscal. Formularul 150 este cererea prin care folosești un certificat digital calificat ca să depui declarații online. Completezi formularul 150 cu datele tale și atașezi documentul de confirmare, semnat de tine și de furnizorul certificatului. La înregistrare ai nevoie de actele necesare, pe care le prezinți la ANAF: actul de identitate și documentul care arată calitatea ta de reprezentant sau împuternicirea pentru semnătura electronică, după caz. Instituțiile publice verifică actele tale prin sistemul PatrimVen, după ce se înrolează în el cu o cerere.\nDreptul de folosire se confirmă prin e-mail, în 4-7 zile lucrătoare de la depunerea actelor. Când certificatul digital calificat expiră, reînnoiești semnătura electronică la furnizor, cu actualizarea datelor. Certificatele digitale se înregistrează din nou pe portalul ANAF, în modulul Declarații electronice. Dacă pierzi certificatul sau nu îl mai folosești, trimiți cererea de revocare a dreptului de utilizare a serviciului Depunere declarații online, adică formularul 151, care se poate depune online, prin modulul Revocare online, cu formularele 151 și 153. Tot în SPV, Spațiul Privat Virtual, găsești dosarul fiscal, cu formularele depuse și recipisele primite."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă nu ai cont SPV, îți faci unul pe site-ul ANAF, cu datele de identificare. Contul îți dă acces la toate formularele și la recipisele de depunere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Certificat digital ANAF: obținere, înrolare și reînnoire",
+      "id": "certificat-digital-anaf-obtinere-inrolare-si-reinnoire-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Contul SPV al unei firme se deschide cu certificat digital calificat. Fără el, nu depui declarații online pentru firmă. Contul pe persoană fizică merge și cu utilizator și parolă."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Cum obții certificatul"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Certificatul digital calificat se obține de la un furnizor acreditat de servicii de certificare. Spune-i furnizorului că vrei să folosești certificatul în relația cu ANAF. Furnizorul îți dă certificatul și documentul de confirmare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Documentul de confirmare dovedește că certificatul este al tău. Îl semnezi tu, iar furnizorul îl contrasemnează. Cu un singur certificat semnezi declarații pentru mai mulți contribuabili, dacă ai împuternicirea lor."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Certificatul are valabilitate limitată. Notează-ți data expirării și reînnoiește-l înainte să expire. După expirare, nu mai poți depune declarații online cu el."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Cum înrolezi certificatul digital în SPV"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Înrolarea înseamnă înregistrarea certificatului la ANAF, pentru contul SPV al firmei. Faci înrolarea separat, pentru fiecare CUI sau CIF."
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "parts": [
+            [
+              {
+                "text": "Trimiți documentul de confirmare la ANAF, prin modulul de înregistrare a certificatelor calificate din portalul ANAF."
+              }
+            ],
+            [
+              {
+                "text": "Completezi datele contribuabilului: CUI, denumire și adresă. Pe ecran apare formularul 150, cererea pentru utilizarea unui certificat digital calificat. Formularul 150 este cererea prin care ANAF îți dă dreptul să depui declarații online cu certificatul tău."
+              }
+            ],
+            [
+              {
+                "text": "Listezi formularul 150, îl semnezi și îl ștampilezi. Adaugi actul de identitate al titularului certificatului și dovada calității de reprezentant legal sau împuternicirea autentificată la notar, când titularul nu este reprezentant legal."
+              }
+            ],
+            [
+              {
+                "text": "Prezinți documentele la orice unitate fiscală. Confirmarea dreptului de utilizare vine pe email, de regulă în 4-7 zile lucrătoare de la depunerea documentelor."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Cum reînnoiești certificatul digital ANAF"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Reînnoirea certificatului digital se face la furnizorul care l-a emis, înainte de expirare. După reînnoire, înrolezi certificatul nou în SPV, cu un document de confirmare nou. ANAF confirmă înrolarea pe email."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă ai lăsat certificatul să expire, reînnoirea nu mai merge. Iei un certificat nou și îl înrolezi de la capăt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Formularul 150 și semnătura electronică Formularul 150 este cererea pentru utilizarea unui certificat calificat. Cu el îți înregistrezi certificatul digital la ANAF, ca să depui declarații online. Înregistrarea semnăturii electronice la ANAF se face cu formularul 150, pe site-ul ANAF, cu datele tale și datele certificatului. Certificatul digital trebuie să fie valabil. Înainte să expire, faci reînnoirea lui la furnizor și înrolezi certificatul nou în SPV, cu un document de confirmare nou. Cererile 150 se depun online, prin mijloace electronice de transmitere la distanță. Semnătura electronică calificată semnează declarațiile depuse online. Termenul de depunere și plata",
+      "id": "formularul-150-si-semnatura-electronica-formularul-150-este-cerer-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Termenul de depunere pentru veniturile din 2026 este 25 mai 2027. Declarația Unică pentru 2026 se depune până pe 25 mai 2027, iar sumele datorate se plătesc până la aceeași dată."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Plata impozitului și a contribuțiilor se face până la termenul de depunere. Plătești prin SPV, cu cardul, sau prin ordin de plată, cu datele din decizia de impunere. Dacă depui rectificativa după termen, plătești diferențele cu dobânzi și penalități de întârziere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Declarația 100 Declarația 100 este declarația privind obligațiile de plată la bugetul de stat și se depune la ANAF până pe 25 ale lunii următoare perioadei de raportare. Declarația Unică 212 este altă declarație: ea adună veniturile unei persoane fizice din afara salariului. Greșeli frecvente",
+      "id": "declaratia-100-declaratia-100-este-declaratia-privind-obligatiile-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Cele patru greșeli de mai jos apar în fiecare an la completarea formularului. Verifică fiecare punct înainte de trimitere."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Veniturile estimate trecute cu zero, deși ai încasat în anul în curs. Estimarea zero duce la plăți anticipate zero și la diferențe mari la regularizare."
+              }
+            ],
+            [
+              {
+                "text": "CASS calculată la o singură tranșă, fără verificarea pragurilor de 24.300, 48.600 și 97.200 de lei. Verifică venitul total înainte de alegerea tranșei."
+              }
+            ],
+            [
+              {
+                "text": "Dividendele declarate la valoarea netă, deși impozitul se reține la sursă din brut. Treci valoarea brută a dividendelor."
+              }
+            ],
+            [
+              {
+                "text": "Formularul trimis fără recipisă. Fără recipisa din SPV, depunerea nu este dovedită."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-8",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Am venit din salariu de la un singur angajator. Depun formularul 212?",
+          "parts": [
+            [
+              {
+                "text": "Nu. Salariul se impozitează la sursă, prin angajator. Formularul 212 este pentru venituri din activități independente, chirii, dividende și alte categorii din lege."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Unde se depune formularul 212?",
+          "parts": [
+            [
+              {
+                "text": "Formularul se depune online, în SPV, Spațiul Privat Virtual al ANAF. Acolo completezi veniturile realizate și cele estimate, iar sistemul calculează sumele datorate."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce este capitolul de venituri estimate?",
+          "parts": [
+            [
+              {
+                "text": "Capitolul de venituri estimate arată veniturile pe care le aștepți în anul în curs. Pe baza lor se stabilesc plățile anticipate de impozit și contribuții."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum rectifici formularul 212?",
+          "parts": [
+            [
+              {
+                "text": "Rectifici formularul prin depunerea unei declarații rectificative. Rectificarea se face când descoperi o eroare la venituri sau la contribuții."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se plătește CASS prin formularul 212?",
+          "parts": [
+            [
+              {
+                "text": "CASS se plătește pe tranșele din lege, după venitul total declarat: 2.430 de lei, 4.860 de lei sau 9.720 de lei. Suma exactă se calculează din veniturile din formular."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce riști dacă nu depui formularul la termen?",
+          "parts": [
+            [
+              {
+                "text": "Nedepunerea atrage dobânzi și penalități de întârziere, potrivit Codului de procedură fiscală. Depune formularul și după termen, pentru că sumele cresc cu timpul."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce este D212 ANAF?",
+          "parts": [
+            [
+              {
+                "text": "D212 ANAF este formularul 212 al Declarației Unice, cunoscut și ca ANAF 212. Formularul 212 ANAF se descarcă în format PDF de pe site-ul ANAF, din secțiunea de formulare, și se depune online, în SPV."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce este formularul 150 ANAF?",
+          "parts": [
+            [
+              {
+                "text": "Formularul 150 este cererea pentru utilizarea unui certificat digital calificat. Se completează și se transmite electronic, pe portalul ANAF, prin serviciul Depunere declarații online, cu semnătura electronică calificată. La unitatea fiscală depui cererea numai dacă nu o semnezi electronic, cu actul de identitate și dovada calității de reprezentant."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum reînnoiești certificatul digital ANAF?",
+          "parts": [
+            [
+              {
+                "text": "Reînnoiești certificatul la furnizorul care l-a emis, înainte să expire. După reînnoire, înrolezi certificatul nou în SPV, cu un document de confirmare nou. ANAF confirmă înrolarea pe email."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cât durează înrolarea certificatului la ANAF?",
+          "parts": [
+            [
+              {
+                "text": "Confirmarea dreptului de utilizare vine pe email, de regulă în 4-7 zile lucrătoare de la depunerea documentelor la unitatea fiscală."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-9",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator PFA 2026: CAS, CASS și impozit 10%",
+                "href": "/calculator-pfa/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator dividende 2026: impozit 16% și CASS",
+                "href": "/calculator-dividende/"
+              }
+            ],
+            [
+              {
+                "text": "PFA vs SRL 2026: ce alegi și de ce",
+                "href": "/pfa-vs-srl/"
+              }
+            ],
+            [
+              {
+                "text": "Micro vs impozit pe profit 2026",
+                "href": "/micro-vs-impozit-pe-profit/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-10",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015"
+              }
+            ],
+            [
+              {
+                "text": "Codul de procedură fiscală, Legea nr. 207/2015"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, anaf.ro"
+              }
+            ],
+            [
+              {
+                "text": "Ordinul președintelui ANAF privind formularul 212"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, Instrucțiuni de utilizare a serviciului de depunere a declarațiilor on-line"
+              }
+            ],
+            [
+              {
+                "text": "OPANAF nr. 2213/2025 privind formularul 150"
+              }
+            ],
+            [
+              {
+                "text": "Legea nr. 455/2001 privind semnătura electronică"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

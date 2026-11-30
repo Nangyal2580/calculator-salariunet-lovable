@@ -1,0 +1,807 @@
+{
+  "id": 124,
+  "kind": "guide",
+  "status": "draft",
+  "slug": "concediu-medical",
+  "path": "/concediu-medical",
+  "title": "Concediu medical 2026: calcul indemnizație și procente",
+  "h1": "Concediu medical 2026: calcul indemnizație și procente",
+  "seoTitle": "Concediu medical 2026: calcul indemnizație, 75% / 55% | Ghid",
+  "seoDescription": "Concediu medical 2026: cum se calculează indemnizația, codurile 01–15, stagiul de cotizare, cine plătește și cât primești în mână.",
+  "categories": [
+    "Salariu"
+  ],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Concediul medical îți plătește o indemnizație când nu poți lucra din motive de sănătate. Procentul indemnizației depinde de codul de boală și de durata concediului. Pagina arată baza de calcul, codurile 01–15 cu procente, stagiul de cotizare și cine plătește.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Concediul medical îți plătește o indemnizație când nu poți lucra din motive de sănătate. Procentul indemnizației depinde de codul de boală și de durata concediului. Pagina arată baza de calcul, codurile 01–15 cu procente, stagiul de cotizare și cine plătește."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Din 2026, două reguli s-au schimbat pentru boala obișnuită: prima zi de concediu nu se mai plătește, iar procentul depinde de durata episodului. Regulile din 2026 sunt mai jos, cu un exemplu de calcul."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este concediul medical?",
+      "id": "ce-este-concediul-medical-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Un concediu medical este perioada în care lipsești de la muncă din motive de sănătate și primești o indemnizație în locul salariului. Dreptul este reglementat de OUG 158/2005. Certificatul de concediu medical îl eliberează medicul de familie, medicul specialist din ambulatoriu sau medicul din spital."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Certificatul arată codul de indemnizație, codul de diagnostic și numărul de zile. Pe baza lui, angajatorul calculează indemnizația și o plătește odată cu lichidarea drepturilor salariale. Certificatul se depune la angajator până pe data de 5 a lunii următoare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum se calculează indemnizația de concediu medical",
+      "id": "cum-se-calculeaza-indemnizatia-de-concediu-medical-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Indemnizația pornește de la baza de calcul lunară: media veniturilor brute din ultimele 6 luni anterioare lunii în care începe concediul. Media zilnică se obține împărțind suma bruturilor din ultimele 6 luni la numărul zilelor de stagiu din aceeași perioadă. Indemnizația zilnică este media zilnică înmulțită cu procentul codului de indemnizație."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "De la 1 iulie 2026, dacă episodul de boală trece un prag de durată, procentul se recalculează pentru toată perioada, retroactiv (OUG 89/2025, art. 17 alin. 12). Un episod de 10 zile care continuă până la 16 zile se plătește integral cu 75%."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Concediu medical: baza de calcul, media veniturilor brute pe 6 luni"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Baza de calcul lunară nu poate depăși 12 salarii minime brute pe țară. La minimul de 4.325 de lei, plafonul este 51.900 de lei pe lună. Dacă brutul tău este peste plafon, baza de calcul se oprește la 51.900 de lei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Codurile de indemnizație 01–15 și procentele",
+      "id": "codurile-de-indemnizatie-0115-si-procentele-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Fiecare certificat poartă un cod de indemnizație. Codul arată motivul concediului și stabilește procentul. Tabelul de mai jos cuprinde codurile 01–15 cu procentul fiecăruia."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Cod"
+                }
+              ],
+              [
+                {
+                  "text": "Tip de concediu medical"
+                }
+              ],
+              [
+                {
+                  "text": "Procent din baza de calcul"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "01"
+                }
+              ],
+              [
+                {
+                  "text": "Boală obișnuită"
+                }
+              ],
+              [
+                {
+                  "text": "55% până la 7 zile, 65% între 8 și 14 zile, 75% de la 15 zile"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "02"
+                }
+              ],
+              [
+                {
+                  "text": "Accident în timpul deplasării la și de la locul de muncă"
+                }
+              ],
+              [
+                {
+                  "text": "80%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "03"
+                }
+              ],
+              [
+                {
+                  "text": "Accident de muncă"
+                }
+              ],
+              [
+                {
+                  "text": "80%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "04"
+                }
+              ],
+              [
+                {
+                  "text": "Boală profesională"
+                }
+              ],
+              [
+                {
+                  "text": "80%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "05"
+                }
+              ],
+              [
+                {
+                  "text": "Boală infecto-contagioasă din grupa A"
+                }
+              ],
+              [
+                {
+                  "text": "100%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "06"
+                }
+              ],
+              [
+                {
+                  "text": "Urgență medico-chirurgicală"
+                }
+              ],
+              [
+                {
+                  "text": "100%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "07"
+                }
+              ],
+              [
+                {
+                  "text": "Carantină"
+                }
+              ],
+              [
+                {
+                  "text": "100%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "08"
+                }
+              ],
+              [
+                {
+                  "text": "Sarcină și lăuzie"
+                }
+              ],
+              [
+                {
+                  "text": "85%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "09"
+                }
+              ],
+              [
+                {
+                  "text": "Îngrijirea copilului bolnav"
+                }
+              ],
+              [
+                {
+                  "text": "85%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "10"
+                }
+              ],
+              [
+                {
+                  "text": "Reducerea cu 1/4 a duratei normale de lucru"
+                }
+              ],
+              [
+                {
+                  "text": "25%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "11"
+                }
+              ],
+              [
+                {
+                  "text": "Trecerea temporară la altă muncă"
+                }
+              ],
+              [
+                {
+                  "text": "25%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "12"
+                }
+              ],
+              [
+                {
+                  "text": "Tuberculoză"
+                }
+              ],
+              [
+                {
+                  "text": "100%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "13"
+                }
+              ],
+              [
+                {
+                  "text": "Unele boli cardiovasculare"
+                }
+              ],
+              [
+                {
+                  "text": "75%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "14"
+                }
+              ],
+              [
+                {
+                  "text": "Neoplazii sau SIDA"
+                }
+              ],
+              [
+                {
+                  "text": "100%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "15"
+                }
+              ],
+              [
+                {
+                  "text": "Risc maternal"
+                }
+              ],
+              [
+                {
+                  "text": "75%"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Procentul de 100% se aplică la urgențe, tuberculoză, boli din grupa A, neoplazii, SIDA și carantină. Bolile cardiovasculare se plătesc cu 75% fix. Accidentele de muncă și bolile profesionale se plătesc cu 80%, din bugetul FAAMBP, maximum 180 de zile într-un an calendaristic."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Sarcina și lăuzia se plătesc cu 85%, maximum 126 de zile calendaristice, din care cel puțin 42 de zile după naștere. Îngrijirea copilului bolnav se plătește tot cu 85%, maximum 45 de zile pe an pentru fiecare copil, până la 12 ani. Pentru copiii cu afecțiuni grave sau handicap, vârsta urcă la 18 ani."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Stagiul minim de cotizare: 6 luni în ultimele 12",
+      "id": "stagiul-minim-de-cotizare-6-luni-in-ultimele-12-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Ca să primești indemnizație, ai nevoie de un stagiu de cotizare de minimum 6 luni în ultimele 12 luni anterioare lunii în care începe concediul. Perioadele de pensie de invaliditate, studiile universitare de zi absolvite cu licență și concediul de acomodare se asimilează stagiului."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Stagiul nu este cerut la risc maternal, urgențe medico-chirurgicale, tuberculoză, SIDA, neoplazii, boli infecto-contagioase din grupa A și carantină. La aceste coduri primești indemnizația și fără cele 6 luni de cotizare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cine plătește indemnizația: firma, FNUASS sau FAAMBP",
+      "id": "cine-plateste-indemnizatia-firma-fnuass-sau-faambp-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "La boala obișnuită, prima zi a episodului nu se plătește. Regula se aplică la certificatele eliberate între 1 februarie 2026 și 31 decembrie 2027 (OUG 91/2025, aprobată prin Legea 64/2026) și se aplică o singură dată pe episod, nu la fiecare certificat. Angajatorul plătește zilele 2–6, iar de la ziua a 7-a plătește Fondul Național Unic de Asigurări Sociale de Sănătate (FNUASS)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Riscul maternal, sarcina și lăuzia și îngrijirea copilului bolnav se plătesc integral din FNUASS, din prima zi. Carantina se plătește tot din FNUASS și nu este afectată de regula primei zile neplătite. Accidentele de muncă și bolile profesionale se plătesc din bugetul asigurărilor pentru accidente de muncă și boli profesionale (FAAMBP). Dacă firma își încetează activitatea sau intră în insolvență, plata trece la casa teritorială de sănătate, din bugetul FNUASS."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Prima zi neplătită nu se aplică la maternitate, risc maternal, îngrijirea pacientului cu afecțiuni oncologice, programele naționale de sănătate și spitalizare. Excepțiile sunt în vigoare de la 1 iunie 2026 (Ordinul 506/1.030/2026, din 19 iunie 2026)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cât primești în mână: exemplu de calcul",
+      "id": "cat-primesti-in-mana-exemplu-de-calcul-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplu: ai un brut constant de 6.000 de lei pe lună în ultimele 6 luni și un concediu de 10 zile calendaristice, cod 01. Cele 10 zile calendaristice înseamnă 8 zile lucrătoare. Prima zi nu se plătește, deci rămân 7 zile plătite. Episodul are 10 zile, deci procentul este 65%."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Pas"
+                }
+              ],
+              [
+                {
+                  "text": "Calcul"
+                }
+              ],
+              [
+                {
+                  "text": "Sumă"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Baza de calcul lunară"
+                }
+              ],
+              [
+                {
+                  "text": "media brutului pe 6 luni"
+                }
+              ],
+              [
+                {
+                  "text": "6.000 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Baza zilnică"
+                }
+              ],
+              [
+                {
+                  "text": "6.000 / 22 zile lucrătoare"
+                }
+              ],
+              [
+                {
+                  "text": "272,73 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Indemnizație zilnică"
+                }
+              ],
+              [
+                {
+                  "text": "272,73 × 65%"
+                }
+              ],
+              [
+                {
+                  "text": "177,27 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Indemnizație brută"
+                }
+              ],
+              [
+                {
+                  "text": "177,27 × 7 zile plătite"
+                }
+              ],
+              [
+                {
+                  "text": "1.241 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "CASS 10% (cod 01)"
+                }
+              ],
+              [
+                {
+                  "text": "1.241 × 10%"
+                }
+              ],
+              [
+                {
+                  "text": "124 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Impozit 10%"
+                }
+              ],
+              [
+                {
+                  "text": "(1.241 − 124) × 10%"
+                }
+              ],
+              [
+                {
+                  "text": "112 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Net în mână"
+                }
+              ],
+              [
+                {
+                  "text": "1.241 − 124 − 112"
+                }
+              ],
+              [
+                {
+                  "text": "1.005 lei"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Din indemnizație nu se reține CAS. CASS de 10% se reține doar la codurile 01, 07 și 10. Impozitul pe venit este 10%. Verifici netul din salariu cu "
+            },
+            {
+              "text": "calculatorul de salariu net",
+              "href": "/calculator-salariu-net/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce acte îți trebuie pentru concediul medical",
+      "id": "ce-acte-iti-trebuie-pentru-concediul-medical-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Certificatul de concediu medical îl eliberează medicul, în ziua consultației. Pentru prelungire, ai nevoie de adeverința de salariat, în care angajatorul trece numărul de zile de concediu din ultimele 12 luni, de o copie a certificatului inițial și de biletul de trimitere de la medicul de familie. Certificatul se poate elibera retroactiv 24 de ore, doar pentru certificatele inițiale. Angajatorul înregistrează suspendarea contractului în "
+            },
+            {
+              "text": "REGES-Online",
+              "href": "/reges-online/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-8",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce este concediul medical?",
+          "parts": [
+            [
+              {
+                "text": "Concediul medical este perioada în care nu lucrezi din motive de sănătate, cu indemnizație plătită în locul salariului. El se acordă pe baza certificatului medical eliberat de medic."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se calculează indemnizația de concediu medical?",
+          "parts": [
+            [
+              {
+                "text": "Indemnizația se calculează din media veniturilor brute din ultimele 6 luni, înmulțită cu procentul codului de boală. Pentru boala obișnuită, procentul este 55% până la 7 zile, 65% între 8 și 14 zile și 75% de la 15 zile."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce sunt codurile de indemnizație?",
+          "parts": [
+            [
+              {
+                "text": "Codurile arată motivul concediului medical, de la boală obișnuită la accidente de muncă și boli profesionale. Fiecare cod are procentul lui de indemnizație, potrivit legii."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cât este stagiul minim de cotizare?",
+          "parts": [
+            [
+              {
+                "text": "Stagiul minim de cotizare este de 6 luni în ultimele 12 luni anterioare lunii în care începe concediul. Fără stagiu se acordă indemnizație la risc maternal, urgențe, tuberculoză, SIDA, neoplazii, boli din grupa A și carantină."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cine plătește indemnizația de concediu medical?",
+          "parts": [
+            [
+              {
+                "text": "Angajatorul plătește zilele 2–6, iar de la ziua a 7-a plătește FNUASS. Prima zi a episodului nu se plătește, pentru certificatele eliberate între 1 februarie 2026 și 31 decembrie 2027."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce acte îți trebuie pentru concediul medical?",
+          "parts": [
+            [
+              {
+                "text": "Îți trebuie certificatul de concediu medical eliberat de medic și, la prelungire, adeverința de salariat, o copie a certificatului inițial și biletul de trimitere de la medicul de familie. Certificatul se depune la angajator până pe data de 5 a lunii următoare."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pagini conexe",
+      "id": "pagini-conexe-9",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026 — brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Tichete de masă 2026: valoare, impozitare și cât rămâne net",
+                "href": "/tichete-de-masa/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator concediu de odihnă 2026: zile și bani",
+                "href": "/calculator-concediu-odihna/"
+              }
+            ],
+            [
+              {
+                "text": "REGES-Online 2026: registrul salariaților",
+                "href": "/reges-online/"
+              }
+            ],
+            [
+              {
+                "text": "Protecția muncii 2026: Legea 319/2006, pe scurt",
+                "href": "/protectia-muncii/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-10",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "OUG nr. 158/2005 privind concediile și indemnizațiile de asigurări sociale de sănătate"
+              }
+            ],
+            [
+              {
+                "text": "Legea nr. 141/2025 (procentele 55% / 65% / 75% pentru cod 01)"
+              }
+            ],
+            [
+              {
+                "text": "OUG nr. 91/2025, aprobată prin Legea nr. 64/2026 (prima zi neplătită)"
+              }
+            ],
+            [
+              {
+                "text": "OUG nr. 89/2025, art. 17 alin. (12) (recalcularea la trecerea pragurilor)"
+              }
+            ],
+            [
+              {
+                "text": "Legea nr. 346/2002 Accidente de muncă și boli profesionale."
+              }
+            ],
+            [
+              {
+                "text": "CNAS, cnas.ro"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

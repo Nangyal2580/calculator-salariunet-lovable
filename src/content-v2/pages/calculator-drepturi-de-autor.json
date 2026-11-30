@@ -1,0 +1,918 @@
+{
+  "id": 150,
+  "kind": "calculator",
+  "status": "draft",
+  "slug": "calculator-drepturi-de-autor",
+  "path": "/calculator-drepturi-de-autor",
+  "title": "Calculator drepturi de autor 2026",
+  "h1": "Calculator drepturi de autor 2026",
+  "seoTitle": "Calculator drepturi de autor 2026: venit net",
+  "seoDescription": "Calculator drepturi de autor 2026: afli cum se estimează venitul net din drepturi de autor, după cheltuieli forfetare și impozit.",
+  "categories": [],
+  "date": "2026-11-24",
+  "modified": "2026-11-25",
+  "author": "bilal",
+  "excerpt": "Introduceți venitul brut din drepturi de autor pe an și vedeți fiecare obligație pe el: impozitul de 10% pe venitul net (brut minus cota forfetară de cheltuieli de 40%, deci 6% din brut), CASS-ul în pragurile lui fixe și CAS-ul când venitul net anual ajunge la 12 salarii minime. Dacă sunteți salariat sau pensionar, CAS-ul și CASS-ul pe drepturile de autor nu se aplică deloc, iar instrumentul arată și asta.",
+  "fields": [
+    {
+      "label": "Venit brut din drepturi de autor pe an (lei)",
+      "hint": "Suma totală din contractele de cesiune a drepturilor de autor în anul respectiv, înainte de orice impozit sau contribuție. Adunați toate plățile din an, de la toți plătitorii.",
+      "value": "100000",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Statutul dvs. în anul respectiv",
+      "hint": "Salariații și pensionarii nu datorează CAS și CASS pe veniturile din drepturi de autor, oricât ar încasa. Alegeți statutul corect, pentru că schimbă tot rezultatul.",
+      "value": "Fără salariu și fără pensie",
+      "type": "select",
+      "options": [
+        "Fără salariu și fără pensie",
+        "Salariat",
+        "Pensionar"
+      ]
+    },
+    {
+      "label": "Alte venituri socotite pentru CASS pe an, după impozitul lor (lei)",
+      "hint": "Chirii, dividende după impozit, dobânzi și venituri similare. Împart aceleași praguri CASS cu drepturile de autor - lăsați 0 dacă nu aveți. Salariul nu contează aici.",
+      "value": "0",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Alte venituri nete care se cumulează pentru CAS pe an (lei)",
+      "hint": "Venit net din activități independente (PFA) și venit brut din contracte de activitate sportivă. Chiriile și dividendele nu contează pentru CAS - lăsați 0 dacă nu aveți.",
+      "value": "0",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Baza anuală CAS (lei)",
+      "hint": "",
+      "value": "48600",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Vreau să-mi rămână atât pe an (lei)",
+      "hint": "",
+      "value": "50000",
+      "type": "number",
+      "options": []
+    }
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Introduceți venitul brut din drepturi de autor pe an și vedeți fiecare obligație pe el: impozitul de 10% pe venitul net (brut minus cota forfetară de cheltuieli de 40%, deci 6% din brut), CASS-ul în pragurile lui fixe și CAS-ul când venitul net anual ajunge la 12 salarii minime. Dacă sunteți salariat sau pensionar, CAS-ul și CASS-ul pe drepturile de autor nu se aplică deloc, iar instrumentul arată și asta."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Gratuit pentru totdeauna: calcule nelimitate, fără înregistrare, fără limită orară, zilnică, săptămânală, lunară sau anuală."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "O persoană, un singur set de praguri: pragurile CASS și CAS se aplică per persoană, per an, pe venitul cumulat - nu per plată și nu per plătitor. Dacă sunteți și angajat, CAS-ul și CASS-ul de pe salariu sunt separate și nu schimbă aceste praguri."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Cheia culorilor - ce înseamnă culorile pragurilor"
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Baza CAS aleasă de dvs. (câmp editabil)"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "CAS-ul nu se calculează la venitul real. Baza este venitul ales de dvs., cel puțin 12 salarii minime (48.600 lei) când venitul net este între 12 și 24 de salarii minime, și cel puțin 24 de salarii minime (97.200 lei) de la 24 de salarii în sus. Instrumentul pornește de la minimul legal. Puteți scrie o bază mai mare dacă vreți un stagiu de cotizare mai mare la pensie. O bază mai mică decât minimul nu este acceptată și revine la minim."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "CAS se datorează la acest venit: 25% din baza de mai sus."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pragul dvs. CASS:"
+            },
+            {
+              "text": "Orange - second band · CASS 4,860 lei"
+            },
+            {
+              "text": "CAS: 12,150 lei (base 48,600 lei)"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Linie"
+                }
+              ],
+              [
+                {
+                  "text": "Cum se calculează"
+                }
+              ],
+              [
+                {
+                  "text": "Lei"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": []
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Important: doar impozitul de 10% este reținut întotdeauna de plătitor când vă plătește. CAS-ul și CASS-ul sunt reținute de un singur plătitor doar când venitul estimat ajunge la praguri și contractul prevede asta - altfel le declarați și le plătiți dvs. prin Declarația Unică pentru acel an. Puneți-le în buget: CASS-ul este o sumă fixă anuală, iar CAS-ul este 25% din baza pe care o alegeți, nu un procent din fiecare plată."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Calculator invers - ce brut îmi trebuie?",
+      "id": "calculator-invers-ce-brut-imi-trebuie-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Spuneți cât vreți să vă rămână în mână după impozit, CAS și CASS. Calculatorul ține cont de salturile contribuțiilor: lângă un prag, un brut puțin mai mare vă poate lăsa cu mai puțin, așa că verifică fiecare prag și returnează cel mai mic brut care atinge ținta. Folosește baza CAS minimă pentru fiecare prag și statutul și celelalte venituri curente din instrumentul principal."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Atenție la praguri: când venitul net trece de 48.600 lei, apare dintr-o dată un CAS de 12.150 lei. Cu 80.999 lei brut vă rămân 73.709 lei, iar cu 81.000 lei brut vă rămân 59.130 lei. Un leu brut suplimentar poate însemna 14.579 lei mai puțin în mână. Saltul CASS are aceeași formă: la 40.500 lei brut apare dintr-o dată CASS-ul de 2.430 lei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pragurile CASS și CAS pentru 2026",
+      "id": "pragurile-cass-si-cas-pentru-2026-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Ambele contribuții folosesc salariul minim în vigoare la 1 ianuarie 2026 (4.050 lei). Creșterea din iulie la 4.325 lei nu schimbă pragurile din 2026. CASS este 10% dintr-o bază fixă stabilită de prag - niciodată 10% din venitul real. CAS este 25% din baza pe care o alegeți, cel puțin minimul din tabel."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Venit socotit pentru CASS / an"
+                }
+              ],
+              [
+                {
+                  "text": "Bază"
+                }
+              ],
+              [
+                {
+                  "text": "CASS datorat"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Sub 24.300 lei"
+                }
+              ],
+              [
+                {
+                  "text": "-"
+                }
+              ],
+              [
+                {
+                  "text": "0 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "24,300 - 48,599 lei"
+                }
+              ],
+              [
+                {
+                  "text": "6 x 4,050"
+                }
+              ],
+              [
+                {
+                  "text": "2,430 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "48,600 - 97,199 lei"
+                }
+              ],
+              [
+                {
+                  "text": "12 x 4,050"
+                }
+              ],
+              [
+                {
+                  "text": "4,860 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "97.200 lei și peste"
+                }
+              ],
+              [
+                {
+                  "text": "24 x 4,050"
+                }
+              ],
+              [
+                {
+                  "text": "9,720 lei"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Venit net socotit pentru CAS / an"
+                }
+              ],
+              [
+                {
+                  "text": "Bază minimă"
+                }
+              ],
+              [
+                {
+                  "text": "CAS datorat"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Sub 48.600 lei"
+                }
+              ],
+              [
+                {
+                  "text": "-"
+                }
+              ],
+              [
+                {
+                  "text": "0 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "48,600 - 97,199 lei"
+                }
+              ],
+              [
+                {
+                  "text": "12 x 4,050"
+                }
+              ],
+              [
+                {
+                  "text": "12,150 lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "97.200 lei și peste"
+                }
+              ],
+              [
+                {
+                  "text": "24 x 4,050"
+                }
+              ],
+              [
+                {
+                  "text": "24,300 lei"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verificare: 100.000 lei brut, 60.000 lei net, impozit 6.000 lei, CASS 4.860 lei, CAS 12.150 lei (bază minimă 48.600 lei), vă rămân 76.990 lei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ultimele dvs. calcule",
+      "id": "ultimele-dvs-calcule-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Păstrate doar cât pagina este deschisă - nimic nu este stocat sau trimis nicăieri."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Niciun calcul încă în această vizită - modificați orice câmp și istoricul începe aici."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum folosiți acest calculator - ghid complet pas cu pas",
+      "id": "cum-folositi-acest-calculator-ghid-complet-pas-cu-pas-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tot ce conține instrumentul, ce face fiecare funcție, ce rezultat să așteptați și cum îl citiți. Urmați pașii în ordine prima dată. După aceea veți avea nevoie doar de pașii 1-3."
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "parts": [
+            [
+              {
+                "text": "Pasul 1 - Introduceți venitul brut anual din drepturi de autor."
+              },
+              {
+                "text": "Folosiți totalul din toate contractele de cesiune a drepturilor de autor în tot anul, înainte de impozit sau contribuții. Așteptați-vă: fiecare rezultat de mai jos se actualizează instantaneu pe măsură ce tastați. Pagina nu se reîncarcă."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 2 - Sau atingeți un exemplu rapid."
+              },
+              {
+                "text": "Cele patru butoane completează câmpul cu 10.000, 50.000, 100.000 sau 200.000 lei - câte unul în fiecare zonă de contribuții, ca să vedeți cum se schimbă pragurile. Așteptați-vă: insignele, bara cu marcaj și rândurile evidențiate din tabelele pragurilor se mișcă împreună."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 3 - Setați statutul dvs."
+              },
+              {
+                "text": "Alegeți fără salariu și fără pensie, salariat sau pensionar. Salariații și pensionarii nu datorează CAS și CASS pe drepturile de autor, oricât ar încasa - rămâne doar impozitul de 10%. Așteptați-vă: cu salariat sau pensionar selectat, ambele insigne de contribuții scad la zero, iar netul final sare la brut minus impozit."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 4 - Adăugați alte venituri socotite pentru CASS (după impozitul lor)."
+              },
+              {
+                "text": "Chiriile, dividendele după impozit, dobânzile și veniturile similare contează la aceleași praguri CASS, la valoarea lor după impozit. Așteptați-vă: drepturile de autor singure pot fi într-un prag, dar totalul combinat vă poate împinge în următorul - detalierea arată ambele cifre separat, ca să vedeți de ce."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 5 - Adăugați alte venituri nete socotite pentru CAS."
+              },
+              {
+                "text": "Venitul net din activități independente (PFA) și venitul brut din contracte de activitate sportivă se adună cu venitul net din drepturi de autor pentru pragul CAS de 48.600 lei. Chiriile și dividendele nu contează aici. Așteptați-vă: un venit PFA poate porni CAS-ul chiar când drepturile de autor singure rămân sub prag."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 6 - Verificați caseta chihlimbar cu baza CAS."
+              },
+              {
+                "text": "Când CAS se datorează, panoul chihlimbar arată baza la care se aplică cei 25%. Pornește de la minimul legal (48.600 sau 97.200 lei). Scrieți o bază mai mare dacă vreți un stagiu de cotizare mai mare la pensie. O bază sub minim revine la minim. Când CAS nu se datorează, caseta este oprită și panoul spune asta. Așteptați-vă: creșterea bazei crește CAS-ul și scade netul final cu exact 25% din creștere."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 7 - Citiți cifra mare."
+              },
+              {
+                "text": "Este netul final pentru anul respectiv: brut - impozit 10% - CAS - CASS. Textul mic de lângă el este ponderea din brut pe care o păstrați, iar linia de sub el repetă același lucru per 100 lei brut, cel mai simplu mod de a compara ani sau sume."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 8 - Citiți cele două insigne și bara colorată."
+              },
+              {
+                "text": "Insigna CASS numește pragul în cuvinte și culoare: verde = fără CASS, galben = 2.430 lei, portocaliu = 4.860 lei, roșu = 9.720 lei (maximul). Insigna CAS spune că nu se datorează, că sunteți scutit sau suma cu baza ei. Bara de sub ele arată cele patru praguri CASS ca patru blocuri egale de culoare, cu un marcaj negru la venitul dvs. socotit pentru CASS - blocurile sunt egale pentru lizibilitate, deci judecați poziția după culoare și legendă, nu după distanța exactă. Cheia culorilor de lângă butoane definește fiecare culoare. Aceleași praguri sunt evidențiate în tabelele pragurilor."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 9 - Citiți tabelul de detaliere linie cu linie."
+              },
+              {
+                "text": "În ordine: venitul brut, cheltuielile forfetare de 40%, venitul net impozabil, impozitul de 10% (reținut de plătitor), celelalte venituri pentru CASS, totalul socotit pentru CASS, CASS-ul pragului dvs., totalul socotit pentru CAS, CAS-ul pe baza aleasă și netul final. Fiecare linie își arată propria formulă, ca să puteți recalcula orice cifră de mână."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 10 - Verificați cele cinci casete rezumat și avertismentul TVA."
+              },
+              {
+                "text": "Ele repetă impozitul, CASS-ul, CAS-ul, povara totală ca procent din brut și - cel mai util pentru planificare - cât venit socotit pentru CASS mai puteți primi înainte să înceapă următorul prag. În pragul maxim, caseta spune că sunteți deja la CASS-ul maxim, care nu mai crește. Peste 395.000 lei brut apare un avertisment chihlimbar TVA: înregistrarea în scopuri de TVA devine obligatorie la acea cifră de afaceri."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 11 - Calculați invers cu calculatorul de țintă netă."
+              },
+              {
+                "text": "Introduceți suma pe care vreți să v-o rămână în mână pentru anul respectiv și atingeți Află brutul necesar. Așteptați-vă: cel mai mic venit brut care o atinge, cu impozitul, pragul și netul final afișate ca să le puteți verifica. Pentru că CAS-ul și CASS-ul sar în trepte fixe, unele ținte imediat peste un prag cer un brut vizibil mai mare - calculatorul ține cont de asta. O simplă împărțire la 0,94 nu ar face-o."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 12 - Folosiți butoanele, reluați din istoric și verificați avertismentele."
+              },
+              {
+                "text": "Calculează reîmprospătează după editări manuale. Copiază rezultatul pune un rezumat text în clipboard. Distribuie copiază o legătură care redeschide exact acest calcul. Descarcă adeverința salvează un rezumat imprimabil al rezultatului. Resetează revine la exemplul de referință de 100.000 lei. Ultimele calcule din această vizită sunt listate sub instrument și pot fi reluate cu o atingere. Lista trăiește doar cât pagina este deschisă. Câmpurile goale sau negative arată o eroare în linie și niciun rezultat nu este falsificat. Un brut peste 1.000.000 lei se calculează în continuare - confirmați că este intenționat."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Calculator drepturi de autor: formula în trei pași"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Acest calculator drepturi de autor îți arată cât rămâne net din veniturile din drepturi de autor. Formula are trei pași: scazi cheltuielile forfetare de 40% din venitul brut, aplici impozitul de 10% pe ce rămâne și verifici dacă datorezi CAS și CASS, după plafoanele anuale."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Impozitul este final și îl reține plătitorul, când plătitorul este persoană juridică. Tu nu ții contabilitate și nu declari impozitul. CAS și CASS se datorează numai peste plafoane, prin Declarația Unică."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce sunt drepturile de autor",
+      "id": "ce-sunt-drepturile-de-autor-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Drepturile de autor sunt veniturile din valorificarea drepturilor de proprietate intelectuală, după art. 70 din Codul fiscal. Aici intră textele, muzica, fotografiile, programele, brevetele, desenele și modelele, mărcile și indicațiile geografice."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Veniturile se plătesc de beneficiarul operei, pe baza unui contract de cesiune a drepturilor. Ele nu sunt salariu și nu sunt venituri din activități independente. Au reguli fiscale proprii, cu cotă forfetară de cheltuieli."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Cesiunea drepturilor de autor este o prestare de servicii pentru TVA. Peste 395.000 de lei încasați într-un an, autorul trebuie să se înregistreze în scopuri de TVA, cel târziu la data depășirii."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Calculator drepturi de autor: cum se calculează venitul net",
+      "id": "calculator-drepturi-de-autor-cum-se-calculeaza-venitul-net-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Venitul net fiscal se obține scăzând din venitul brut cheltuielile forfetare de 40%. La un venit brut de 10.000 de lei, cheltuielile forfetare sunt 4.000 de lei, iar venitul net fiscal este 6.000 de lei. Pe acest venit net se aplică impozitul și se verifică plafoanele pentru CAS și CASS."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă cheltuielile tale reale trec de 40% din venit, poți opta pentru sistemul real, cu cheltuieli dovedite cu documente. În sistemul real, venitul net este venitul brut minus cheltuielile reale. Cei mai mulți autori rămân la cota forfetară, pentru că nu trebuie să justifice nimic."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cheltuielile forfetare",
+      "id": "cheltuielile-forfetare-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Cheltuielile forfetare sunt o cotă fixă de 40% din venitul brut, care se scade fără documente justificative. Nu ai nevoie de facturi sau de chitanțe pentru ea. Cota este aceeași pentru toți autorii, indiferent de domeniu."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Există și cazuri fără cota de 40%: moștenitorii autorului, dreptul de suită și remunerația pentru copia privată. La ele, din brut se scad numai sumele cuvenite organismelor de gestiune colectivă, după art. 72 alin. (3) din Codul fiscal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Impozitul pe drepturile de autor",
+      "id": "impozitul-pe-drepturile-de-autor-8",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Impozitul este 10% din venitul net fiscal. La un brut de 10.000 de lei, venitul net este 6.000 de lei, iar impozitul este 600 de lei, adică 6% din brut. Din cei 10.000 de lei rămân 9.400 de lei, când nu se datorează CAS și CASS."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Element (calculator drepturi de autor)"
+                }
+              ],
+              [
+                {
+                  "text": "Lei"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Venit brut"
+                }
+              ],
+              [
+                {
+                  "text": "10.000"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Cheltuieli forfetare 40%"
+                }
+              ],
+              [
+                {
+                  "text": "4.000"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Venit net fiscal"
+                }
+              ],
+              [
+                {
+                  "text": "6.000"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Impozit 10%"
+                }
+              ],
+              [
+                {
+                  "text": "600"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Rămân (fără CAS/CASS)"
+                }
+              ],
+              [
+                {
+                  "text": "9.400"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Impozitul este final și îl reține plătitorul la data plății, când plătitorul este persoană juridică sau o altă entitate care ține contabilitate. Plătitorul îl virează până pe 25 a lunii următoare. Dacă plătitorul este persoană fizică, autorul își declară singur venitul prin Declarația Unică."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Contribuțiile CAS și CASS",
+      "id": "contributiile-cas-si-cass-9",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "CAS 25% se datorează numai când venitul net anual din drepturi de autor ajunge la 12 salarii minime, adică 48.600 de lei în 2026. Suma este fixă: 12.150 de lei pe an la 12 salarii minime și 24.300 de lei pe an la 24 de salarii minime. Salariații și pensionarii nu datorează CAS pentru drepturile de autor."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "CASS 10% se datorează când venitul net din drepturi de autor, adunat cu chiriile, dividendele și dobânzile, ajunge la 6 salarii minime, adică 24.300 de lei în 2026. Suma este de cel mult 9.720 de lei pe an. Salariații și pensionarii nu datorează nici CASS pentru drepturile de autor. Sumele se declară prin Declarația Unică, până la 25 mai a anului următor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce date îți trebuie",
+      "id": "ce-date-iti-trebuie-10",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Îți trebuie venitul brut din drepturile de autor și, după caz, alte venituri din an. Calculatorul îți cere aceste date pentru a stabili baza de calcul și plafoanele pentru CAS și CASS."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Spune și dacă ești salariat sau pensionar, pentru că atunci nu datorezi CAS și CASS pe drepturile de autor. Dacă plătitorul este persoană fizică, venitul se declară prin Declarația Unică, iar impozitul nu se reține la sursă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-11",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce va calcula calculatorul de drepturi de autor?",
+          "parts": [
+            [
+              {
+                "text": "Calculatorul arată venitul net din drepturile de autor, după cheltuielile forfetare de 40% și impozitul de 10%. Rezultatul este o estimare, iar sumele oficiale se stabilesc prin declarație. Calculatorul verifică și plafoanele pentru CAS și CASS."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce sunt drepturile de autor?",
+          "parts": [
+            [
+              {
+                "text": "Drepturile de autor sunt veniturile din crearea de opere, precum texte, muzică, fotografii sau programe. Ele se plătesc de beneficiarul operei, pe baza unui contract de cesiune a drepturilor."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce sunt cheltuielile forfetare?",
+          "parts": [
+            [
+              {
+                "text": "Cheltuielile forfetare sunt o cotă fixă de 40% din venitul brut, care se scade fără documente justificative. La un brut de 10.000 de lei, cheltuielile forfetare sunt 4.000 de lei, iar venitul net fiscal este 6.000 de lei."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se calculează impozitul pe drepturile de autor?",
+          "parts": [
+            [
+              {
+                "text": "Impozitul este 10% din venitul net fiscal, adică din brut minus 40%. La un brut de 10.000 de lei, impozitul este 600 de lei, adică 6% din brut. Impozitul este final și îl reține plătitorul, când este persoană juridică."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Se datorează CAS și CASS pentru drepturile de autor?",
+          "parts": [
+            [
+              {
+                "text": "CAS și CASS se datorează numai peste plafoane: CAS de la 12 salarii minime, adică 48.600 de lei venit net anual, iar CASS de la 6 salarii minime, adică 24.300 de lei. Salariații și pensionarii nu le datorează. Sumele se declară prin Declarația Unică."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cine reține impozitul la drepturile de autor?",
+          "parts": [
+            [
+              {
+                "text": "Impozitul se reține de plătitorul venitului, dacă acesta este persoană juridică sau o entitate care ține contabilitate. Dacă plătitorul este persoană fizică, autorul își declară singur venitul prin Declarația Unică."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce date îmi trebuie pentru calcul?",
+          "parts": [
+            [
+              {
+                "text": "Îți trebuie venitul brut din drepturile de autor și, după caz, alte venituri din an. Calculatorul cere aceste date pentru a stabili baza de calcul și plafoanele pentru CAS și CASS."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Drepturile de autor intră în baza pentru pensie?",
+          "parts": [
+            [
+              {
+                "text": "Veniturile din drepturi de autor pot intra în stagiul de cotizare, dacă se plătește CAS pentru ele. CAS se datorează de la 12 salarii minime de venit net anual. Verifică în extrasul de cont de la casa de pensii dacă perioadele apar."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-12",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul fiscal, Legea nr. 227/2015, art. 64, 70 și 72"
+              }
+            ],
+            [
+              {
+                "text": "ANAF, anaf.ro"
+              }
+            ],
+            [
+              {
+                "text": "Declarația Unică, formularul 212"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Instrumente conexe",
+      "id": "instrumente-conexe-13",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026 — brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator PFA 2026: CAS, CASS și impozit 10%",
+                "href": "/calculator-pfa/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator dividende 2026: impozit 16% și CASS",
+                "href": "/calculator-dividende/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator TVA 2026 — adaugă sau scoate TVA 21% și 11%",
+                "href": "/calculator-tva/"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

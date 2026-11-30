@@ -1,0 +1,834 @@
+{
+  "id": 141,
+  "kind": "calculator",
+  "status": "draft",
+  "slug": "calculator-vechime",
+  "path": "/calculator-vechime",
+  "title": "Calculator vechime în muncă 2026",
+  "h1": "Calculator vechime în muncă 2026",
+  "seoTitle": "Calculator vechime în muncă 2026: ani și luni",
+  "seoDescription": "Calculator vechime în muncă 2026: afli cum se adună perioadele lucrate, ce intră în vechime și cum dovedești vechimea.",
+  "categories": [],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Acest calculator vechime adună perioadele tale lucrate și îți arată vechimea totală în ani, luni și zile. Introduci fiecare perioadă cu data de început și data de sfârșit, iar calculatorul scade suprapunerile, ca nicio zi să nu se numere de două ori.",
+  "fields": [
+    {
+      "label": "Zile de scăzut: absențe nemotivate și concedii fără plată (zile)",
+      "hint": "",
+      "value": "0",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Ani întregi lucrați în condiții deosebite",
+      "hint": "Legea 360/2023 art. 15 adaugă 4 luni de stagiu pentru fiecare an în condiții deosebite. Introduceți numai ani întregi.",
+      "value": "0",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Ani întregi lucrați în condiții speciale",
+      "hint": "Legea 360/2023 art. 15 adaugă 6 luni de stagiu pentru fiecare an în condiții speciale. Introduceți numai ani întregi.",
+      "value": "0",
+      "type": "number",
+      "options": []
+    }
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Acest calculator vechime adună perioadele tale lucrate și îți arată vechimea totală în ani, luni și zile. Introduci fiecare perioadă cu data de început și data de sfârșit, iar calculatorul scade suprapunerile, ca nicio zi să nu se numere de două ori."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Vechimea contează la sporuri, la concediu și la pensie. Vechimea în muncă nu este același lucru cu stagiul de cotizare pentru pensie: pagina îți arată unde se întâlnesc și unde se despart."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Adăugați fiecare loc de muncă avut, cu data de început și data de sfârșit, și vedeți vechimea totală în muncă în ani, luni și zile. Zilele lucrate la doi angajatori în același timp se numără o singură dată. Instrumentul estimează și stagiul dvs. de cotizare pentru pensie, față de minimul de 15 ani și de stagiul complet de 35 de ani din Legea 360/2023."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Gratuit pentru totdeauna, calcule nelimitate, fără înregistrare, fără limită orară, zilnică, săptămânală, lunară sau anuală."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "1. Perioadele dvs. de muncă, câte un rând per contract"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Folosiți datele din contract sau din extrasul REGES. Prima și ultima zi se numără amândouă. Bifați caseta pentru locul de muncă actual, iar instrumentul folosește data de azi ca dată de sfârșit."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "2. Perioade asimilate, numai pentru stagiul de pensie"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Aceste perioade contează la stagiul de cotizare conform Legii 360/2023 art. 14, dar nu sunt vechime în muncă. Adăugați-le numai dacă nu se suprapun cu o perioadă de muncă de mai sus. Rândurile albastre rămân separate de rândurile verzi de muncă."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Verificați înainte să folosiți rezultatul"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Legea scade absențele nemotivate și concediile fără plată din vechimea în muncă (Codul Muncii art. 16 alin. (6)), cu excepția concediilor fără plată pentru formare profesională (alin. (7)). Numai dvs. știți câte astfel de zile ați avut, așa că introduceți-le aici. Instrumentul le scade din ambele totaluri."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Regula de afișare, spusă direct: un an se afișează ca 365 de zile și o lună ca 30 de zile. Totalul în zile este exact. Împărțirea în ani, luni și zile este o regulă de afișare, nu o regulă din lege."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Cheia culorilor: ce înseamnă culorile rândurilor"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verificare pensie:"
+            },
+            {
+              "text": "Sub stagiul minim: 361 de zile lipsă până la 15 ani"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Linie"
+                }
+              ],
+              [
+                {
+                  "text": "Cum se calculează"
+                }
+              ],
+              [
+                {
+                  "text": "Zile"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": []
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Totalul stagiului este o estimare. Casa teritorială de pensii certifică stagiul oficial, din carnetul dvs. de muncă, din extrasul REGES și din evidențele contribuțiilor. Folosiți acest instrument ca să vă verificați evidențele înainte să mergeți acolo, nu ca pe o decizie a casei de pensii."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cele două praguri de pensie: 15 și 35 de ani",
+      "id": "cele-doua-praguri-de-pensie-15-si-35-de-ani-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Legea 360/2023 art. 47 stabilește vârsta standard de pensionare la 65 de ani pentru femei și bărbați, stagiul minim la 15 ani și stagiul complet la 35 de ani. Legea ajunge la aceste valori treptat, conform anexei 5, în funcție de anul și luna nașterii, deci tabelul de mai jos arată valorile finale. Rândul dvs. curent este evidențiat."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Prag"
+                }
+              ],
+              [
+                {
+                  "text": "Ani"
+                }
+              ],
+              [
+                {
+                  "text": "Poziția dvs."
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Stagiul minim de cotizare"
+                }
+              ],
+              [
+                {
+                  "text": "15"
+                }
+              ],
+              [
+                {
+                  "text": "361 zile lipsă"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Stagiul complet de cotizare"
+                }
+              ],
+              [
+                {
+                  "text": "35"
+                }
+              ],
+              [
+                {
+                  "text": "7.661 zile lipsă"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verificare: exemplul A dă 5.114 zile, adică 14 ani, 0 luni, 4 zile. Sunt 361 de zile lipsă până la minimul de 15 ani și 7.661 de zile lipsă până la stagiul complet de 35 de ani."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Dacă lipsesc ani, Legea 360/2023 art. 6 alin. (3) permite unei persoane care nu este încă pensionar să încheie un contract de asigurare socială pentru perioade trecute de cel mult 6 ani, între vârsta de 18 ani și vârsta standard de pensionare. Perioadele plătite constituie stagiu de cotizare. Cereți casei teritoriale de pensii contribuția datorată."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Când ajung la 15 și la 35 de ani?",
+      "id": "cand-ajung-la-15-si-la-35-de-ani-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Acest calculator pornește de la totalul dvs. de stagiu de mai sus și numără înainte de azi, ca și cum ați lucra fără întrerupere de acum înainte. Dă o dată calendaristică pentru fiecare prag."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "O întrerupere mută datele cu același număr de zile. O suprapunere nouă nu le mișcă, pentru că zilele comune se numără o singură dată. Datele sunt date de planificare, nu o decizie a casei de pensii."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ultimele dvs. calcule",
+      "id": "ultimele-dvs-calcule-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Păstrate doar cât pagina este deschisă. Nimic nu este stocat sau trimis nicăieri."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Niciun calcul încă în această vizită. Modificați orice câmp și istoricul începe aici."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum folosiți acest calculator: ghid complet pas cu pas",
+      "id": "cum-folositi-acest-calculator-ghid-complet-pas-cu-pas-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tot ce conține instrumentul, ce face fiecare funcție, ce rezultat să așteptați și cum îl citiți. Urmați pașii în ordine prima dată. După aceea veți avea nevoie doar de pașii 1 la 3."
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "parts": [
+            [
+              {
+                "text": "Pasul 1: Adăugați prima perioadă de muncă."
+              },
+              {
+                "text": "Scrieți numele angajatorului, data de început și data de sfârșit din contract. Așteptați-vă: rezultatul de mai jos se actualizează imediat ce apăsați Calculează, iar rândul arată câte zile are acea perioadă."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 2: Bifați caseta pentru locul de muncă actual."
+              },
+              {
+                "text": "Caseta cu data de sfârșit se blochează și instrumentul numără până azi. Așteptați-vă: totalul crește cu o zi în fiecare zi în care reveniți, fără nicio editare din partea dvs."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 3: Adăugați fiecare altă perioadă, câte un rând per contract."
+              },
+              {
+                "text": "Apăsați Adaugă o perioadă de muncă pentru fiecare loc de muncă, inclusiv contractele scurte și cele cu timp parțial. O zi cu timp parțial contează ca o zi întreagă de vechime, pentru că art. 16 alin. (5) privește contractul, nu orele. Așteptați-vă: pauzele dintre locuri de muncă rămân în afara totalului, iar tabelul de detaliere listează fiecare perioadă cu numărul ei de zile."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 4: Verificați avertismentul de suprapunere."
+              },
+              {
+                "text": "Rândurile care au zile comune devin galbene, iar rezumatul arată câte zile comune au fost găsite. Așteptați-vă: zilele comune se numără o singură dată, deci două locuri de muncă ținute în același timp nu vă dublează niciodată vechimea."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 5: Adăugați perioadele asimilate în lista albastră."
+              },
+              {
+                "text": "Alege tipul perioadei și datele. Poți alege studii universitare, serviciu militar sau concediu de creștere a copilului. Așteptați-vă: totalul vechimii nu se mișcă, dar estimarea stagiului crește, pentru că art. 14 socotește aceste perioade numai la stagiul de pensie."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 6: Introduceți zilele de scăzut în panoul galben."
+              },
+              {
+                "text": "Numărați absențele nemotivate și zilele de concediu fără plată și introduceți totalul. Așteptați-vă: ambele totaluri scad cu acel număr de zile, iar detalierea arată scăderea ca linie proprie."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 7: Introduceți anii în condiții speciale, dacă aveți."
+              },
+              {
+                "text": "Anii întregi în condiții deosebite adaugă câte 4 luni de stagiu, iar anii întregi în condiții speciale adaugă câte 6 luni, conform art. 15. Așteptați-vă: totalul vechimii nu se mișcă, pentru că bonusul se aplică numai la stagiu."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 8: Citiți rezultatul mare."
+              },
+              {
+                "text": "Este vechimea dvs. în muncă în ani, luni și zile, cu totalul exact în zile alături. Linia de sub ea este estimarea stagiului, care este același număr când nu aveți perioade asimilate și niciun bonus. Așteptați-vă: cele două numere diferă numai când există rânduri albastre sau ani cu bonus."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 9: Citiți insigna de pensie și bara."
+              },
+              {
+                "text": "Insigna spune dacă stagiul dvs. este sub 15 ani, între 15 și 35 sau la 35 și peste. Bara arată stagiul pe o scară de la 0 la 35 de ani, cu un marcaj punctat la 15 ani. Așteptați-vă: textul insignei vă spune și câte zile mai lipsesc până la următorul prag."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 10: Folosiți calculatorul de date."
+              },
+              {
+                "text": "Apăsați Află datele mele. Așteptați-vă: două date calendaristice, una pentru 15 ani și una pentru 35 de ani, numărate de azi ca și cum ați lucra fără întrerupere. O întrerupere mută fiecare dată cu același număr de zile."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 11: Folosiți butoanele."
+              },
+              {
+                "text": "Calculează reîmprospătează după editări manuale. Copiază rezultatul pune un rezumat text în clipboard. Distribuie copiază o legătură care redeschide exact acest calcul. Descarcă adeverința salvează un rezumat imprimabil al rezultatului. Resetează revine la exemplul lucrat A. Fiecare buton se explică la trecerea mouse-ului sau la focalizare și confirmă dedesubt după ce a funcționat."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 12: Verificați avertismentele, nu le ignorați."
+              },
+              {
+                "text": "Datele lipsă sau o dată de sfârșit înainte de data de început arată o eroare în linie și niciun rezultat nu este falsificat. O scădere mai mare decât totalul aduce totalul la zero și spune asta. Și rețineți domeniul: acest instrument adună zile calendaristice din datele pe care le introduceți. Nu verifică evidențele casei de pensii pentru dvs., deci comparați rezultatul cu extrasul REGES înainte să vă bazați pe el."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este vechimea în muncă",
+      "id": "ce-este-vechimea-in-munca-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Vechimea în muncă este perioada totală în care ai lucrat cu contract de muncă. Ea se măsoară în ani, luni și zile, de la primul contract până azi. Contractul part-time contează la fel ca cel cu normă întreagă: legea nu face diferență între ele la vechime."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Vechimea în muncă nu este vechime în specialitate și nu este stagiu de cotizare. Vechimea în specialitate privește munca în aceeași meserie sau domeniu. Stagiul de cotizare privește contribuțiile plătite la pensie. O perioadă poate conta la toate trei sau numai la una dintre ele."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Calculator vechime: cum se calculează",
+      "id": "calculator-vechime-cum-se-calculeaza-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Aduni toate perioadele lucrate, cap la cap. Zilele în care două contracte se suprapun se numără o singură dată. Pauzele dintre contracte nu se numără. Rezultatul se scrie în ani, luni și zile."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplu: lucrezi de la 1 ianuarie 2018 până la 31 decembrie 2022, adică 5 ani, apoi de la 1 martie 2023 până la 28 februarie 2026, adică 3 ani. Pauza din ianuarie și februarie 2023 nu se numără. Vechimea totală este 8 ani."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce perioade intră în vechime",
+      "id": "ce-perioade-intra-in-vechime-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "În vechime intră perioadele lucrate cu contract de muncă, cu normă întreagă sau part-time. Intră și concediul de creștere a copilului și concediul medical, care se consideră vechime în muncă potrivit legii."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Calculator vechime: perioadele asimilate la pensie"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Perioadele asimilate la pensie, precum șomajul cu indemnizație, stagiul militar și studiile universitare la zi, se iau în calcul la stagiul de cotizare, dar nu sunt vechime în muncă. Ține minte diferența când completezi perioadele în calculator."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce perioade nu intră în vechime",
+      "id": "ce-perioade-nu-intra-in-vechime-8",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Nu intră în vechime perioadele fără contract de muncă și fără contribuții, precum munca nedeclarată. Ele nu apar în evidențele oficiale și nu se pot dovedi."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Nu intră nici pauzele dintre contracte și nici concediul fără plată. Activitatea ca PFA sau în SRL nu este vechime în muncă, pentru că nu ai contract de muncă, dar poate fi stagiu de cotizare dacă plătești CAS pentru ea."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Vechimea și sporul de vechime",
+      "id": "vechimea-si-sporul-de-vechime-9",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "În sectorul bugetar, vechimea crește salariul de bază prin gradații, după art. 10 din Legea-cadru nr. 153/2017. La 3-5 ani primești 7,5%, la 5-10 ani încă 5%, la 10-15 ani încă 5%, iar la 15-20 de ani și peste 20 de ani câte 2,5%. Majorările se adună."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Tranșă de vechime (calculator vechime)"
+                }
+              ],
+              [
+                {
+                  "text": "Spor"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "3-5 ani"
+                }
+              ],
+              [
+                {
+                  "text": "7,5%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "5-10 ani"
+                }
+              ],
+              [
+                {
+                  "text": "5%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "10-15 ani"
+                }
+              ],
+              [
+                {
+                  "text": "5%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "15-20 ani"
+                }
+              ],
+              [
+                {
+                  "text": "2,5%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "peste 20 ani"
+                }
+              ],
+              [
+                {
+                  "text": "2,5%"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Înainte de 2017, sporul era 5% la 3-5 ani și creștea cu 5 puncte la fiecare treaptă, până la 25% peste 20 de ani. În sectorul privat, sporul de vechime nu este obligatoriu prin lege. El există numai dacă îl prevede contractul tău de muncă sau contractul colectiv."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Vechimea și pensia",
+      "id": "vechimea-si-pensia-10",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Vechimea în muncă hrănește stagiul de cotizare, iar stagiul aduce puncte de pensie. Stagiul minim de cotizare este 15 ani, iar stagiul complet este 35 de ani, după Legea nr. 360/2023. Cu cât stagiul este mai lung, cu atât pensia estimată este mai mare. După câți ani de muncă poți ieși la pensie? Te poți pensiona după 15 ani de muncă cu contribuții, când ajungi la vârsta standard de pensionare. Cu 12 ani de vechime nu ai stagiul minim și nu primești pensie pentru limită de vârstă."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Diferența contează la dosar: casa de pensii ia în calcul stagiul de cotizare, nu vechimea în muncă ca atare. Dacă ai perioade asimilate, precum șomaj sau studii, ele cresc stagiul de cotizare fără să fie vechime în muncă. Verifică stagiul în extrasul de cont de la casa de pensii."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-11",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce va calcula calculatorul de vechime?",
+          "parts": [
+            [
+              {
+                "text": "Calculatorul adună perioadele lucrate din contractele tale și arată vechimea totală în ani, luni și zile. Rezultatul folosește datele pe care le introduci, din carnetul de muncă și din contracte. Suprapunerile se numără o singură dată."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce este vechimea în muncă?",
+          "parts": [
+            [
+              {
+                "text": "Vechimea în muncă este perioada totală în care ai lucrat cu contract de muncă. Ea se măsoară în ani, luni și zile, de la primul contract până azi. Contractul part-time contează la fel ca cel cu normă întreagă."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce perioade intră în vechime?",
+          "parts": [
+            [
+              {
+                "text": "În vechime intră perioadele lucrate cu contract de muncă, cu contribuții plătite. Intră și concediul de creștere a copilului și concediul medical. Unele perioade asimilate, precum șomajul, intră la stagiul de cotizare pentru pensie, nu la vechimea în muncă."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce perioade nu intră în vechime?",
+          "parts": [
+            [
+              {
+                "text": "Nu intră în vechime perioadele fără contract de muncă și fără contribuții, precum munca nedeclarată. Ele nu apar în evidențele oficiale și nu se pot dovedi. Nu intră nici pauzele dintre contracte și nici concediul fără plată."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum influențează vechimea sporul salarial?",
+          "parts": [
+            [
+              {
+                "text": "Sporul de vechime crește cu anii lucrați, după treptele din contractul de muncă. În sectorul bugetar, gradațiile din Legea-cadru nr. 153/2017 adaugă 7,5% la 3-5 ani, apoi câte 5% și 2,5% la treptele următoare. În privat, sporul există numai dacă îl prevede contractul."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum influențează vechimea pensia?",
+          "parts": [
+            [
+              {
+                "text": "Vechimea se leagă de stagiul de cotizare, iar anii lucrați aduc puncte de pensie. Stagiul complet de cotizare este 35 de ani, după legea pensiilor. Peste 25 de ani primești și puncte de stabilitate."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum dovedești vechimea în muncă?",
+          "parts": [
+            [
+              {
+                "text": "Vechimea se dovedește cu carnetul de muncă, cu contractele de muncă și cu adeverințele de la angajatori. Datele din REGES-Online arată contractele înregistrate. Pentru perioadele vechi, adeverințele de la foștii angajatori fac dovada. De unde pot să aflu vechimea în muncă? O afli din carnetul de muncă, din extrasul REGES sau din extrasul de cont de la casa de pensii."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum verifici cartea de muncă după CNP?",
+          "parts": [
+            [
+              {
+                "text": "Cartea de muncă în format hârtie s-a folosit până la sfârșitul lui 2010. După 2011, vechimea se ține în registrul electronic, azi REGES-Online. Verificarea cărții de muncă după CNP se face în conturile oficiale: contractele le vezi în REGES-Online, iar stagiul de cotizare în extrasul de cont de la casa de pensii. Cartea de muncă online nu este un document separat: datele vechi sunt în carnetul de muncă, iar cele noi sunt în registru."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Vechimea se calculează automat din CNP?",
+          "parts": [
+            [
+              {
+                "text": "Nu, vechimea se calculează din perioadele lucrate pe care le introduci. Calculatorul nu are acces la datele tale oficiale și nu le poate citi automat. Verifică perioadele în REGES-Online și în extrasul de la casa de pensii."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-12",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Codul muncii, Legea nr. 53/2003"
+              }
+            ],
+            [
+              {
+                "text": "Legea-cadru nr. 153/2017 privind salarizarea personalului plătit din fonduri publice"
+              }
+            ],
+            [
+              {
+                "text": "Legea nr. 360/2023 privind sistemul public de pensii"
+              }
+            ],
+            [
+              {
+                "text": "REGES-Online, HG nr. 295/2025"
+              }
+            ],
+            [
+              {
+                "text": "Inspecția Muncii, itm.ro"
+              }
+            ],
+            [
+              {
+                "text": "Calculator pensie 2026: puncte și VPR",
+                "href": "/calculator-pensie/"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Instrumente conexe",
+      "id": "instrumente-conexe-13",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026 — brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator concediu de odihnă 2026: zile și bani",
+                "href": "/calculator-concediu-odihna/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator șomaj tehnic 2026: indemnizație 75%",
+                "href": "/calculator-somaj-tehnic/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator creștere copil 2026: 85% din venitul net",
+                "href": "/calculator-crestere-copil/"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

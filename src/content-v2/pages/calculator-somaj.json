@@ -1,0 +1,853 @@
+{
+  "id": 143,
+  "kind": "calculator",
+  "status": "draft",
+  "slug": "calculator-somaj",
+  "path": "/calculator-somaj",
+  "title": "Calculator șomaj 2026: cât primești, de la 495 lei",
+  "h1": "Calculator șomaj 2026: cât primești, de la 495 lei",
+  "seoTitle": "Calculator șomaj 2026: 495 lei + 3-10% din salariu",
+  "seoDescription": "Calculator șomaj 2026: afli cum se estimează indemnizația de șomaj, cine o primește și cât durează plata, după stagiul de cotizare.",
+  "categories": [],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Acest calculator șomaj estimează indemnizația lunară de șomaj plătită de AJOFM. Formula din lege are două părți: 495 de lei, adică 75% din indicatorul social de referință de 660 de lei, plus 3-10% din media salariului tău brut, după stagiul de cotizare.",
+  "fields": [
+    {
+      "label": "Situația dvs.",
+      "hint": "",
+      "value": "",
+      "type": "group",
+      "options": []
+    },
+    {
+      "label": "Am lucrat și am cotizat",
+      "hint": "",
+      "value": "true",
+      "type": "radio",
+      "options": []
+    },
+    {
+      "label": "Sunt absolvent, fără cotizare încă",
+      "hint": "",
+      "value": "false",
+      "type": "radio",
+      "options": []
+    },
+    {
+      "label": "Stagiu de cotizare, total (ani)",
+      "hint": "Toți anii în care ați fost asigurat în sistemul de șomaj, adunați. Anii întregi contează la pragurile de 3, 5, 10 și 20 de ani. Lunile se socotesc ca fracții de an.",
+      "value": "8",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Luni de cotizare în ultimele 24 de luni",
+      "hint": "Poarta legală: cel puțin 12 luni de cotizare în cele 24 de luni dinaintea cererii. Sub 12, indemnizația nu se acordă, iar instrumentul vă avertizează în chihlimbar.",
+      "value": "12",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Media salariului de bază brut, ultimele 12 luni de stagiu (lei)",
+      "hint": "Media veniturilor care formează baza de calcul a indemnizației, pe ultimele 12 luni în care ați cotizat. Legea o numește media veniturilor care constituie baza de calcul a indemnizației de șomaj (art. 39). Adeverința de la angajator și declarația D112 o arată.",
+      "value": "6000",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "ISR în vigoare (lei)",
+      "hint": "",
+      "value": "660",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Vreau atât net pe lună (lei)",
+      "hint": "",
+      "value": "715",
+      "type": "number",
+      "options": []
+    }
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Acest calculator șomaj estimează indemnizația lunară de șomaj plătită de AJOFM. Formula din lege are două părți: 495 de lei, adică 75% din indicatorul social de referință de 660 de lei, plus 3-10% din media salariului tău brut, după stagiul de cotizare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Șomajul nu este șomaj tehnic. La "
+            },
+            {
+              "text": "șomajul tehnic",
+              "href": "/calculator-somaj-tehnic/"
+            },
+            {
+              "text": " plătește angajatorul 75% din salariul de bază, iar contractul de muncă se suspendă. La șomaj, contractul a încetat și plătește AJOFM."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Introduceți anii de cotizare și salariul mediu brut din ultimele 12 luni de stagiu și vedeți indemnizația lunară de șomaj: baza fixă de 75% din ISR (495 lei în 2026) plus 3, 5, 7 sau 10% din acea medie, minus CASS 10% reținut la sursă, timp de 6, 9 sau 12 luni. Absolvenții primesc o sumă fixă separată, fără ani de cotizare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Gratuit pentru totdeauna. Calcule nelimitate, fără înregistrare, fără limită orară, zilnică, săptămânală, lunară sau anuală."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "ISR (indicatorul social de referință) se actualizează în fiecare martie cu rata medie anuală a inflației (Legea 225/2021). ANOFM confirmă ISR 660 lei din martie 2025, iar comunicatele sale din iunie 2026 menționează tot 660 lei. Calculul folosește exact cifra din această casetă. Dacă ISR în vigoare la data stabilirii dreptului diferă, suprascrieți caseta și toate cifrele se recalculează."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Cheia culorilor. Ce înseamnă pragurile de stagiu"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Chihlimbarul înseamnă o cifră de verificat sau un avertisment: bara de ciornă de sus, panoul ISR și caseta de eligibilitate care apare când poarta de 12 luni nu este îndeplinită."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pragul dvs. de stagiu:"
+            },
+            {
+              "text": "Orange. Plus 5% · 8 contribution years"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Linie"
+                }
+              ],
+              [
+                {
+                  "text": "Cum se calculează"
+                }
+              ],
+              [
+                {
+                  "text": "Lei"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": []
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Agenția (AJOFM) stabilește suma finală din adeverințele dvs. Acest instrument urmează art. 39 din Legea 76/2002 exact cum este scris, cu ISR din caseta chihlimbar. Sumele se rotunjesc la leu: suplimentul și CASS-ul se rotunjesc fiecare, iar netul este brutul minus CASS-ul rotunjit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Calculator invers. Ce salariu mediu îmi trebuie pentru netul dorit?",
+      "id": "calculator-invers-ce-salariu-mediu-imi-trebuie-pentru-netul-dorit-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Spuneți netul lunar pe care vreți să-l primiți în mână. Calculatorul folosește anii dvs. de cotizare și ISR din caseta chihlimbar și returnează salariul mediu brut care îl atinge. Sub 3 ani de cotizare nu există supliment, deci baza fixă singură stabilește plafonul: 445 lei net la ISR 660 lei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Anii de cotizare, suplimentul și durata",
+      "id": "anii-de-cotizare-suplimentul-si-durata-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Art. 39 din Legea 76/2002. Aceiași ani stabilesc și suplimentul, și cât timp se plătește indemnizația. Pragul curent este evidențiat."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Ani de cotizare"
+                }
+              ],
+              [
+                {
+                  "text": "Supliment"
+                }
+              ],
+              [
+                {
+                  "text": "Durata"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "1 – 3"
+                }
+              ],
+              [
+                {
+                  "text": "0%"
+                }
+              ],
+              [
+                {
+                  "text": "6 luni"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "3 – 5"
+                }
+              ],
+              [
+                {
+                  "text": "3%"
+                }
+              ],
+              [
+                {
+                  "text": "6 luni"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "5 – 10"
+                }
+              ],
+              [
+                {
+                  "text": "5%"
+                }
+              ],
+              [
+                {
+                  "text": "9 luni"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "10 – 20"
+                }
+              ],
+              [
+                {
+                  "text": "7%"
+                }
+              ],
+              [
+                {
+                  "text": "12 luni peste 10 ani. 9 luni la exact 10 ani, cum scrie textul legii."
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Peste 20"
+                }
+              ],
+              [
+                {
+                  "text": "10%"
+                }
+              ],
+              [
+                {
+                  "text": "12 luni"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Verificare: 8 ani de cotizare, medie 6.000 lei. Baza 495 lei plus 5% din 6.000 (300 lei) = 795 lei brut. CASS 80 lei. Net 715 lei pe lună, 9 luni, total 6.435 lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Punct semnalat, nu ascuns: art. 39 alin. (1) dă 12 luni persoanelor cu stagiu de cotizare mai mare de 10 ani. La exact 10 ani instrumentul dă 9 luni, urmând textul legii. Multe ghiduri scriu 12 luni de la 10 ani. Decizia agenției stabilește durata în cazul dvs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ultimele dvs. calcule",
+      "id": "ultimele-dvs-calcule-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Păstrate doar cât pagina este deschisă. Nimic nu este stocat sau trimis nicăieri."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Niciun calcul încă în această vizită. Modificați orice câmp și istoricul începe aici."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum folosiți acest calculator. Ghid complet pas cu pas",
+      "id": "cum-folositi-acest-calculator-ghid-complet-pas-cu-pas-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tot ce conține instrumentul, ce face fiecare funcție, ce rezultat să așteptați și cum îl citiți. Urmați pașii în ordine prima dată. După aceea veți avea nevoie doar de pașii 1 la 4."
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "parts": [
+            [
+              {
+                "text": "Pasul 1. Alegeți situația dvs."
+              },
+              {
+                "text": "Ați lucrat și ați cotizat, sau sunteți absolvent fără cotizare încă. Alegerea de absolvent ascunde câmpurile de cotizare și plătește suma fixă pentru absolvenți: 50% din ISR, 330 lei brut la ISR 660 lei, timp de 6 luni. Așteptați-vă: rezultatul, pragul și tabelul trec toate la cazul de absolvent."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 2. Introduceți totalul anilor de cotizare."
+              },
+              {
+                "text": "Toți anii asigurați adunați, de la toate locurile de muncă. Lunile se socotesc ca fracții, deci 8 ani și 6 luni înseamnă 8,5. Așteptați-vă: treapta de supliment se schimbă la 3, 5, 10 și 20 de ani, iar durata se schimbă la 5 și peste 10 ani."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 3. Introduceți lunile de cotizare din ultimele 24 de luni."
+              },
+              {
+                "text": "Aceasta este poarta legală din art. 34: cel puțin 12 luni în ultimele 24. La 12 sau mai mult, nu apare niciun avertisment. Sub 12, o casetă chihlimbar spune că indemnizația nu s-ar acorda pe cifrele date, iar suma rămâne vizibilă ca să vedeți ce este în joc. Așteptați-vă: avertismentul, nu un zero ascuns."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 4. Introduceți media salariului de bază brut din ultimele 12 luni de stagiu."
+              },
+              {
+                "text": "Folosiți media veniturilor care au format baza de calcul a indemnizației, nu netul de pe fluturaș și nu o singură lună bună. Adeverința de la angajator și declarația D112 arată baza. Așteptați-vă: fiecare leu din această medie adaugă 3 până la 10 bani la indemnizația lunară, după treapta dvs. de supliment."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 5. Verificați caseta ISR din panoul chihlimbar."
+              },
+              {
+                "text": "Conține 660 lei, ISR în vigoare confirmat de ANOFM. ISR se actualizează în fiecare martie cu inflația, deci un drept stabilit după o actualizare din martie poate avea altă valoare. Dacă valoarea oficială diferă, suprascrieți caseta. Așteptați-vă: baza fixă, suma de absolvent și fiecare rezultat se mișcă odată cu cifra pe care o vedeți."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 6. Citiți cifra mare."
+              },
+              {
+                "text": "Este netul lunar pe care îl primiți în mână: indemnizația brută minus CASS 10%. Linia de sub ea repetă brutul, CASS-ul și durata, plus totalul primit în mână pe toată perioada. Textul mic de lângă cifra mare este ponderea din indemnizația brută pe care o păstrați."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 7. Citiți insigna pragului și bara colorată."
+              },
+              {
+                "text": "Insigna numește pragul în cuvinte și culoare: verdele este doar baza fixă, galbenul adaugă 3%, portocaliul 5%, portocaliul închis 7%, roșul 10%. Bara de sub ea arată cele cinci praguri ca cinci blocuri egale de culoare, cu un marcaj negru la anii dvs. de cotizare. Blocurile sunt egale pentru lizibilitate, deci judecați poziția după culoare și legendă, nu după distanța exactă. Cheia culorilor de lângă butoane definește fiecare culoare, iar același prag este evidențiat în tabelul de cotizare."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 8. Citiți tabelul de detaliere linie cu linie."
+              },
+              {
+                "text": "În ordine: baza fixă (75% din ISR), treapta de supliment, suplimentul în lei, indemnizația brută lunară, CASS 10%, netul lunar, durata în luni și totalurile pe toată perioada. Fiecare linie își arată propria formulă, ca să puteți recalcula orice cifră de mână."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 9. Încărcați un exemplu calculat cu o atingere."
+              },
+              {
+                "text": "Butoanele A la E completează câmpurile cu cele cinci cazuri calculate din tabelul de exemple de mai jos, câte unul per prag, iar butonul Absolvent încarcă cazul de absolvent. Așteptați-vă: detalierea, insigna, marcajul și evidențierea din tabel se mișcă împreună, ca să puteți verifica instrumentul pe tabel, linie cu linie."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 10. Calculați invers cu calculatorul de țintă."
+              },
+              {
+                "text": "Introduceți netul lunar dorit și atingeți Află media necesară. Așteptați-vă: salariul mediu brut care îl atinge, cu indemnizația brută și CASS-ul afișate ca să le puteți verifica. Sub 3 ani de cotizare, calculatorul vă spune direct când ținta este peste plafonul bazei fixe."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 11. Folosiți butoanele."
+              },
+              {
+                "text": "Calculează reîmprospătează după editări manuale. Copiază rezultatul pune un rezumat text în clipboard. Distribuie copiază o legătură care redeschide exact acest calcul. Descarcă adeverința salvează un rezumat imprimabil al rezultatului. Resetează revine la exemplul de referință de 8 ani și 6.000 lei. Fiecare buton se explică la trecerea mouse-ului sau la focalizare și confirmă dedesubt după ce a funcționat."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 12. Reluați orice din istoric și verificați avertismentele."
+              },
+              {
+                "text": "Ultimele calcule din această vizită sunt listate sub instrument. Lista trăiește doar cât pagina este deschisă, iar Șterge istoricul o golește. Câmpurile goale sau negative arată o eroare în linie și niciun rezultat nu este falsificat. Un salariu mediu mult peste intervalul obișnuit se calculează în continuare. Confirmă doar că este intenționat. Și rețineți domeniul: agenția stabilește suma finală din adeverințele dvs., deci acest rezultat este cifra pe care o dă legea pe numerele introduse."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este indemnizația de șomaj",
+      "id": "ce-este-indemnizatia-de-somaj-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Indemnizația de șomaj este o compensație parțială a veniturilor, pentru persoanele care și-au pierdut locul de muncă. Ea se plătește din bugetul asigurărilor pentru șomaj, prin AJOFM, după Legea nr. 76/2002."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Indemnizația nu înlocuiește salariul. Ea pornește de la 495 de lei și crește cu stagiul de cotizare și cu salariul avut. Din indemnizație se reține CASS 10%. Impozit pe venit nu se plătește."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cine primește indemnizație de șomaj",
+      "id": "cine-primeste-indemnizatie-de-somaj-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Primești indemnizație dacă îndeplinești patru condiții în același timp: ai cel puțin 12 luni de stagiu de cotizare în ultimele 24 de luni, nu ai venituri sau ai venituri mai mici decât ISR, nu îndeplinești condițiile de pensionare și ești înregistrat la AJOFM. După cât timp se ia șomajul? După 12 luni de stagiu de cotizare în ultimele 24 de luni, când depui cererea la AJOFM."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Depune cererea în 10 zile de la încetarea contractului de muncă, ca plata să înceapă de la data încetării. Dacă depui mai târziu, plata începe de la data cererii. Absolvenții primesc indemnizație fără stagiu de cotizare: 330 de lei pe lună, timp de 6 luni."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Calculator șomaj: cum se calculează indemnizația",
+      "id": "calculator-somaj-cum-se-calculeaza-indemnizatia-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Formula are două părți. Partea fixă este 75% din ISR: 75% din 660 de lei înseamnă 495 de lei. Partea a doua se adaugă de la 3 ani de stagiu: 3% din media salariului de bază brut din ultimele 12 luni la cel puțin 3 ani, 5% la cel puțin 5 ani, 7% la cel puțin 10 ani și 10% la cel puțin 20 de ani."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Stagiu de cotizare (calculator șomaj)"
+                }
+              ],
+              [
+                {
+                  "text": "Adaos la indemnizație"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "cel puțin 3 ani"
+                }
+              ],
+              [
+                {
+                  "text": "3%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "cel puțin 5 ani"
+                }
+              ],
+              [
+                {
+                  "text": "5%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "cel puțin 10 ani"
+                }
+              ],
+              [
+                {
+                  "text": "7%"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "cel puțin 20 ani"
+                }
+              ],
+              [
+                {
+                  "text": "10%"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Calculator șomaj: exemplu, 795 lei brut"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplu: ai 8 ani de stagiu și un salariu de bază brut mediu de 6.000 de lei pe ultimele 12 luni. Primești 495 de lei plus 5% din 6.000 de lei, adică 300 de lei. Indemnizația brută este 795 de lei pe lună. După CASS 10%, rămân 715,50 lei pe lună."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Absolvenții au o sumă fixă: 50% din ISR, adică 330 de lei pe lună, timp de 6 luni. Pentru ei nu se cere stagiu de cotizare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cât durează indemnizația",
+      "id": "cat-dureaza-indemnizatia-8",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Durata depinde de stagiul total de cotizare. Cu cel puțin 1 an de stagiu primești 6 luni. Cu cel puțin 5 ani primești 9 luni. Cu peste 10 ani primești 12 luni."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Plata se suspendă când începi un alt loc de muncă sau când veniturile tale trec de ISR. Plata încetează când refuzi un loc de muncă potrivit oferit prin AJOFM, când refuzi un curs de formare sau când îndeplinești condițiile de pensionare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce date îți trebuie",
+      "id": "ce-date-iti-trebuie-9",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Îți trebuie actul de identitate, adeverințele de venit pentru ultimele 12 luni de stagiu și documentele de încetare a contractului de muncă. Dosarul se depune la AJOFM din județul de domiciliu."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Calculatorul îți cere stagiul total de cotizare și media salariului de bază brut din ultimele 12 luni. Cu aceste două date, formula îți dă indemnizația brută și suma rămasă după CASS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce nu acoperă calculatorul",
+      "id": "ce-nu-acopera-calculatorul-10",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Calculatorul nu stabilește dacă ai dreptul la indemnizație. Dreptul îl stabilește AJOFM, la dosar, după verificarea stagiului și a veniturilor. Calculatorul nu calculează șomajul tehnic, care are altă formulă și alt plătitor."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Calculatorul nu include stimulentele de angajare și nici ajutoarele pentru absolvenți în afara indemnizației fixe de 330 de lei. Sumele se pot schimba când ISR se actualizează, iar valoarea exactă o stabilește AJOFM la data cererii."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-11",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Ce va calcula calculatorul de șomaj?",
+          "parts": [
+            [
+              {
+                "text": "Calculatorul estimează indemnizația lunară de șomaj, după stagiul de cotizare și veniturile avute. Formula este 495 de lei plus 3-10% din media salariului brut, după stagiu. Rezultatul este o estimare, iar suma oficială o stabilește AJOFM la dosar."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cine primește indemnizație de șomaj?",
+          "parts": [
+            [
+              {
+                "text": "Indemnizația o primesc persoanele fără loc de muncă, înscrise la AJOFM, cu cel puțin 12 luni de stagiu de cotizare în ultimele 24 de luni. Ea se acordă după încetarea contractului de muncă, dacă nu ai venituri peste ISR și nu îndeplinești condițiile de pensionare."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cum se calculează indemnizația de șomaj?",
+          "parts": [
+            [
+              {
+                "text": "Indemnizația se calculează din 75% din ISR, adică 495 de lei, plus un procent din media salariului de bază brut din ultimele 12 luni: 3% de la 3 ani de stagiu, 5% de la 5 ani, 7% de la 10 ani și 10% de la 20 de ani. Din sumă se reține CASS 10%."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Cât timp se primește indemnizația de șomaj?",
+          "parts": [
+            [
+              {
+                "text": "Durata indemnizației depinde de stagiul de cotizare: 6 luni pentru cel puțin 1 an de stagiu, 9 luni pentru cel puțin 5 ani și 12 luni pentru peste 10 ani. Absolvenții primesc 6 luni."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce este diferența dintre șomaj și șomaj tehnic?",
+          "parts": [
+            [
+              {
+                "text": "Șomajul este indemnizația pentru persoanele fără loc de muncă, plătită de AJOFM. Șomajul tehnic este suspendarea contractului de muncă, cu indemnizație de 75% din salariul de bază, plătită de angajator."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce acte îți trebuie pentru dosarul de șomaj?",
+          "parts": [
+            [
+              {
+                "text": "Îți trebuie actul de identitate, adeverințele de venit și documentele de încetare a contractului. Dosarul se depune la AJOFM din județul de domiciliu, în 10 zile de la încetarea contractului, ca plata să înceapă de la data încetării."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Se poate cumula șomajul cu alt venit?",
+          "parts": [
+            [
+              {
+                "text": "Indemnizația de șomaj se poate cumula numai cu venituri mai mici decât ISR, adică sub 660 de lei. Veniturile peste această limită suspendă plata indemnizației. Anunță AJOFM când începi o activitate plătită."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce se întâmplă dacă refuzi un loc de muncă oferit?",
+          "parts": [
+            [
+              {
+                "text": "Refuzul unui loc de muncă potrivit, oferit prin AJOFM, poate duce la încetarea indemnizației. La fel se întâmplă dacă refuzi un curs de formare profesională. Regulile exacte sunt cele din Legea nr. 76/2002."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-12",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Legea nr. 76/2002 privind sistemul asigurărilor pentru șomaj și stimularea ocupării forței de muncă"
+              }
+            ],
+            [
+              {
+                "text": "HG nr. 174/2002, normele de aplicare a Legii nr. 76/2002"
+              }
+            ],
+            [
+              {
+                "text": "ANOFM, anofm.ro"
+              }
+            ],
+            [
+              {
+                "text": "Legea nr. 141/2025 (ISR 660 lei în 2026)"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Instrumente conexe",
+      "id": "instrumente-conexe-13",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026 — brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator șomaj tehnic 2026: indemnizație 75%",
+                "href": "/calculator-somaj-tehnic/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator concediu de odihnă 2026: zile și bani",
+                "href": "/calculator-concediu-odihna/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator ore suplimentare 2026: spor 75% și plată",
+                "href": "/calculator-ore-suplimentare/"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

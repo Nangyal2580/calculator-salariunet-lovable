@@ -1,0 +1,592 @@
+{
+  "id": 105,
+  "kind": "calculator",
+  "status": "draft",
+  "slug": "calculator-concediu-odihna",
+  "path": "/calculator-concediu-odihna",
+  "title": "Calculator concediu de odihnă 2026: zile și bani",
+  "h1": "Calculator concediu de odihnă 2026: zile și bani",
+  "seoTitle": "Calculator concediu de odihnă 2026: zile și bani",
+  "seoDescription": "Calculator concediu de odihnă 2026: afli câte zile ți se cuvin și cât primești în concediu, cu baza de calcul din lege. Gratuit, fără cont.",
+  "categories": [],
+  "date": "2026-11-24",
+  "modified": "2026-11-25",
+  "author": "bilal",
+  "excerpt": "Calculează concediul de odihnă plătit în România: câte zile lucrătoare conține o perioadă, ce indemnizație zilnică îți garantează legea, cât primești brut și net estimat și câte zile îți mai rămân — inclusiv zilele reportate și compensarea la încetarea contractului.",
+  "fields": [
+    {
+      "label": "Prima zi de concediu",
+      "hint": "",
+      "value": "2026-08-03",
+      "type": "date",
+      "options": []
+    },
+    {
+      "label": "Ultima zi de concediu",
+      "hint": "",
+      "value": "2026-08-14",
+      "type": "date",
+      "options": []
+    },
+    {
+      "label": "Zile suplimentare din contract / contract colectiv (zile/an)",
+      "hint": "",
+      "value": "0",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Lucrez în condiții grele, periculoase sau vătămătoare sau mă încadrez la art. 147 (handicap, sub 18 ani) — cel puțin +3 zile suplimentare prin lege",
+      "hint": "",
+      "value": "false",
+      "type": "checkbox",
+      "options": []
+    },
+    {
+      "label": "Zile de concediu deja efectuate anul acesta",
+      "hint": "",
+      "value": "5",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Zile reportate din anul trecut (utilizabile în 18 luni)",
+      "hint": "",
+      "value": "0",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Salariul de bază lunar (brut)",
+      "hint": "",
+      "value": "6000",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Sporuri permanente (brut, lunar)",
+      "hint": "",
+      "value": "500",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Brut — acum 3 luni",
+      "hint": "",
+      "value": "6500",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Brut — acum 2 luni",
+      "hint": "",
+      "value": "6500",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Brut — luna trecută",
+      "hint": "",
+      "value": "6500",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Persoane în întreținere (pentru estimarea netului)",
+      "hint": "",
+      "value": "0",
+      "type": "select",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4+"
+      ]
+    },
+    {
+      "label": "Aceasta este funcția de bază — necesară pentru deducerea personală în estimarea netului",
+      "hint": "",
+      "value": "true",
+      "type": "checkbox",
+      "options": []
+    },
+    {
+      "label": "Zile de concediu neefectuate la încetare",
+      "hint": "",
+      "value": "8",
+      "type": "number",
+      "options": []
+    }
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Calculează concediul de odihnă plătit în România: câte zile lucrătoare conține o perioadă, ce indemnizație zilnică îți garantează legea, cât primești brut și net estimat și câte zile îți mai rămân — inclusiv zilele reportate și compensarea la încetarea contractului."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Reguli verificate la 18 nov. 2026 · Codul muncii (Legea 53/2003), art. 145 și 150 · Sărbători legale 2026 · Motor salarial: reguli iulie-decembrie 2026 (salariu minim 4.325 lei)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "1 · Concediul tău, plata ta",
+      "id": "1-concediul-tau-plata-ta-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Gratuit pentru totdeauna — calcule nelimitate, fără înregistrare, fără limită orară, zilnică, săptămânală, lunară sau anuală."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Perioada de concediu"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Weekendurile și sărbătorile legale din perioadă nu se numără niciodată ca zile de concediu — calendarul de mai jos arată exact care zile se numără."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Dreptul tău anual"
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Salariul tău (brut, lei / lună)"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Legea compară două valori zilnice și ți-o plătește pe cea mai mare: (A) media zilnică din ultimele 3 luni și (B) salariul de bază actual pe zi lucrătoare. Introdu brutul ultimelor 3 luni complete mai jos — zilele lucrătoare ale acelor luni se numără automat din calendar."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Rezultatul tău"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Indemnizație brută pentru această perioadă:"
+            },
+            {
+              "text": "—"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Element"
+                }
+              ],
+              [
+                {
+                  "text": "Valoare"
+                }
+              ],
+              [
+                {
+                  "text": "Cum se citește"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Calendar: luna în care începe concediul"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2 · Dacă contractul încetează: compensarea concediului neefectuat",
+      "id": "2-daca-contractul-inceteaza-compensarea-concediului-neefectuat-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Concediul neefectuat nu poate fi plătit în mod normal în timpul angajării — dar la încetarea contractului, fiecare zi nefolosită trebuie compensată în bani la aceeași valoare zilnică. Introdu zilele nefolosite; valoarea este cea câștigătoare din calculul de mai sus (apasă mai întâi Calculează)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Istoricul sesiunii (doar vizita aceasta)",
+      "id": "istoricul-sesiunii-doar-vizita-aceasta-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Ultimele tale calcule din această vizită, păstrate doar în memoria paginii — nimic nu se stochează și nu se trimite nicăieri. Reîncărcarea paginii le șterge."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Niciun calcul încă."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Calculator concediu de odihnă: cum se folosește, ghid complet pas cu pas",
+      "id": "calculator-concediu-de-odihna-cum-se-foloseste-ghid-complet-pas-c-4",
+      "blocks": [
+        {
+          "type": "ol",
+          "parts": [
+            [
+              {
+                "text": "Alege perioada."
+              },
+              {
+                "text": "Setează prima și ultima zi de concediu. Instrumentul numără doar zilele lucrătoare: sâmbetele, duminicile și sărbătorile legale din perioadă sunt excluse automat. Calendarul de sub rezultat arată zilele numărate cu contur verde, weekendurile gri și sărbătorile galben."
+              }
+            ],
+            [
+              {
+                "text": "Setează dreptul anual."
+              },
+              {
+                "text": "Oricine primește cel puțin 20 de zile lucrătoare pe an (art. 145), circa 1,67 zile pentru fiecare lună lucrată. Bifează caseta dacă art. 147 îți dă cel puțin 3 zile suplimentare și adaugă zilele suplimentare din contractul tău. Cele 3 zile se dau pentru condiții grele, periculoase sau vătămătoare, pentru handicap sau pentru angajații sub 18 ani. Apoi introdu zilele deja efectuate și cele reportate din anul trecut."
+              }
+            ],
+            [
+              {
+                "text": "Introdu salariul."
+              },
+              {
+                "text": "Salariul de bază plus sporurile permanente formează brutul lunar actual. Cele trei casete lunare alimentează media pe 3 luni. Folosește cifrele brute de pe fluturaș, înainte de orice reținere."
+              }
+            ],
+            [
+              {
+                "text": "Apasă Calculează."
+              },
+              {
+                "text": "Primești: zilele lucrătoare din perioadă, ambele valori zilnice alăturate cu cea câștigătoare (mai mare) marcată, indemnizația brută totală, un net estimat și soldul rămas după acest concediu. Bara arată dreptul folosit versus nefolosit: verde-albăstrui este folosit, albastru este încă nefolosit."
+              }
+            ],
+            [
+              {
+                "text": "Citește comparația valorilor zilnice."
+              },
+              {
+                "text": "Prin lege (art. 150) indemnizația zilnică este CEA MAI MARE dintre: (A) media zilnică brută din ultimele 3 luni și (B) salariul de bază actual împărțit la zilele lucrătoare ale lunii de concediu. Dacă câștigă (A), orele suplimentare sau bonusurile recente îți protejează plata. Dacă câștigă (B), o mărire recentă o face. Niciuna nu poate fi legal subcotată."
+              }
+            ],
+            [
+              {
+                "text": "Înțelege netul estimat."
+              },
+              {
+                "text": "Indemnizația se impozitează ca salariul: CAS 25%, CASS 10%, apoi impozit 10% după deducerea personală. Deducerea se împarte proporțional cu restul plății lunii. Estimarea folosește regulile salariale iulie-decembrie 2026, inclusiv minimul de 4.325 lei și grila de deducere. Compară cu fluturașul real: dacă luna conține și zile lucrate, bonusuri sau alte venituri, cifrele diferă."
+              }
+            ],
+            [
+              {
+                "text": "Verifică soldul și avertizarea roșie."
+              },
+              {
+                "text": "Sold = 20 + zile suplimentare + zile reportate − zile deja efectuate − această perioadă. Dacă perioada depășește soldul, apare o avertizare roșie: zilele suplimentare nu sunt concediu plătit decât dacă angajatorul le acordă (pot deveni concediu fără plată). Zilele reportate trebuie acordate în 18 luni de la anul din care provin."
+              }
+            ],
+            [
+              {
+                "text": "Folosește Copiază sau Descarcă."
+              },
+              {
+                "text": "Copiază pune un rezumat text în clipboard. Descarcă îl salvează ca fișier .txt. Linia de confirmare de sub butoane îți spune care a reușit."
+              }
+            ],
+            [
+              {
+                "text": "Compensarea la încetare."
+              },
+              {
+                "text": "Secțiunea 2 înmulțește zilele nefolosite cu aceeași valoare zilnică câștigătoare. Este singura situație în care concediul neefectuat se plătește în bani. În timpul angajării, concediul se efectuează în zile, nu în bani. Calculator concediu de odihnă folosește aceeași valoare zilnică și pentru compensarea la încetare."
+              }
+            ],
+            [
+              {
+                "text": "Limba."
+              },
+              {
+                "text": "EN/RO de sus schimbă toată pagina. Site-ul se lansează în română, cu comutator în engleză."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Calculator concediu de odihnă: cheia culorilor"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Nicio altă culoare de fundal nu este folosită cu semnificație în acest instrument."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Calculator concediu de odihnă"
+                }
+              ],
+              [
+                {
+                  "text": "Regulă"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Zile minime pe an"
+                }
+              ],
+              [
+                {
+                  "text": "20 de zile lucrătoare (art. 145)"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Când se plătește indemnizația"
+                }
+              ],
+              [
+                {
+                  "text": "Cu cel puțin 5 zile lucrătoare înainte de plecare"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Valoarea zilnică"
+                }
+              ],
+              [
+                {
+                  "text": "Cea mai mare dintre media pe 3 luni și salariul de bază plus sporurile permanente"
+                }
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-5",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Câte zile de concediu de odihnă am în România?",
+          "parts": [
+            [
+              {
+                "text": "Cel puțin 20 de zile lucrătoare pe an pentru un an complet lucrat (Codul muncii art. 145), proporțional cu timpul lucrat în an, circa 1,67 zile pe lună. Munca în condiții grele, periculoase sau vătămătoare, handicapul și vârsta sub 18 ani adaugă cel puțin 3 zile (art. 147), iar contractul sau contractul colectiv poate adăuga mai multe."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Poate indemnizația de concediu să fie mai mică decât salariul normal?",
+          "parts": [
+            [
+              {
+                "text": "Nu. Art. 150 garantează valoarea mai mare dintre media zilnică din ultimele 3 luni și valoarea zilnică a salariului de bază actual. Exact această comparație ți-o arată calculatorul rând cu rând."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce se întâmplă cu zilele pe care nu le iau?",
+          "parts": [
+            [
+              {
+                "text": "Se reportează, iar angajatorul trebuie să ți le acorde în 18 luni de la sfârșitul anului din care provin. Se plătesc în bani doar dacă contractul încetează înainte să le efectuezi."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Sărbătorile legale din concediu se numără?",
+          "parts": [
+            [
+              {
+                "text": "Nu, sărbătorile legale și weekendurile nu sunt zile de concediu. Dacă 15 august cade în concediul tău, ziua nu se scade din sold. Calculatorul o exclude automat (galben în calendar)."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce intră în baza de calcul a indemnizației de concediu?",
+          "parts": [
+            [
+              {
+                "text": "În baza de calcul intră media veniturilor brute din ultimele 3 luni (art. 150), dar cel puțin salariul de bază plus sporurile permanente din perioada concediului, se ia suma mai mare. Sporurile permanente intră, bonusurile ocazionale, orele suplimentare și tichetele de masă nu intră. Indemnizația de hrană este exclusă (Decizia 13/2024 a ÎCCJ)."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Când trebuie plătită indemnizația de concediu?",
+          "parts": [
+            [
+              {
+                "text": "Indemnizația de concediu se plătește cu cel puțin 5 zile lucrătoare înainte de plecarea în concediu (art. 150 alin. (3)). Ea nu se poate plăti după întoarcerea din concediu."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Se impozitează indemnizația de concediu de odihnă?",
+          "parts": [
+            [
+              {
+                "text": "Da, indemnizația de concediu se impozitează ca venit salarial, cu CAS 25%, CASS 10% și impozit pe venit de 10%. Ea intră în brutul lunii în care se plătește. Angajatorul plătește separat CAM 2,25%."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Se poate lua concediul de odihnă în mai multe tranșe?",
+          "parts": [
+            [
+              {
+                "text": "Da, concediul de odihnă se poate lua în mai multe tranșe, cu acordul angajatorului. Fiecare tranșă se plătește separat, înainte de plecarea în concediu."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Surse oficiale: Codul muncii: Legea 53/2003 (art. 144–153, concediul de odihnă), portalul oficial de legislație al Guvernului; sărbătorile legale 2026 conform art. 139 din același Cod; reguli de impozitare salarială pentru netul estimat: Codul fiscal: Legea 227/2015 și salariul minim iulie-decembrie 2026 de 4.325 lei (hotărâre oficială a Guvernului). Estimări orientative: cifra obligatorie o dau fluturașul sau departamentul HR."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Calculator concediu de odihnă, calculator-salariunet.ro."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Instrumente conexe",
+      "id": "instrumente-conexe-6",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026 — brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator ore suplimentare 2026: spor 75% și plată",
+                "href": "/calculator-ore-suplimentare/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator șomaj tehnic 2026: indemnizație 75%",
+                "href": "/calculator-somaj-tehnic/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator creștere copil 2026: 85% din venitul net",
+                "href": "/calculator-crestere-copil/"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

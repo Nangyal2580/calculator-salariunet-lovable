@@ -1,0 +1,840 @@
+{
+  "id": 109,
+  "kind": "calculator",
+  "status": "draft",
+  "slug": "calculator-diurna",
+  "path": "/calculator-diurna",
+  "title": "Calculator diurnă 2026: plafon neimpozabil 57,50 lei",
+  "h1": "Calculator diurnă 2026: plafon neimpozabil 57,50 lei",
+  "seoTitle": "Calculator diurnă 2026: plafon neimpozabil 57,50 lei",
+  "seoDescription": "Calculator diurnă 2026: afli partea neimpozabilă până la 57,50 lei pe zi și impozitul pe depășire. Gratuit, fără cont.",
+  "categories": [],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Diurna pentru o deplasare în interes de serviciu este neimpozabilă doar până la un plafon legal. Introdu fiecare deplasare, în țară sau în străinătate, cu zilele, suma acordată pe zi și plafonul, și vezi într-un singur rezultat: diurna totală, partea neimpozabilă, excedentul impozabil cu CAS, CASS și impozit, cât ajunge la angajat și cât costă deplasarea angajatorul. Mai multe deplasări în aceeași lună se adună înainte de aplicarea plafonului lunar, exact ca pe un fluturaș real.",
+  "fields": [
+    {
+      "label": "Salariul de bază brut lunar (lei)",
+      "hint": "Salariul de bază din contract al angajatului. Este folosit doar pentru plafonul lunar neimpozabil de mai jos — diurna însăși nu depinde de salariu.",
+      "value": "5000",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Plafon lunar: diurna neimpozabilă dintr-o lună ≤ acest × salariul de bază",
+      "hint": "⚠ Valoare de lucru 3: de verificat în Codul Fiscal art. 76 înainte de lansare. Vezi căsuța semnalată din partea de sus. Chiar dacă fiecare zi este sub plafonul zilnic, diurna neimpozabilă a lunii nu poate depăși acest plafon. Restul devine impozabil. Setează 0 pentru a dezactiva plafonul lunar.",
+      "value": "3",
+      "type": "number",
+      "options": []
+    },
+    {
+      "label": "Curs valutar (lei pentru 1 EUR)",
+      "hint": "Necesar pentru că ai adăugat o deplasare externă: taxele se datorează în lei. Introdu cursul oficial BNR pentru data relevantă, publicat pe site-ul oficial guvernamental BNR. Instrumentul nu inventează și nu preia niciun curs. Fără el, deplasările externe arată totalurile în EUR, dar nu și împărțirea taxelor în lei.",
+      "value": "",
+      "type": "number",
+      "options": []
+    }
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Diurna pentru o deplasare în interes de serviciu este neimpozabilă doar până la un plafon legal. Introdu fiecare deplasare, în țară sau în străinătate, cu zilele, suma acordată pe zi și plafonul, și vezi într-un singur rezultat: diurna totală, partea neimpozabilă, excedentul impozabil cu CAS, CASS și impozit, cât ajunge la angajat și cât costă deplasarea angajatorul. Mai multe deplasări în aceeași lună se adună înainte de aplicarea plafonului lunar, exact ca pe un fluturaș real."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Nicio deplasare externă încă — căsuța cursului valutar apare aici imediat ce o deplasare este setată pe „Extern (EUR)”."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Unde se duce diurna acordată"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Linie"
+                }
+              ],
+              [
+                {
+                  "text": "Cum se calculează"
+                }
+              ],
+              [
+                {
+                  "text": "Lei"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Toate sumele în lei sunt rotunjite la leu întreg — de exemplu, 3 × 57,50 = 172,50 lei este arătat ca 173 lei neimpozabili."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": []
+        },
+        {
+          "type": "h3",
+          "segments": [
+            {
+              "text": "Calculator diurnă: legenda culorilor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Dacă se schimbă suma zilnică?",
+      "id": "daca-se-schimba-suma-zilnica-1",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Înainte de aprobarea unei deplasări, vezi ce face fiecare sumă zilnică la taxe: tabelul păstrează totalul zilelor și plafoanele deplasărilor tale și variază doar suma acordată pe zi — la plafon, la suma curentă și peste ea. Totul este recalculat cu plafonul lunar inclus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ultimele tale calcule",
+      "id": "ultimele-tale-calcule-2",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Păstrate doar cât pagina este deschisă — nimic nu se stochează sau trimite. Atinge o linie pentru a reîncărca acel calcul."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Niciun calcul în această vizită — modifică orice căsuță și istoricul pornește aici."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cum folosești calculatorul: ghid complet, pas cu pas",
+      "id": "cum-folosesti-calculatorul-ghid-complet-pas-cu-pas-3",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tot ce conține instrumentul, ce face fiecare funcție, ce rezultat să aștepți și cum îl citești. Urmează pașii în ordine prima dată. Apoi ai nevoie doar de pașii 1–5."
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "parts": [
+            [
+              {
+                "text": "Pasul 1: Alege destinația deplasării."
+              },
+              {
+                "text": "„Intern, România (lei)” pentru deplasări în țară: sumele sunt în lei. „Extern, străinătate (EUR)” pentru deplasări în străinătate: sumele sunt în euro, iar în dreapta apare căsuța cursului valutar, ca taxele să poată fi calculate în lei. Etichetele de valută din căsuța deplasării se schimbă odată cu alegerea."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 2: Introdu zilele deplasării."
+              },
+              {
+                "text": "Numără fiecare zi de delegare, inclusiv ziua plecării și a întoarcerii, diurna se acordă pentru fiecare dintre ele. Sunt permise jumătăți de zi (scrie 2,5) pentru o deplasare care începe sau se termină la jumătatea zilei, dacă regulamentul firmei o acordă astfel. Totalul deplasării este zile × suma zilnică."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 3: Introdu suma acordată pe zi."
+              },
+              {
+                "text": "Aceasta este suma pe care angajatorul o acordă, din ordinul de deplasare sau regulamentul intern, nu plafonul. Poate fi mai mică, egală sau mai mare decât plafonul neimpozabil. Instrumentul le tratează pe toate trei. Tot ce depășește plafonul apare în rezultat ca excedent impozabil portocaliu."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 4: Verifică plafonul neimpozabil pe zi, nu sări acest pas."
+              },
+              {
+                "text": "Căsuța pentru intern este pre-completată cu plafonul verificat de 57,50 lei/zi (2,5 × 23 lei, Ordinul 1235/2023; HG 714/2018). Căsuța pentru extern este pre-completată cu valoarea de lucru de 87,50 EUR/zi, pe care cercetarea noastră nu a reverificat-o în textul oficial, căsuța semnalată din partea de sus explică de ce. Înainte de a te baza pe un rezultat, confirmă plafonul extern în vigoare (nivelul din HG 714/2018 × multiplicatorul din Codul Fiscal art. 76, pentru extern, nivelul diferă pe țară) și suprascrie căsuța dacă e nevoie. Și căsuța pentru intern rămâne editabilă, deci suprascrie-o dacă textul oficial în vigoare diferă. Instrumentul refuză să calculeze cu plafonul gol în loc să-l ghicească, o căsuță goală dă un mesaj de eroare, niciodată o împărțire inventată."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 5: Adaugă alte deplasări din aceeași lună, dacă există."
+              },
+              {
+                "text": "Apasă „+ Adaugă altă deplasare în aceeași lună” (până la 4 deplasări). Contează pentru că plafonul lunar privește întreaga lună: două deplasări, fiecare neimpozabilă separat, pot depăși împreună plafonul. Fiecare deplasare își păstrează destinația, zilele, suma și plafonul. Butonul de ștergere elimină doar deplasarea respectivă. Rezultatul totalizează mai întâi toate deplasările, apoi aplică plafoanele."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 6: Introdu salariul de bază și verifică plafonul lunar."
+              },
+              {
+                "text": "Căsuța salariului conține salariul de bază brut lunar al angajatului. Căsuța plafonului conține multiplicatorul. Valoarea de lucru este 3, tot de verificat, aceeași căsuță semnalată. Diurna neimpozabilă a lunii nu poate depăși niciodată multiplicator × salariu, chiar dacă fiecare zi este sub plafonul ei zilnic. Setează multiplicatorul la 0 pentru a modela un caz fără plafon lunar. Când plafonul intervine, detalierea arată o linie separată „plafon lunar aplicat” și mută diferența în excedentul impozabil."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 7: Pentru deplasări externe, introdu cursul valutar."
+              },
+              {
+                "text": "Taxele se datorează în lei, deci sumele în euro sunt convertite la cursul scris de tine, folosește cursul oficial BNR pentru data relevantă, de pe site-ul oficial guvernamental BNR. Instrumentul nu inventează și nu preia niciodată un curs. Dacă căsuța este goală, deplasările externe arată totalurile și împărțirea neimpozabil/impozabil în euro, dar rezultatul în lei este pus pe pauză și pagina o spune clar, nu prezintă niciodată o cifră în lei construită pe un curs ghicit."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 8: Citește rezultatul principal."
+              },
+              {
+                "text": "Cifra mare este cât primește angajatul din diurnă, după reținerea taxelor pe excedent. Alături este totalul acordat, diferența dintre ele este exact CAS + CASS + impozitul pe excedent, nimic altceva. Dedesubt, o frază împarte luna: zile, total acordat, parte neimpozabilă, parte impozabilă."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 9: Citește bara colorată."
+              },
+              {
+                "text": "Bara împarte diurna acordată în cinci părți: partea neimpozabilă (verde aprins), partea după taxe a excedentului (verde închis), CAS (turcoaz stins), CASS (verde pal) și impozit (portocaliu-maro). Când nu există excedent, bara este un singur segment verde aprins, semnul vizual al unei deplasări complet neimpozabile. Fiecare culoare este definită în legenda de sub tabel."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 10: Citește tabelul linie cu linie."
+              },
+              {
+                "text": "Fiecare deplasare apare cu formula ei („3 zile × 100 lei/zi”), apoi totalurile: acordat, neimpozabil sub plafoanele zilnice, linia plafonului lunar când se aplică, excedentul impozabil, CAS 25% și CASS 10% pe excedent, baza impozabilă, impozitul de 10%, cât primește angajatul, și la final CAM 2,25% al angajatorului pe excedent și costul total al angajatorului. O notă de modelare: pe un fluturaș real, excedentul se adaugă la venitul salarial al lunii, iar deducerea personală se calculează o singură dată, pe suma combinată. Instrumentul impozitează excedentul separat (fără o a doua deducere), lectura prudentă, menționată aici pentru ca un contabil să o poată ajusta."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 11: Folosește butoanele."
+              },
+              {
+                "text": "Calculează"
+              },
+              {
+                "text": " reîmprospătează după editări manuale (și tastarea recalculează live). "
+              },
+              {
+                "text": "Copiază rezultatul"
+              },
+              {
+                "text": " pune un rezumat text în clipboard. "
+              },
+              {
+                "text": "Descarcă decontul"
+              },
+              {
+                "text": " salvează un decont tipăribil cu deplasările, plafoanele folosite și împărțirea completă. "
+              },
+              {
+                "text": "Resetează"
+              },
+              {
+                "text": " revine la exemplul A. Cele patru butoane de exemplu (A, B, C și D) încarcă exemple complete, inclusiv unul în care intervine plafonul lunar. Fiecare buton se explică la trecerea cu mouse-ul sau la focus, înainte să funcționeze, și confirmă dedesubt după."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 12: Compară sumele zilnice înainte de a aproba o deplasare."
+              },
+              {
+                "text": "În cardul „Dacă se schimbă suma zilnică?”, generează tabelul: pentru suma de la plafon, suma curentă și două sume peste ea, arată totalul acordat, partea neimpozabilă, excedentul, taxele și cât primește angajatul. Lecția pe care tabelul o face vizibilă: fiecare leu acordat peste plafon valorează doar 58–59 de bani în mână, pentru că excedentul este taxat ca salariul. Descarcă tabelul CSV pentru nota de aprobare."
+              }
+            ],
+            [
+              {
+                "text": "Pasul 13: Știi ce nu decide instrumentul."
+              },
+              {
+                "text": "Instrumentul calculează bani din plafoanele pe care i le dai. Nu certifică plafoanele. Plafonul intern este verificat la 57,50 lei/zi (Ordinul 1235/2023; HG 714/2018), dar nivelurile externe pe țară, plafonul lunar și dacă o plată concretă este delegare sau detașare (același mecanism de plafon, documente diferite) sunt întrebări juridice. Căsuța semnalată din partea de sus rămâne până la verificarea nivelurilor externe și a plafonului lunar în textul oficial. Pentru o sumă obligatorie, verifică fluturașul real sau un contabil. Instrumentul este gratuit și nelimitat: fă câte verificări ai nevoie, fără cont, fără limită pe zi sau pe lună."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce este diurna?",
+      "id": "ce-este-diurna-4",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Diurna este o sumă zilnică fixă pe care angajatorul o acordă angajatului care călătorește în interes de serviciu, în delegare, o deplasare scurtă dispusă de angajator, sau în detașare, o muncă temporară în alt loc decât cel obișnuit, pentru a acoperi costul suplimentar al hranei și nevoilor zilnice la destinație. Nu este salariu și nu este o decontare pe bază de bonuri: se plătește pe zi de deplasare, la nivelul stabilit prin ordinul de deplasare și regulile interne ale angajatorului. Transportul și cazarea sunt separate, se decontează sau se plătesc direct și nu fac parte din diurnă. Acest calculator diurnă îți arată partea neimpozabilă și excedentul impozabil pentru fiecare deplasare, înainte să aprobi ordinul de deplasare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Calculator diurnă: cum funcționează plafonul neimpozabil, zilnic și lunar",
+      "id": "calculator-diurna-cum-functioneaza-plafonul-neimpozabil-zilnic-si-5",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Două plafoane decid cât din diurnă este neimpozabilă, și ambele sunt aplicate în instrumentul de mai sus. "
+            },
+            {
+              "text": "Plafonul zilnic:"
+            },
+            {
+              "text": " conform Codului Fiscal art. 76, diurna nu se impozitează până la un multiplu al nivelului zilnic stabilit pentru instituțiile publice în HG 714/2018. Partea acordată peste acel nivel este tratată ca venit salarial. "
+            },
+            {
+              "text": "Plafonul lunar:"
+            },
+            {
+              "text": " diurna neimpozabilă totală a lunii este plafonată și printr-un multiplu al salariului de bază al angajatului, deci o lună plină de deplasări poate deveni parțial impozabilă chiar dacă nicio zi nu își depășește plafonul. Excedentul, din oricare plafon ar rezulta, este taxat exact ca salariul: CAS 25%, CASS 10%, apoi impozit 10% pe rest, iar angajatorul datorează CAM 2,25% pe el. "
+            },
+            {
+              "text": "Plafonul zilnic intern este verificat la 57,50 lei/zi (Ordinul 1235/2023; HG 714/2018); nivelurile externe și plafonul lunar sunt semnalate în partea de sus a paginii ca fiind de verificat"
+            },
+            {
+              "text": ": instrumentul le arată ca căsuțe editabile și calculează din cifrele pe care le vezi, niciodată dintr-o cifră ascunsă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Diurnă internă vs externă",
+      "id": "diurna-interna-vs-externa-6",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pentru deplasările în țară, diurna se stabilește și se plătește în lei, raportat la plafonul intern. Pentru deplasările în străinătate se acordă de regulă în euro (sau moneda destinației), raportat la un plafon extern care urmează nivelul din HG 714/2018 pentru țara respectivă, nivelul nu este o singură cifră pentru toate țările, de aceea instrumentul cere plafonul la fiecare deplasare în loc să presupună unul. Pentru că contribuțiile și impozitul se datorează în lei, sumele externe sunt convertite la cursul oficial BNR introdus de tine pentru data relevantă. O deplasare cu segment intern și segment extern se introduce ca două deplasări în aceeași lună, iar plafonul lunar se aplică totalului lor combinat în lei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Exemple calculate: verifică instrumentul pe ele",
+      "id": "exemple-calculate-verifica-instrumentul-pe-ele-7",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Fiecare exemplu de mai jos este încărcat de unul dintre butoanele A, B, C și D de deasupra calculatorului, cu valorile plafoanelor arătate în instrument. Verifică instrumentul pe ele, linie cu linie."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "text": "Exemplu"
+                }
+              ],
+              [
+                {
+                  "text": "Acordat"
+                }
+              ],
+              [
+                {
+                  "text": "Neimpozabil"
+                }
+              ],
+              [
+                {
+                  "text": "Excedent"
+                }
+              ],
+              [
+                {
+                  "text": "CAS"
+                }
+              ],
+              [
+                {
+                  "text": "CASS"
+                }
+              ],
+              [
+                {
+                  "text": "Impozit"
+                }
+              ],
+              [
+                {
+                  "text": "Primit"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "A: "
+                },
+                {
+                  "text": "3 zile intern × 100 lei, plafon 57,50, salariu 5.000"
+                }
+              ],
+              [
+                {
+                  "text": "300"
+                }
+              ],
+              [
+                {
+                  "text": "173"
+                }
+              ],
+              [
+                {
+                  "text": "127"
+                }
+              ],
+              [
+                {
+                  "text": "32"
+                }
+              ],
+              [
+                {
+                  "text": "13"
+                }
+              ],
+              [
+                {
+                  "text": "8"
+                }
+              ],
+              [
+                {
+                  "text": "247"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "B: "
+                },
+                {
+                  "text": "2 zile intern × 40 lei, plafon 57,50"
+                }
+              ],
+              [
+                {
+                  "text": "80"
+                }
+              ],
+              [
+                {
+                  "text": "80"
+                }
+              ],
+              [
+                {
+                  "text": "0"
+                }
+              ],
+              [
+                {
+                  "text": "0"
+                }
+              ],
+              [
+                {
+                  "text": "0"
+                }
+              ],
+              [
+                {
+                  "text": "0"
+                }
+              ],
+              [
+                {
+                  "text": "80"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "C: "
+                },
+                {
+                  "text": "4 zile extern × 100 EUR, plafon 87,50 EUR, curs 5,0000, salariu 8.000"
+                }
+              ],
+              [
+                {
+                  "text": "2,000"
+                }
+              ],
+              [
+                {
+                  "text": "1,750"
+                }
+              ],
+              [
+                {
+                  "text": "250"
+                }
+              ],
+              [
+                {
+                  "text": "63"
+                }
+              ],
+              [
+                {
+                  "text": "25"
+                }
+              ],
+              [
+                {
+                  "text": "16"
+                }
+              ],
+              [
+                {
+                  "text": "1,896"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "D: "
+                },
+                {
+                  "text": "30 zile intern × 200 lei, plafon 150, salariu 1.000 → plafon lunar 3.000"
+                }
+              ],
+              [
+                {
+                  "text": "6,000"
+                }
+              ],
+              [
+                {
+                  "text": "3,000"
+                }
+              ],
+              [
+                {
+                  "text": "3,000"
+                }
+              ],
+              [
+                {
+                  "text": "750"
+                }
+              ],
+              [
+                {
+                  "text": "300"
+                }
+              ],
+              [
+                {
+                  "text": "195"
+                }
+              ],
+              [
+                {
+                  "text": "4,755"
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Toate sumele sunt rotunjite la leu întreg, partea neimpozabilă a exemplului A este 3 × 57,50 = 172,50 lei, arătată ca 173 lei."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Exemplul D arată plafonul lunar în acțiune: plafoanele zilnice singure ar lăsa 4.500 lei neimpozabili (30 × 150), dar plafonul de 3 × 1.000 lei salariu taie partea neimpozabilă la 3.000 lei și împinge ceilalți 1.500 lei în excedent, peste cei 1.500 lei deja peste plafonul zilnic. Toate sumele în lei. Exemplul C convertit la cursul arătat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Condiții pentru delegare: durată și documente",
+      "id": "conditii-pentru-delegare-durata-si-documente-8",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "O delegare de o zi se numără ca zi întreagă numai când deplasarea durează cel puțin 12 ore. Deplasările mai scurte urmează regulamentul intern al angajatorului. Fiecare delegare se sprijină pe două documente: ordinul de deplasare, emis de angajator înainte de plecare, și decontul de cheltuieli, depus la întoarcere cu bonurile de transport și cazare. Diurna însăși nu are nevoie de bonuri, dar fără ordin și decont, tratamentul neimpozabil nu are niciun document în spate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Greșeli frecvente",
+      "id": "greseli-frecvente-9",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Tratarea întregii diurne ca neimpozabilă."
+            },
+            {
+              "text": " Doar partea sub ambele plafoane este scutită. Excedentul este venit salarial cu CAS, CASS și impozit. "
+            },
+            {
+              "text": "Verificarea zilelor una câte una, cu uitarea lunii."
+            },
+            {
+              "text": " Plafonul lunar se aplică totalului lunii, mai multe deplasări modeste îl pot depăși împreună. "
+            },
+            {
+              "text": "Folosirea unui singur plafon extern pentru toate țările."
+            },
+            {
+              "text": " Nivelul din HG 714/2018 diferă pe destinație. Plafonul aparține fiecărei deplasări. "
+            },
+            {
+              "text": "Conversia euro la un curs ghicit."
+            },
+            {
+              "text": " Contribuțiile se calculează în lei la cursul oficial BNR pentru data relevantă, un curs rotunjit sau ținut minte mișcă fiecare linie de taxă. "
+            },
+            {
+              "text": "Amestecarea diurnei cu cazarea și transportul."
+            },
+            {
+              "text": " Acestea se decontează separat și nu intră în plafoanele diurnei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce nu acoperă acest calculator",
+      "id": "ce-nu-acopera-acest-calculator-10",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Nu certifică valorile 2026 încă neverificate, nivelurile externe și plafonul lunar (semnalate în partea de sus, editabile în instrument; plafonul intern de 57,50 lei/zi este verificat, Ordinul 1235/2023; HG 714/2018); nu decontează cazarea, transportul sau alte cheltuieli de deplasare, care urmează reguli și documente proprii; nu acoperă regimurile separate de indemnizație zilnică pentru șoferii din transportul rutier internațional sau alte categorii speciale, unde se pot aplica prevederi legale diferite; nu decide dacă o plată este delegare sau detașare, nici documentele, ordinul de deplasare și raportul de deplasare, care trebuie să o susțină; și impozitează excedentul separat, în timp ce un fluturaș real îl unește cu venitul salarial al lunii înainte de deducerea personală, diferența este explicată la pasul 10 al ghidului."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Întrebări frecvente",
+      "id": "intrebari-frecvente-11",
+      "blocks": [
+        {
+          "type": "faq",
+          "question": "Diurna se impozitează?",
+          "parts": [
+            [
+              {
+                "text": "Doar partea peste plafoanele legale. Diurna în limita plafonului zilnic și a plafonului lunar nu este supusă CAS, CASS sau impozitului pe venit. Excedentul este tratat ca venit salarial: CAS 25%, CASS 10%, impozit 10% după aceste contribuții și CAM 2,25% pentru angajator. Plafonul intern pentru 2026 este verificat la 57,50 lei/zi (Ordinul 1235/2023; HG 714/2018); nivelurile externe și plafonul lunar sunt semnalate pe această pagină ca de verificat, instrumentul calculează din valorile plafoanelor arătate în căsuțele lui."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce se întâmplă dacă am mai multe deplasări într-o lună?",
+          "parts": [
+            [
+              {
+                "text": "Plafonul lunar privește luna ca întreg. Adaugă fiecare deplasare cu butonul „Adaugă altă deplasare”: instrumentul totalizează mai întâi luna, apoi aplică plafoanele zilnice deplasare cu deplasare și plafonul lunar o singură dată, pe suma combinată, aceeași ordine ca un fluturaș."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Diurna pentru detașare se calculează diferit de cea pentru delegare?",
+          "parts": [
+            [
+              {
+                "text": "Mecanismul fiscal este același, aceleași plafoane decid partea neimpozabilă și aceleași contribuții cad pe excedent. Diferă documentele și durata: delegarea este o deplasare scurtă dispusă de angajator, detașarea este o schimbare temporară a locului de muncă. Instrumentul calculează banii pentru ambele. Nu întocmește documentele pentru niciuna."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce curs valutar se aplică unei diurne externe?",
+          "parts": [
+            [
+              {
+                "text": "Contribuțiile și impozitul se datorează în lei, deci sumele în euro sunt convertite la cursul oficial BNR pentru data relevantă. Introdu cursul în căsuța care apare pentru deplasările externe, instrumentul nu inventează niciodată un curs, iar fără el arată împărțirea în euro, dar pune rezultatul în lei pe pauză și o spune."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Angajatorul plătește ceva pentru diurnă?",
+          "parts": [
+            [
+              {
+                "text": "Pe partea neimpozabilă, nu, nu există CAM în limita plafoanelor. Pe excedentul impozabil, da: CAM 2,25%, pentru că excedentul este venit de natură salarială. Costul total al angajatorului din rezultat este diurna integrală acordată plus acest CAM."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "De ce îmi cere instrumentul să verific singur plafonul?",
+          "parts": [
+            [
+              {
+                "text": "Pentru că plafonul extern și plafonul lunar nu au fost reverificate în textul oficial guvernamental la cercetarea acestui instrument, iar publicarea lor ca stabilite ar risca exact erorile de cifre învechite pe care acest site există să le evite. Ele sunt de aceea căsuțe vizibile și editabile, pre-completate cu valori de lucru și semnalate în partea de sus a paginii. Plafonul intern a fost verificat între timp, 57,50 lei/zi (Ordinul 1235/2023; HG 714/2018), iar căsuța lui rămâne editabilă, ca să o poți suprascrie dacă textul oficial în vigoare diferă. Tot restul, împărțirea, contribuțiile, impozitul, netul, este calculat exact din valorile pe care le vezi."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Care este plafonul intern neimpozabil al diurnei?",
+          "parts": [
+            [
+              {
+                "text": "Plafonul intern neimpozabil este 57,50 lei pe zi, potrivit Ordinului 1235/2023 și HG 714/2018. Partea peste plafon se impozitează ca venit salarial."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "question": "Ce documente trebuie pentru o delegare?",
+          "parts": [
+            [
+              {
+                "text": "Pentru delegare îți trebuie ordinul de deplasare emis de angajator și decontul de cheltuieli la întoarcere. Diurna se justifică prin aceste documente, iar sumele se trec în decont."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Surse oficiale",
+      "id": "surse-oficiale-12",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Toate cifrele sunt calculate din surse oficiale guvernamentale: Codul Fiscal, Legea 227/2015, art. 76 și cotele contribuțiilor salariale (CAS 25%, CASS 10%, impozit 10%, CAM 2,25%) · HG 714/2018 și Ordinul 1235/2023 (nivelurile diurnei pentru instituțiile publice, intern și pe țări, din care derivă plafoanele neimpozabile, plafonul intern verificat la 57,50 lei/zi; nivelurile externe și plafonul lunar încă de verificat, cum este semnalat în partea de sus) · Codul Muncii, Legea 53/2003 (delegare și detașare) · BNR, cursurile oficiale ale Băncii Naționale a României (curs.bnr.ro), de introdus de utilizator pentru deplasările externe. Art. 76 acoperă diurna și indemnizația de delegare, plafoanele neimpozabile și impozitarea excedentului. Caz de referință pentru cotele salariale, calculat din regulile oficiale: 5.000 lei brut → 2.981 lei net (iulie-decembrie 2026)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Calculator Diurnă, calculator-salariunet.ro · Instrumentul T9 pentru „calculator diurna” + „calculator diurna externa” (o intenție, o pagină). Instrumente conexe: Calculator Salariu Net · Calculator TVA · Verificare TVA · Calculator Dividende · Calculator Concediu Odihnă · Calculator Ore Suplimentare · Calculator PFA · Calculator Șomaj Tehnic · Calculator Creștere Copil · Salariu Minim · Codul Fiscal · Blog (categorii: Salariu, TVA)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Estimări orientative, pentru o sumă obligatorie, verifică fluturașul sau un contabil. Valorile plafoanelor folosite sunt cele arătate în căsuțele instrumentului. Verifică-le în textul oficial guvernamental în vigoare înainte de a te baza pe un rezultat. Gratuit și nelimitat: fără cont, fără limită per verificare, orară, zilnică sau lunară."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Instrumente conexe",
+      "id": "instrumente-conexe-13",
+      "blocks": [
+        {
+          "type": "ul",
+          "parts": [
+            [
+              {
+                "text": "Calculator salariu net 2026 — brut în net și cost angajator",
+                "href": "/calculator-salariu-net/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator ore suplimentare 2026: spor 75% și plată",
+                "href": "/calculator-ore-suplimentare/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator șomaj tehnic 2026: indemnizație 75%",
+                "href": "/calculator-somaj-tehnic/"
+              }
+            ],
+            [
+              {
+                "text": "Calculator concediu de odihnă 2026: zile și bani",
+                "href": "/calculator-concediu-odihna/"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 152,
+  "kind": "info",
+  "status": "publish",
+  "slug": "despre",
+  "path": "/despre",
+  "title": "Despre noi",
+  "h1": "Despre noi",
+  "seoTitle": "Despre noi | Calculator Salariu Net",
+  "seoDescription": "Află cine suntem și ce face Calculator Salariu Net: calculatoare gratuite de salariu și TVA, cu formulele oficiale din 2026.",
+  "categories": [],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Acest site oferă calculatoare gratuite de salariu și TVA pentru România. Aici afli salariul net din brut, costul total al angajatorului, TVA la cotele în vigoare și alte sume legate de salarii. Toate calculele folosesc regulile fiscale din 2026, cu cotele și plafoanele în vigoare. Nu îți trebuie cont, iar calculele se fac în browserul tău, fără să trimiți datele tale nicăieri.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Acest site oferă calculatoare gratuite de salariu și TVA pentru România. Aici afli salariul net din brut, costul total al angajatorului, TVA la cotele în vigoare și alte sume legate de salarii. Toate calculele folosesc regulile fiscale din 2026, cu cotele și plafoanele în vigoare. Nu îți trebuie cont, iar calculele se fac în browserul tău, fără să trimiți datele tale nicăieri."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

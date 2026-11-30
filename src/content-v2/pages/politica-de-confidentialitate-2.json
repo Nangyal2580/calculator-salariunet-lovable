@@ -1,0 +1,48 @@
+{
+  "id": 154,
+  "kind": "info",
+  "status": "publish",
+  "slug": "politica-de-confidentialitate-2",
+  "path": "/politica-de-confidentialitate-2",
+  "title": "Politica de confidențialitate",
+  "h1": "Politica de confidențialitate",
+  "seoTitle": "Politica de confidențialitate",
+  "seoDescription": "Cum colectăm și folosim datele tale pe Calculator Salariu Net: ce date prelucrăm, de ce și ce drepturi ai.",
+  "categories": [],
+  "date": "2026-11-24",
+  "modified": "2026-11-26",
+  "author": "bilal",
+  "excerpt": "Site-ul nu cere cont și nu cere date personale pentru folosirea calculatoarelor. Calculele se fac în browserul tău, iar sumele introduse nu se trimit la server și nu se stochează. Site-ul folosește instrumente de analiză a traficului, care colectează date generale despre vizite, fără date de salariu.",
+  "fields": [],
+  "sections": [
+    {
+      "heading": "",
+      "id": "introducere",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Site-ul nu cere cont și nu cere date personale pentru folosirea calculatoarelor. Calculele se fac în browserul tău, iar sumele introduse nu se trimit la server și nu se stochează. Site-ul folosește instrumente de analiză a traficului, care colectează date generale despre vizite, fără date de salariu."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "text": "Pentru întrebări despre datele tale, ne poți scrie la adresa "
+            },
+            {
+              "text": "ghandalkhan04@gmail.com",
+              "href": "mailto:ghandalkhan04@gmail.com"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
